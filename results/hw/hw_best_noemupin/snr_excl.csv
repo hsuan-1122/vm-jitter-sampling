@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+hw_best_noemupin_r01,21.03,21.495,95,0.1583,8
+hw_best_noemupin_r02,13.564,13.699,73,0.1217,6
+hw_best_noemupin_r03,14.242,14.336,47,0.0783,3
+hw_best_noemupin_r04,14.808,14.946,83,0.1383,7
+hw_best_noemupin_r05,15.385,15.512,136,0.2267,13

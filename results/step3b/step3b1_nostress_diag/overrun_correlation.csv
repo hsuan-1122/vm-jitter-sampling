@@ -1,0 +1,15 @@
+counter,normal_mean,event_mean,ratio,normal_p95,event_hit_rate_above_p95
+irq_cpu3_CAL,0.14,0,0.0,0,0.0
+irq_cpu3_LOC,8.258,7.75,0.94,14,0.0
+irq_cpu3_PIN,0.017,0,0.0,0,0.0
+irq_cpu3_TRM,0.011,0,0.0,0,0.0
+irq_cpu6_CAL,21.101,20,0.95,28,0.0
+irq_cpu6_LOC,1048.916,948.25,0.9,1160,0.0
+irq_cpu6_PIN,0.18,0,0.0,1,0.0
+irq_cpu6_RES,0.017,0,0.0,0,0.0
+irq_cpu6_TRM,0.011,0,0.0,0,0.0
+throttle_pkg_cpu0,0.006,0,0.0,0,0.0
+vcpu0_run_ms,6.146,5.687,0.93,6.382297999996808,0.0
+vcpu0_slices,17.157,15.5,0.9,25,0.0
+vcpu1_run_ms,17.469,14.084,0.81,18.69670000000042,0.0
+vcpu1_slices,1161.433,1063.25,0.92,1257,0.0

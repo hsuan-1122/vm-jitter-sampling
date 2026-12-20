@@ -1,0 +1,62 @@
+## host
+Linux syn-172-116-010-006.res.spectrum.com 6.19.14-108.fc42.x86_64 #1 SMP PREEMPT_DYNAMIC Thu May 21 18:06:59 UTC 2026 x86_64 GNU/Linux
+BOOT_IMAGE=(hd0,gpt7)/boot/vmlinuz-6.19.14-108.fc42.x86_64 root=UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8 ro text isolcpus=domain,managed_irq,3,4,6,7 nohz_full=3,4,6,7 rcu_nocbs=3,4,6,7 irqaffinity=0,5,16,17 preempt=full
+tuned=balanced ppd_base=balanced
+irqbalance=inactive
+tuned=active
+tuned-ppd=active
+isolated=[3-4,6-7] nohz_full=[3-4,6-7]
+governor=powersave epp=balance_performance no_turbo=0
+cpuidle POLL disable=0
+cpuidle C1E disable=0
+cpuidle C6 disable=0
+cpuidle C10 disable=0
+cpu3 cpuidle: POLL=0 C1E=0 C6=0 C10=0 
+cpu4 cpuidle: POLL=0 C1E=0 C6=0 C10=0 
+cpu6 cpuidle: POLL=0 C1E=0 C6=0 C10=0 
+cpu7 cpuidle: POLL=0 C1E=0 C6=0 C10=0 
+cpu3 freq min=400000 max=4500000 cur=400000 epp=balance_performance
+cpu6 freq min=400000 max=4500000 cur=400000 epp=balance_performance
+## vcpupin
+ VCPU   CPU Affinity
+----------------------
+ 0      0-17
+ 1      0-17
+
+## emulatorpin
+emulator: CPU Affinity
+----------------------------------
+       *: 0-17
+
+## iothreads
+No IOThreads found for the domain
+## QEMU threads (policy, prio, affinity)
+   SPID CLS RTPRIO PSR COMMAND
+   4611  TS      -  12 qemu-system-x86
+   4618  TS      -   2 qemu-system-x86
+   4620  TS      -   2 vhost-4611
+   4621  TS      -   1 IO mon_iothread
+   4622  TS      -   3 CPU 0/KVM
+   4623  TS      -   6 CPU 1/KVM
+   4625  TS      -   6 kvm-nx-lpage-re
+  12090  TS      -   1 libusb_event
+  26901  TS      -  15 worker
+  26908  TS      -  15 worker
+  26914  TS      -   0 worker
+  26925  TS      -  17 worker
+  26930  TS      -  17 worker
+  31327  TS      -  15 worker
+12090 libusb_event affinity=1,2
+26901 worker affinity=0-17
+26908 worker affinity=0-17
+26914 worker affinity=0-17
+26925 worker affinity=0-17
+26930 worker affinity=0-17
+31327 worker affinity=0-17
+4611 qemu-system-x86 affinity=0-17
+4618 qemu-system-x86 affinity=1,2
+4620 vhost-4611 affinity=1,2
+4621 IO mon_iothread affinity=1,2
+4622 CPU 0/KVM affinity=0-17
+4623 CPU 1/KVM affinity=0-17
+4625 kvm-nx-lpage-re affinity=6

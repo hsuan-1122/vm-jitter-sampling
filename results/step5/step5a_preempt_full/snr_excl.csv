@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step5a_preempt_full_r01,45.286,62.106,40,0.0667,4
+step5a_preempt_full_r02,47.407,62.577,38,0.0633,4
+step5a_preempt_full_r03,55.669,62.052,18,0.03,2
+step5a_preempt_full_r04,62.854,62.854,0,0.0,0
+step5a_preempt_full_r05,59.685,59.685,0,0.0,0

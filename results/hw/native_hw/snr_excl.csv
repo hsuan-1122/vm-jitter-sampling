@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+native_hw_r01,17.694,18.022,69,0.115,5
+native_hw_r02,19.732,20.305,67,0.1117,5
+native_hw_r03,22.893,24.069,26,0.0433,1
+native_hw_r04,32.376,39.898,34,0.0567,2
+native_hw_r05,25.925,26.929,45,0.075,3

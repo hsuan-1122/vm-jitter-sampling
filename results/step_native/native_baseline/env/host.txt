@@ -1,0 +1,10 @@
+Linux fedora 6.19.14-108.fc42.x86_64 #1 SMP PREEMPT_DYNAMIC Thu May 21 18:06:59 UTC 2026 x86_64 GNU/Linux
+BOOT_IMAGE=(hd0,gpt7)/boot/vmlinuz-6.19.14-108.fc42.x86_64 root=UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8 ro text isolcpus=domain,managed_irq,3,4,6,7 nohz_full=3,4,6,7 rcu_nocbs=3,4,6,7 irqaffinity=0,5,16,17 preempt=full
+isolated=[3-4,6-7]
+cpu7 cpuidle: POLL=0 C1E=0 C6=1 C10=1 
+cpu7 freq min=400000 max=4500000
+cc (GCC) 15.2.1 20260123 (Red Hat 15.2.1-7)
+b9853ff4b34595b68008349ceeec10467ac0a6b15d1c2d4904adee2ba57e6e27  /home/momo/vm-jitter-project/partB/extracted/B_measurement_toolkit/sampler
+c8600059fd771c1935eb11e74cc7810cd239133ce7eb1255a7f5cf22a52c7875  /home/momo/vm-jitter-project/partB/extracted/B_measurement_toolkit/sampler.c
+執行中
+

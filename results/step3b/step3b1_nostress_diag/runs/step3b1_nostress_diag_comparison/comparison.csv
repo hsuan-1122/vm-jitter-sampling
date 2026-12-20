@@ -1,0 +1,4 @@
+label,repeat,mode,simulated,sample_count,centered_jitter_rms_us,lateness_p99_us,max_lateness_us,wake_after_next_deadline_fraction,sine_fit_snr_db,sine_fit_sndr_db
+step3b1_nostress_diag,1,software,False,60000,18.131410404092524,72.94209000000002,2333.149,0.0001,45.186833623874286,45.18617487749409
+step3b1_nostress_diag,2,software,False,60000,7.539580679483198,74.575,1621.44,1.6666666666666667e-05,53.31972303402148,53.318719069103935
+step3b1_nostress_diag,3,software,False,60000,3.320531051668796,73.04514000000003,202.467,0.0,62.042704474450254,62.04131551069396

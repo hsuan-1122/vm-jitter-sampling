@@ -1,0 +1,19 @@
+run,start_index,host_time,max_lateness_us,burst_len,monitor_second,throttle_core_cpu3,throttle_core_cpu6,throttle_pkg_cpu0,top_irq_softirq_that_second,top_threads_cpu3,top_threads_cpu6,vcpu0_on_cpu,vcpu0_run_ms,vcpu0_slices,vcpu0_wait_ms,vcpu1_on_cpu,vcpu1_run_ms,vcpu1_slices,vcpu1_wait_ms
+step3_isolation_r01,4301,2026-12-07T19:07:56.598,1142.0,1,41,0,0,0,irq_cpu3_LOC=324 irq_cpu3_CAL=2 irq_cpu6_LOC=1,,,3,15.591,1000,0.0,6,0.531,11,0.0
+step3_isolation_r01,20040,2026-12-07T19:08:12.337,3463.6,3,57,0,0,0,irq_cpu3_LOC=337 irq_cpu3_CAL=3 irq_cpu6_TLB=2 irq_cpu3_TLB=2 irq_cpu6_CAL=1,,,3,13.704,998,0.0,6,0.412,7,0.0
+step3_isolation_r01,23083,2026-12-07T19:08:15.380,2131.1,2,60,0,0,0,irq_cpu3_LOC=320 irq_cpu6_LOC=2 irq_cpu3_CAL=1,,,3,13.848,999,0.0,6,0.47,12,0.0
+step3_isolation_r01,27139,2026-12-07T19:08:19.436,2557.8,2,64,0,0,0,irq_cpu3_LOC=331 irq_cpu6_LOC=2,,,3,13.48,999,0.0,6,0.406,10,0.0
+step3_isolation_r01,34239,2026-12-07T19:08:26.536,1605.3,1,71,0,0,0,irq_cpu3_LOC=317 irq_cpu3_CAL=3 irq_cpu6_LOC=1,,,3,13.649,1002,0.0,6,0.505,8,0.0
+step3_isolation_r01,58581,2026-12-07T19:08:50.878,2775.5,2,96,0,0,0,irq_cpu3_LOC=325 irq_cpu6_LOC=4 irq_cpu3_CAL=1,,,3,13.65,999,0.0,6,0.614,14,0.0
+step3_isolation_r02,6128,2026-12-07T19:08:59.045,3114.8,3,104,0,0,0,irq_cpu3_LOC=567 irq_cpu3_CAL=9 irq_cpu6_LOC=3,,,3,19.096,1247,0.0,6,0.551,11,0.0
+step3_isolation_r02,31492,2026-12-07T19:09:24.409,2719.2,2,129,0,0,0,irq_cpu3_LOC=569 irq_cpu3_CAL=2,,,3,18.998,1248,0.0,6,0.232,6,0.0
+step3_isolation_r02,42653,2026-12-07T19:09:35.570,1724.8,1,140,0,0,0,irq_cpu3_LOC=559 irq_cpu3_CAL=3 irq_cpu6_LOC=2,,,3,19.204,1252,0.0,6,0.569,13,0.0
+step3_isolation_r03,6042,2026-12-07T19:09:59.527,2724.2,2,164,0,0,0,irq_cpu3_LOC=575 irq_cpu6_LOC=2 irq_cpu3_CAL=2,,,3,19.315,1252,0.0,6,0.759,18,0.0
+step3_isolation_r03,9480,2026-12-07T19:10:02.965,2603.1,2,168,0,0,0,irq_cpu3_LOC=576 irq_cpu3_CAL=6 irq_cpu6_LOC=3,,,3,18.237,1258,0.0,6,1.188,25,0.0
+step3_isolation_r03,21658,2026-12-07T19:10:15.143,1761.5,1,180,0,0,0,irq_cpu3_LOC=528 irq_cpu3_CAL=3 irq_cpu6_LOC=2,,,3,17.165,1253,0.0,6,0.675,14,0.0
+step3_isolation_r04,6929,2026-12-07T19:11:00.971,1610.4,1,226,0,0,0,irq_cpu3_LOC=576 irq_cpu6_LOC=1 irq_cpu3_CAL=1,,,3,18.33,1251,0.0,6,0.631,16,0.0
+step3_isolation_r04,27070,2026-12-07T19:11:21.112,3964.2,3,246,0,0,0,irq_cpu3_LOC=582 irq_cpu3_CAL=3 irq_cpu6_LOC=2,,,3,16.142,1246,0.0,6,0.28,6,0.0
+step3_isolation_r05,7779,2026-12-07T19:12:02.408,1054.5,1,287,0,0,0,irq_cpu3_LOC=569 irq_cpu3_CAL=5 irq_cpu6_LOC=2,,,3,20.756,1252,0.0,6,0.874,18,0.0
+step3_isolation_r05,20270,2026-12-07T19:12:14.899,2882.2,2,300,0,0,0,irq_cpu3_LOC=584 irq_cpu6_LOC=5 irq_cpu3_CAL=2,,,3,19.048,1249,0.0,6,0.572,14,0.0
+step3_isolation_r05,40568,2026-12-07T19:12:35.197,2507.2,2,320,0,0,0,irq_cpu3_LOC=568 irq_cpu6_LOC=3 irq_cpu3_CAL=3,,,3,18.82,1249,0.0,6,0.529,13,0.0
+step3_isolation_r05,59852,2026-12-07T19:12:54.481,1167.2,1,339,0,0,0,irq_cpu3_LOC=559 irq_cpu3_CAL=3,,,3,36.983,1222,0.0,6,0.749,10,0.0

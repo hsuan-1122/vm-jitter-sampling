@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+hw_best_r01,21.996,22.926,116,0.1933,10
+hw_best_r02,22.249,23.145,31,0.0517,1
+hw_best_r03,22.345,23.367,40,0.0667,2
+hw_best_r04,22.322,23.516,215,0.3583,17
+hw_best_r05,22.601,23.719,38,0.0633,2

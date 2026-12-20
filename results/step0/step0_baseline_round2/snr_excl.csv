@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step0_baseline_round2_r01,43.929,52.772,87,0.145,9
+step0_baseline_round2_r02,42.079,49.916,101,0.1683,11
+step0_baseline_round2_r03,50.493,51.423,18,0.03,2
+step0_baseline_round2_r04,52.564,53.117,10,0.0167,1
+step0_baseline_round2_r05,44.607,50.273,81,0.135,9

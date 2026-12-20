@@ -1,0 +1,1935 @@
+正在更新和載入軟體庫：
+已載入軟體庫。
+軟體包                                       架構   版本                        軟體庫       大小
+正在安裝：
+ hwloc                                       x86_64 2.12.0-1.fc42               fedora  586.4 KiB
+ libvirt                                     x86_64 11.0.0-5.fc42               updates   0.0   B
+ numactl                                     x86_64 2.0.19-2.fc42               fedora  157.4 KiB
+ qemu-kvm                                    x86_64 2:9.2.4-2.fc42              updates   0.0   B
+ rt-tests                                    noarch 5.0.7-3.fc42                fedora    2.9 MiB
+ stress-ng                                   x86_64 0.20.00-1.fc42              updates  19.1 MiB
+ virt-install                                noarch 5.0.0-2.fc42                fedora   34.7 KiB
+ xorriso                                     x86_64 1.5.8-1.fc42                updates 365.6 KiB
+將安裝依賴項目：
+ Judy                                        x86_64 1.0.5-42.fc42               updates 364.6 KiB
+ SDL2_image                                  x86_64 2.8.12-1.fc42               updates 213.7 KiB
+ add-determinism                             x86_64 0.6.0-3.fc42                updates   2.3 MiB
+ annobin-docs                                noarch 12.94-1.fc42                updates  98.9 KiB
+ annobin-plugin-gcc                          x86_64 12.94-1.fc42                updates 993.5 KiB
+ ansible-srpm-macros                         noarch 1-17.1.fc42                 fedora   35.7 KiB
+ apr                                         x86_64 1.7.6-3.fc42                updates 299.6 KiB
+ apr-util                                    x86_64 1.6.3-25.fc42               updates 216.5 KiB
+ apr-util-lmdb                               x86_64 1.6.3-25.fc42               updates  11.1 KiB
+ build-reproducibility-srpm-macros           noarch 0.6.0-3.fc42                updates 735.0   B
+ chkconfig                                   x86_64 1.33-3.fc42                 updates 757.8 KiB
+ device-mapper-multipath-libs                x86_64 0.10.0-5.fc42               fedora  873.7 KiB
+ dwz                                         x86_64 0.16-1.fc42                 updates 287.1 KiB
+ edk2-ovmf                                   noarch 20250812-21.fc42            updates  45.0 MiB
+ efi-srpm-macros                             noarch 6-3.fc42                    updates  40.1 KiB
+ filesystem-srpm-macros                      noarch 3.18-47.fc42                updates  38.2 KiB
+ fonts-srpm-macros                           noarch 1:2.0.5-22.fc42             updates  55.8 KiB
+ forge-srpm-macros                           noarch 0.4.0-2.fc42                fedora   38.9 KiB
+ fpc-srpm-macros                             noarch 1.3-14.fc42                 fedora  144.0   B
+ gcc-plugin-annobin                          x86_64 15.2.1-7.fc42               updates  57.1 KiB
+ ghc-srpm-macros                             noarch 1.9.2-2.fc42                fedora  779.0   B
+ glusterfs                                   x86_64 11.2-1.fc42                 updates   2.5 MiB
+ glusterfs-cli                               x86_64 11.2-1.fc42                 updates 461.6 KiB
+ glusterfs-client-xlators                    x86_64 11.2-1.fc42                 updates   3.2 MiB
+ glusterfs-fuse                              x86_64 11.2-1.fc42                 updates 519.0 KiB
+ gnat-srpm-macros                            noarch 6-7.fc42                    fedora    1.0 KiB
+ gnutls-utils                                x86_64 3.8.11-3.fc42               updates   1.3 MiB
+ go-srpm-macros                              noarch 3.8.0-1.fc42                updates  61.9 KiB
+ gumbo-parser                                x86_64 1:0.12.1-3.fc42             fedora  378.5 KiB
+ httpd-core                                  x86_64 2.4.66-1.fc42               updates   4.5 MiB
+ httpd-filesystem                            noarch 2.4.66-1.fc42               updates 464.0   B
+ httpd-tools                                 x86_64 2.4.66-1.fc42               updates 198.8 KiB
+ hwloc-libs                                  x86_64 2.12.0-1.fc42               fedora    2.9 MiB
+ initscripts                                 x86_64 10.26-3.fc42                fedora    1.1 MiB
+ initscripts-rename-device                   x86_64 10.26-3.fc42                fedora   19.7 KiB
+ iproute-tc                                  x86_64 6.12.0-3.fc42               fedora  903.0 KiB
+ ipxe-roms-qemu                              noarch 20240119-2.gitde8a0821.fc41 fedora    2.7 MiB
+ kernel-srpm-macros                          noarch 1.0-25.fc42                 fedora    1.9 KiB
+ libblkio                                    x86_64 1.5.0-5.fc42                updates 764.8 KiB
+ libburn                                     x86_64 1.5.8-1.fc42                updates 366.4 KiB
+ libcacard                                   x86_64 3:2.8.1-11.fc42             fedora  119.2 KiB
+ libdb                                       x86_64 5.3.28-64.fc42              fedora    1.9 MiB
+ libfdt                                      x86_64 1.7.2-3.fc42                fedora   66.0 KiB
+ libgfapi0                                   x86_64 11.2-1.fc42                 updates 221.4 KiB
+ libgfrpc0                                   x86_64 11.2-1.fc42                 updates 221.3 KiB
+ libgfxdr0                                   x86_64 11.2-1.fc42                 updates  52.1 KiB
+ libglusterfs0                               x86_64 11.2-1.fc42                 updates 884.0 KiB
+ libiscsi                                    x86_64 1.20.0-4.fc42               fedora  227.8 KiB
+ libisoburn                                  x86_64 1.5.8-1.fc42                updates   1.2 MiB
+ libisofs                                    x86_64 1.5.8-2.fc42                updates 520.7 KiB
+ libnbd                                      x86_64 1.22.5-1.fc42               updates 450.3 KiB
+ libnfs                                      x86_64 6.0.2-6.fc42                updates 542.2 KiB
+ libpmem                                     x86_64 2.1.0-3.fc42                fedora  417.4 KiB
+ libpq                                       x86_64 16.4-2.fc42                 fedora  965.3 KiB
+ librados2                                   x86_64 2:19.2.3-9.fc42             updates  17.3 MiB
+ librbd1                                     x86_64 2:19.2.3-9.fc42             updates  15.4 MiB
+ librdmacm                                   x86_64 55.0-1.fc42                 fedora  142.0 KiB
+ libslirp                                    x86_64 4.8.0-3.fc42                fedora  151.3 KiB
+ libssh2                                     x86_64 1.11.1-3.fc42               fedora  322.7 KiB
+ libtpms                                     x86_64 0.10.2-1.fc42               updates   1.0 MiB
+ libvirt-client                              x86_64 11.0.0-5.fc42               updates 965.0 KiB
+ libvirt-client-qemu                         x86_64 11.0.0-5.fc42               updates  64.0 KiB
+ libvirt-daemon                              x86_64 11.0.0-5.fc42               updates 726.4 KiB
+ libvirt-daemon-common                       x86_64 11.0.0-5.fc42               updates 327.3 KiB
+ libvirt-daemon-config-network               x86_64 11.0.0-5.fc42               updates 470.0   B
+ libvirt-daemon-config-nwfilter              x86_64 11.0.0-5.fc42               updates  20.2 KiB
+ libvirt-daemon-driver-ch                    x86_64 11.0.0-5.fc42               updates 838.2 KiB
+ libvirt-daemon-driver-interface             x86_64 11.0.0-5.fc42               updates 750.4 KiB
+ libvirt-daemon-driver-libxl                 x86_64 11.0.0-5.fc42               updates   1.0 MiB
+ libvirt-daemon-driver-lxc                   x86_64 11.0.0-5.fc42               updates   1.1 MiB
+ libvirt-daemon-driver-network               x86_64 11.0.0-5.fc42               updates 880.3 KiB
+ libvirt-daemon-driver-nodedev               x86_64 11.0.0-5.fc42               updates 815.0 KiB
+ libvirt-daemon-driver-nwfilter              x86_64 11.0.0-5.fc42               updates 840.1 KiB
+ libvirt-daemon-driver-qemu                  x86_64 11.0.0-5.fc42               updates   2.8 MiB
+ libvirt-daemon-driver-secret                x86_64 11.0.0-5.fc42               updates 742.1 KiB
+ libvirt-daemon-driver-storage               x86_64 11.0.0-5.fc42               updates   0.0   B
+ libvirt-daemon-driver-storage-core          x86_64 11.0.0-5.fc42               updates 907.2 KiB
+ libvirt-daemon-driver-storage-disk          x86_64 11.0.0-5.fc42               updates  27.8 KiB
+ libvirt-daemon-driver-storage-gluster       x86_64 11.0.0-5.fc42               updates  35.2 KiB
+ libvirt-daemon-driver-storage-iscsi         x86_64 11.0.0-5.fc42               updates  19.7 KiB
+ libvirt-daemon-driver-storage-iscsi-direct  x86_64 11.0.0-5.fc42               updates  27.8 KiB
+ libvirt-daemon-driver-storage-logical       x86_64 11.0.0-5.fc42               updates  27.9 KiB
+ libvirt-daemon-driver-storage-mpath         x86_64 11.0.0-5.fc42               updates  15.6 KiB
+ libvirt-daemon-driver-storage-rbd           x86_64 11.0.0-5.fc42               updates  40.0 KiB
+ libvirt-daemon-driver-storage-scsi          x86_64 11.0.0-5.fc42               updates  19.7 KiB
+ libvirt-daemon-driver-storage-zfs           x86_64 11.0.0-5.fc42               updates  19.7 KiB
+ libvirt-daemon-driver-vbox                  x86_64 11.0.0-5.fc42               updates 949.8 KiB
+ libvirt-daemon-lock                         x86_64 11.0.0-5.fc42               updates  99.6 KiB
+ libvirt-daemon-log                          x86_64 11.0.0-5.fc42               updates 106.4 KiB
+ libvirt-daemon-plugin-lockd                 x86_64 11.0.0-5.fc42               updates  27.7 KiB
+ libvirt-daemon-proxy                        x86_64 11.0.0-5.fc42               updates 724.2 KiB
+ libvirt-libs                                x86_64 11.0.0-5.fc42               updates  27.2 MiB
+ libwsman1                                   x86_64 2.7.2-12.fc42               fedora  355.0 KiB
+ libxdp                                      x86_64 1.5.7-1.fc42                updates 167.7 KiB
+ lua-srpm-macros                             noarch 1-15.fc42                   fedora    1.3 KiB
+ lzop                                        x86_64 1.04-16.fc42                fedora   98.6 KiB
+ mdevctl                                     x86_64 1.4.0-1.fc42                fedora    2.5 MiB
+ mod_fcgid                                   x86_64 2.3.9-35.fc42               fedora  232.1 KiB
+ mod_perl                                    x86_64 2.0.13-9.fc42               fedora    6.2 MiB
+ mysql-common                                noarch 8.0.46-1.fc42               updates 444.6 KiB
+ mysql-libs                                  x86_64 8.0.46-1.fc42               updates   6.4 MiB
+ nbdkit-basic-filters                        x86_64 1.42.11-1.fc42              updates 852.3 KiB
+ nbdkit-basic-plugins                        x86_64 1.42.11-1.fc42              updates 455.2 KiB
+ nbdkit-selinux                              noarch 1.42.11-1.fc42              updates  16.6 KiB
+ nbdkit-server                               x86_64 1.42.11-1.fc42              updates 233.3 KiB
+ numad                                       x86_64 0.5-46.20150602git.fc42     fedora   55.8 KiB
+ ocaml-srpm-macros                           noarch 10-4.fc42                   fedora    1.9 KiB
+ openblas-srpm-macros                        noarch 2-19.fc42                   fedora  112.0   B
+ package-notes-srpm-macros                   noarch 0.5-13.fc42                 fedora    1.6 KiB
+ perl-Algorithm-Diff                         noarch 1.2010-13.fc42              fedora  107.5 KiB
+ perl-Alien-Base                             noarch 2.84-2.fc42                 fedora  168.5 KiB
+ perl-Alien-LibGumbo                         x86_64 0.05-12.fc42                fedora    9.0 KiB
+ perl-Apache-LogFormat-Compiler              noarch 0.36-17.fc42                fedora   32.1 KiB
+ perl-Apache-Session                         noarch 1.94-14.fc42                fedora  173.5 KiB
+ perl-AppConfig                              noarch 1.71-32.fc42                fedora  188.5 KiB
+ perl-Authen-SASL                            noarch 2.1900-1.fc42               updates 128.2 KiB
+ perl-AutoSplit                              noarch 5.74-520.fc42               updates  23.1 KiB
+ perl-B-Hooks-EndOfScope                     noarch 0.28-3.fc42                 fedora   69.3 KiB
+ perl-BSD-Resource                           x86_64 1.291.100-28.fc42           fedora   73.5 KiB
+ perl-Benchmark                              noarch 1.25-520.fc42               updates  36.3 KiB
+ perl-Business-Hours                         noarch 0.13-20.fc42                fedora   38.8 KiB
+ perl-CGI                                    noarch 4.69-1.fc42                 updates 553.7 KiB
+ perl-CGI-Compile                            noarch 0.27-2.fc42                 fedora   41.3 KiB
+ perl-CGI-Emulate-PSGI                       noarch 0.23-30.fc42                fedora   35.5 KiB
+ perl-CGI-PSGI                               noarch 0.15-40.fc42                fedora   16.1 KiB
+ perl-CHI                                    noarch 0.61-11.fc42                fedora  213.9 KiB
+ perl-CPAN-Meta-Requirements                 noarch 2.143-10.fc42               fedora   81.2 KiB
+ perl-CPAN-Meta-YAML                         noarch 0.020-2.fc42                fedora   52.1 KiB
+ perl-CSS-Minifier-XS                        x86_64 0.13-15.fc42                fedora   50.7 KiB
+ perl-CSS-Squish                             noarch 0.10-43.fc42                fedora   20.0 KiB
+ perl-Cache-Cache                            noarch 1.08-31.fc42                fedora  170.8 KiB
+ perl-Cache-FastMmap                         x86_64 1.57-14.fc42                fedora  112.9 KiB
+ perl-Cache-Simple-TimedExpiry               noarch 0.27-49.fc42                fedora    4.9 KiB
+ perl-Calendar-Simple                        noarch 2.1.0-3.fc42                fedora   12.9 KiB
+ perl-Capture-Tiny                           noarch 0.50-2.fc42                 fedora   70.7 KiB
+ perl-Carp-Assert                            noarch 0.22-7.fc42                 fedora   27.1 KiB
+ perl-Carp-Assert-More                       noarch 2.8.0-2.fc42                fedora   50.7 KiB
+ perl-Class-Accessor                         noarch 0.51-22.fc42                fedora   40.8 KiB
+ perl-Class-Accessor-Chained                 noarch 0.01-54.fc42                fedora    6.5 KiB
+ perl-Class-Accessor-Lite                    noarch 0.08-31.fc42                fedora   13.9 KiB
+ perl-Class-Container                        noarch 0.13-22.fc42                fedora   60.1 KiB
+ perl-Class-Data-Inheritable                 noarch 0.10-2.fc42                 fedora    6.3 KiB
+ perl-Class-Inspector                        noarch 1.36-18.fc42                fedora   57.5 KiB
+ perl-Class-Load                             noarch 0.25-27.fc42                fedora   42.8 KiB
+ perl-Class-Load-XS                          x86_64 0.10-27.fc42                fedora   28.1 KiB
+ perl-Class-Method-Modifiers                 noarch 2.15-6.fc42                 fedora  102.5 KiB
+ perl-Class-Mix                              noarch 0.006-23.fc42               fedora   17.6 KiB
+ perl-Class-ReturnValue                      noarch 0.55-48.fc42                fedora   10.9 KiB
+ perl-Class-Singleton                        noarch 1.6-13.fc42                 fedora   39.7 KiB
+ perl-Class-Tiny                             noarch 1.008-13.fc42               fedora   52.9 KiB
+ perl-Class-XSAccessor                       x86_64 1.19-37.fc42                fedora   98.7 KiB
+ perl-Clone                                  x86_64 0.47-2.fc42                 fedora   32.4 KiB
+ perl-Compress-Raw-Bzip2                     x86_64 2.213-2.fc42                fedora   67.3 KiB
+ perl-Compress-Raw-Zlib                      x86_64 2.222-1.fc42                updates 172.4 KiB
+ perl-Convert-ASN1                           noarch 0.34-5.fc42                 fedora  170.0 KiB
+ perl-Convert-BinHex                         noarch 1.125-30.fc42               fedora   97.4 KiB
+ perl-Cookie-Baker                           noarch 0.12-5.fc42                 fedora   31.1 KiB
+ perl-Cpanel-JSON-XS                         x86_64 4.40-1.fc42                 updates 395.3 KiB
+ perl-Crypt-Eksblowfish                      x86_64 0.009-43.fc42               fedora   81.6 KiB
+ perl-Crypt-URandom                          x86_64 0.55-1.fc42                 updates  61.3 KiB
+ perl-Crypt-X509                             noarch 0.55-6.fc42                 fedora   61.0 KiB
+ perl-DBD-MySQL                              x86_64 5.013-1.fc42                updates 362.7 KiB
+ perl-DBD-Pg                                 x86_64 3.18.0-6.fc42               fedora  636.8 KiB
+ perl-DBD-SQLite                             x86_64 1.76-2.fc42                 fedora  569.4 KiB
+ perl-DBIx-DBSchema                          noarch 0.47-8.fc42                 fedora  130.0 KiB
+ perl-DBIx-SearchBuilder                     noarch 1.82-3.fc42                 fedora  286.8 KiB
+ perl-DB_File                                x86_64 1.859-513.fc42              fedora  188.8 KiB
+ perl-Data-Dump                              noarch 1.25-12.fc42                fedora   50.2 KiB
+ perl-Data-GUID                              noarch 0.051-7.fc42                fedora   37.1 KiB
+ perl-Data-ICal                              noarch 0.24-17.fc42                fedora  111.3 KiB
+ perl-Data-OptList                           noarch 0.114-6.fc42                fedora   50.1 KiB
+ perl-Data-Page                              noarch 2.03-18.fc42                fedora   31.0 KiB
+ perl-Data-Page-Pageset                      noarch 1.02-28.fc42                fedora   10.5 KiB
+ perl-Data-Perl                              noarch 0.002011-16.fc42            fedora   89.2 KiB
+ perl-Data-Section-Simple                    noarch 0.07-32.fc42                fedora   27.0 KiB
+ perl-Data-UUID                              x86_64 1.227-4.fc42                fedora   37.8 KiB
+ perl-Date-ISO8601                           noarch 0.005-22.fc42               fedora   24.5 KiB
+ perl-DateTime                               x86_64 2:1.66-1.fc42               fedora  379.1 KiB
+ perl-DateTime-Format-Mail                   noarch 1:0.403-26.fc42             fedora   39.9 KiB
+ perl-DateTime-Format-Natural                noarch 1.20-1.fc42                 fedora  307.4 KiB
+ perl-DateTime-Format-W3CDTF                 noarch 0.08-13.fc42                fedora   32.2 KiB
+ perl-DateTime-HiRes                         noarch 0.04-8.fc42                 fedora   27.5 KiB
+ perl-DateTime-Locale                        noarch 1.45-1.fc42                 updates  22.8 MiB
+ perl-DateTime-TimeZone                      noarch 2.68-1.fc42                 updates   6.2 MiB
+ perl-DateTime-TimeZone-SystemV              noarch 0.010-23.fc42               fedora   28.4 KiB
+ perl-DateTime-TimeZone-Tzfile               noarch 0.011-23.fc42               fedora   24.6 KiB
+ perl-Devel-CallChecker                      x86_64 0.009-8.fc42                fedora   33.2 KiB
+ perl-Devel-Caller                           x86_64 2.07-8.fc42                 fedora   23.3 KiB
+ perl-Devel-GlobalDestruction                noarch 0.14-26.fc42                fedora   16.6 KiB
+ perl-Devel-LexAlias                         x86_64 0.05-39.fc42                fedora   15.1 KiB
+ perl-Devel-OverloadInfo                     noarch 0.007-12.fc42               fedora   29.5 KiB
+ perl-Devel-PPPort                           x86_64 3.72-513.fc42               fedora  892.1 KiB
+ perl-Devel-PartialDump                      noarch 0.20-23.fc42                fedora   42.0 KiB
+ perl-Devel-StackTrace                       noarch 1:2.05-5.fc42               fedora   48.9 KiB
+ perl-Devel-StackTrace-AsHTML                noarch 0.15-27.fc42                fedora   71.6 KiB
+ perl-Digest-HMAC                            noarch 1.05-2.fc42                 fedora   29.5 KiB
+ perl-Digest-JHash                           x86_64 0.10-30.fc42                fedora   17.7 KiB
+ perl-Digest-SHA                             x86_64 1:6.04-513.fc42             fedora  112.5 KiB
+ perl-DirHandle                              noarch 1.05-520.fc42               updates   3.4 KiB
+ perl-Dist-CheckConflicts                    noarch 0.11-32.fc42                fedora   31.7 KiB
+ perl-DynaLoader-Functions                   noarch 0.004-6.fc42                fedora   19.7 KiB
+ perl-Email-Abstract                         noarch 3.010-5.fc42                fedora   59.6 KiB
+ perl-Email-Address                          noarch 1.913-7.fc42                fedora  122.6 KiB
+ perl-Email-Address-List                     noarch 0.06-20.fc42                fedora   19.8 KiB
+ perl-Email-Address-XS                       x86_64 1.05-9.fc42                 fedora   69.6 KiB
+ perl-Email-Date-Format                      noarch 1.008-6.fc42                fedora   24.8 KiB
+ perl-Email-MIME                             noarch 1.954-3.fc42                fedora  122.9 KiB
+ perl-Email-MIME-ContentType                 noarch 1.028-7.fc42                fedora   46.3 KiB
+ perl-Email-MIME-Encodings                   noarch 1.317-6.fc42                fedora   25.6 KiB
+ perl-Email-MessageID                        noarch 1.408-6.fc42                fedora   28.0 KiB
+ perl-Email-Simple                           noarch 2.218-7.fc42                fedora   68.5 KiB
+ perl-Encode-Detect                          x86_64 1.01-49.fc42                fedora  177.0 KiB
+ perl-Encode-HanExtra                        x86_64 0.23-45.fc42                fedora    5.1 MiB
+ perl-Encode-Locale                          noarch 1.05-31.fc42                fedora   19.0 KiB
+ perl-English                                noarch 1.11-520.fc42               updates   6.2 KiB
+ perl-Env                                    noarch 1.06-512.fc42               fedora   26.1 KiB
+ perl-Eval-Closure                           noarch 0.14-25.fc42                fedora   33.3 KiB
+ perl-Exception-Class                        noarch 1.45-12.fc42                fedora   92.4 KiB
+ perl-Expect                                 noarch 1.38-3.fc42                 fedora  171.5 KiB
+ perl-Expect-Simple                          noarch 0.04-48.fc42                fedora   36.2 KiB
+ perl-Exporter-Tiny                          noarch 1.006002-6.fc42             fedora   88.3 KiB
+ perl-ExtUtils-Command                       noarch 2:7.76-1.fc42               updates   9.6 KiB
+ perl-ExtUtils-Constant                      noarch 0.25-520.fc42               updates  85.8 KiB
+ perl-ExtUtils-Install                       noarch 2.22-512.fc42               fedora   85.5 KiB
+ perl-ExtUtils-MakeMaker                     noarch 2:7.76-1.fc42               updates 739.6 KiB
+ perl-ExtUtils-Manifest                      noarch 1:1.75-512.fc42             fedora   84.8 KiB
+ perl-ExtUtils-ParseXS                       noarch 1:3.51-512.fc42             fedora  399.6 KiB
+ perl-FCGI                                   x86_64 1:0.82-14.fc42              updates  89.3 KiB
+ perl-FCGI-ProcManager                       noarch 0.28-25.fc42                fedora   63.5 KiB
+ perl-FFI-CheckLib                           noarch 0.31-8.fc42                 fedora   60.3 KiB
+ perl-File-Compare                           noarch 1.100.800-520.fc42          updates   5.6 KiB
+ perl-File-Listing                           noarch 6.16-5.fc42                 fedora   41.2 KiB
+ perl-File-ShareDir                          noarch 1.118-13.fc42               fedora   56.2 KiB
+ perl-File-Slurper                           noarch 0.014-7.fc42                fedora   28.7 KiB
+ perl-File-Which                             noarch 1.27-13.fc42                fedora   30.4 KiB
+ perl-File-pushd                             noarch 1.016-22.fc42               fedora   35.6 KiB
+ perl-Filesys-Notify-Simple                  noarch 0.14-17.fc42                fedora   12.9 KiB
+ perl-Filter                                 x86_64 2:1.64-513.fc42             fedora  156.7 KiB
+ perl-Filter-Simple                          noarch 0.96-512.fc42               fedora   50.7 KiB
+ perl-FindBin                                noarch 1.54-520.fc42               updates   6.7 KiB
+ perl-Font-AFM                               noarch 1.20-50.fc42                fedora   44.8 KiB
+ perl-GD                                     x86_64 2.83-3.fc42                 fedora  399.2 KiB
+ perl-GDGraph                                noarch 1:1.56-8.fc42               fedora  428.2 KiB
+ perl-GDTextUtil                             noarch 0.86-58.fc42                fedora   62.0 KiB
+ perl-GSSAPI                                 x86_64 0.28-48.fc42                fedora  120.7 KiB
+ perl-Geography-Countries                    noarch 2009041301-42.fc42          fedora   27.2 KiB
+ perl-GnuPG-Interface                        noarch 1.04-6.fc42                 fedora  163.3 KiB
+ perl-Graph                                  noarch 0.97.27-5.fc42              fedora  301.6 KiB
+ perl-GraphViz2                              noarch 2.67-8.fc42                 fedora  209.3 KiB
+ perl-HTML-Form                              noarch 6.12-2.fc42                 fedora   87.3 KiB
+ perl-HTML-FormatText-WithLinks              noarch 0.15-30.fc42                fedora   17.5 KiB
+ perl-HTML-FormatText-WithLinks-AndTables    noarch 0.07-27.fc42                fedora   28.8 KiB
+ perl-HTML-Formatter                         noarch 2.16-27.fc42                fedora  128.6 KiB
+ perl-HTML-Gumbo                             x86_64 0.18-17.fc42                fedora   57.4 KiB
+ perl-HTML-Mason                             noarch 1:1.60-7.fc42               fedora  898.8 KiB
+ perl-HTML-Mason-PSGIHandler                 noarch 0.53-36.fc42                fedora   26.4 KiB
+ perl-HTML-Parser                            x86_64 3.83-2.fc42                 fedora  277.7 KiB
+ perl-HTML-Quoted                            noarch 0.04-36.fc42                fedora   12.3 KiB
+ perl-HTML-RewriteAttributes                 noarch 0.06-3.fc42                 fedora   20.9 KiB
+ perl-HTML-Scrubber                          noarch 0.19-17.fc42                fedora   65.2 KiB
+ perl-HTML-Tagset                            noarch 3.24-3.fc42                 fedora   18.7 KiB
+ perl-HTML-Tree                              noarch 1:5.07-28.fc42              fedora  474.8 KiB
+ perl-HTTP-Cookies                           noarch 6.11-5.fc42                 fedora   73.4 KiB
+ perl-HTTP-Date                              noarch 6.06-6.fc42                 fedora   41.2 KiB
+ perl-HTTP-Entity-Parser                     noarch 0.25-14.fc42                fedora   50.0 KiB
+ perl-HTTP-Headers-ActionPack                noarch 0.09-12.fc42                fedora  133.4 KiB
+ perl-HTTP-Headers-Fast                      noarch 0.22-19.fc42                fedora   41.7 KiB
+ perl-HTTP-Message                           noarch 7.01-1.fc42                 updates 215.4 KiB
+ perl-HTTP-MultiPartParser                   noarch 0.02-25.fc42                fedora   21.9 KiB
+ perl-HTTP-Negotiate                         noarch 6.01-40.fc42                fedora   27.6 KiB
+ perl-Hash-MoreUtils                         noarch 0.06-22.fc42                fedora   24.5 KiB
+ perl-Hash-MultiValue                        noarch 0.16-32.fc42                fedora   47.6 KiB
+ perl-Hash-Ordered                           noarch 0.014-6.fc42                fedora   91.8 KiB
+ perl-Hash-Util                              x86_64 0.32-520.fc42               updates  55.0 KiB
+ perl-Hash-Util-FieldHash                    x86_64 1.27-520.fc42               updates  62.5 KiB
+ perl-Heap                                   noarch 0.80-47.fc42                fedora   63.1 KiB
+ perl-I18N-LangTags                          noarch 0.45-520.fc42               updates  82.3 KiB
+ perl-I18N-Langinfo                          x86_64 0.24-520.fc42               updates  34.7 KiB
+ perl-IO-Compress                            noarch 2.213-3.fc42                fedora    1.0 MiB
+ perl-IO-HTML                                noarch 1.004-14.fc42               fedora   45.2 KiB
+ perl-IO-Handle-Util                         noarch 0.02-20.fc42                fedora   38.8 KiB
+ perl-IO-String                              noarch 1.08-52.fc42                fedora   16.8 KiB
+ perl-IO-Tty                                 x86_64 1.20-6.fc42                 fedora   84.8 KiB
+ perl-IO-stringy                             noarch 2.113-16.fc42               fedora  125.2 KiB
+ perl-IPC-Run3                               noarch 0.049-3.fc42                fedora   60.3 KiB
+ perl-IPC-ShareLite                          x86_64 0.17-48.fc42                fedora   50.9 KiB
+ perl-IPC-Signal                             noarch 1.00-43.fc42                fedora    5.4 KiB
+ perl-IPC-SysV                               x86_64 2.09-513.fc42               fedora   73.7 KiB
+ perl-IPC-System-Simple                      noarch 1.30-15.fc42                fedora   71.7 KiB
+ perl-Image-Base                             noarch 1.17-31.fc42                fedora   35.3 KiB
+ perl-Image-Info                             noarch 1.45-2.fc42                 fedora  172.2 KiB
+ perl-Image-Xbm                              noarch 1.11-2.fc42                 fedora   33.4 KiB
+ perl-Image-Xpm                              noarch 1.13-26.fc42                fedora   27.2 KiB
+ perl-Import-Into                            noarch 1.002005-28.fc42            fedora   20.0 KiB
+ perl-JSON                                   noarch 4.10-7.fc42                 fedora  270.5 KiB
+ perl-JSON-MaybeXS                           noarch 1.004008-3.fc42             fedora   45.8 KiB
+ perl-JSON-PP                                noarch 1:4.16-513.fc42             fedora  141.8 KiB
+ perl-JSON-XS                                x86_64 1:4.04-1.fc42               updates 267.0 KiB
+ perl-JavaScript-Minifier-XS                 x86_64 0.15-12.fc42                fedora   49.5 KiB
+ perl-LDAP                                   noarch 1:0.68-15.fc42              fedora  938.1 KiB
+ perl-LWP-MediaTypes                         noarch 6.04-20.fc42                fedora   79.0 KiB
+ perl-Lexical-SealRequireHints               x86_64 0.012-9.fc42                fedora   42.9 KiB
+ perl-Lingua-EN-Sentence                     noarch 0.34-6.fc42                 fedora   41.8 KiB
+ perl-Linux-Inotify2                         x86_64 2.3-12.fc42                 fedora   53.0 KiB
+ perl-Linux-Pid                              x86_64 0.04-58.fc42                fedora   14.4 KiB
+ perl-List-MoreUtils                         noarch 0.430-13.fc42               fedora  162.6 KiB
+ perl-List-MoreUtils-XS                      x86_64 0.430-16.fc42               fedora  162.6 KiB
+ perl-Locale-Maketext                        noarch 1.33-513.fc42               fedora  171.3 KiB
+ perl-Locale-Maketext-Fuzzy                  noarch 0.11-32.fc42                fedora   20.4 KiB
+ perl-Locale-Maketext-Lexicon                noarch 1.00-35.fc42                fedora  299.8 KiB
+ perl-Locale-PO                              noarch 0.27-29.fc42                fedora   32.0 KiB
+ perl-Log-Any                                noarch 1.717-5.fc42                fedora  186.5 KiB
+ perl-Log-Dispatch                           noarch 2.71-6.fc42                 fedora  142.9 KiB
+ perl-Log-Dispatch-Perl                      noarch 0.05-16.fc42                fedora   28.7 KiB
+ perl-MIME-Charset                           noarch 1.013.1-7.fc42              fedora  104.4 KiB
+ perl-MIME-Lite                              noarch 3.033-14.fc42               fedora  245.9 KiB
+ perl-MIME-Types                             noarch 2.27-1.fc42                 fedora  184.8 KiB
+ perl-MIME-tools                             noarch 5.515-3.fc42                fedora  507.0 KiB
+ perl-MRO-Compat                             noarch 0.15-11.fc42                fedora   43.0 KiB
+ perl-Mail-Message                           noarch 3.016-2.fc42                fedora    1.2 MiB
+ perl-Mail-POP3Client                        noarch 2.21-10.fc42                fedora   60.3 KiB
+ perl-Mail-Sender                            noarch 1:0.903-26.fc42             fedora  160.6 KiB
+ perl-Mail-Sendmail                          noarch 0.80-23.fc42                fedora   65.0 KiB
+ perl-Mail-Transport                         noarch 3.005-13.fc42               fedora  106.3 KiB
+ perl-MailTools                              noarch 2.22-2.fc42                 fedora  203.5 KiB
+ perl-Module-Implementation                  noarch 0.09-41.fc42                fedora   24.7 KiB
+ perl-Module-Load                            noarch 1:0.36-512.fc42             fedora   14.9 KiB
+ perl-Module-Pluggable                       noarch 2:6.3-2.fc42                fedora   56.1 KiB
+ perl-Module-Refresh                         noarch 0.18-10.fc42                fedora    9.8 KiB
+ perl-Module-Runtime                         noarch 0.016-24.fc42               fedora   30.4 KiB
+ perl-Module-Runtime-Conflicts               noarch 0.003-26.fc42               fedora   26.4 KiB
+ perl-Module-Versions-Report                 noarch 1.06-48.fc42                fedora   11.8 KiB
+ perl-Mojolicious                            noarch 9.39-2.fc42                 fedora    2.8 MiB
+ perl-Moo                                    noarch 2.005005-8.fc42             fedora  168.5 KiB
+ perl-MooX-HandlesVia                        noarch 0.001009-14.fc42            fedora   43.1 KiB
+ perl-MooX-TypeTiny                          noarch 0.002003-12.fc42            fedora   25.1 KiB
+ perl-MooX-Types-MooseLike                   noarch 0.29-29.fc42                fedora   40.6 KiB
+ perl-MooX-Types-MooseLike-Numeric           noarch 1.03-26.fc42                fedora    6.6 KiB
+ perl-MooX-late                              noarch 0.100-10.fc42               fedora   35.1 KiB
+ perl-Moose                                  x86_64 2.2207-6.fc42               fedora    3.4 MiB
+ perl-MooseX-NonMoose                        noarch 0.27-2.fc42                 fedora   59.5 KiB
+ perl-MooseX-Role-Parameterized              noarch 1.11-17.fc42                fedora  130.9 KiB
+ perl-Mouse                                  x86_64 2.5.11-2.fc42               fedora    1.0 MiB
+ perl-NTLM                                   noarch 1.09-40.fc42                fedora   31.2 KiB
+ perl-Net-CIDR                               noarch 0.27-1.fc42                 updates  32.2 KiB
+ perl-Net-HTTP                               noarch 6.24-1.fc42                 updates  76.1 KiB
+ perl-Net-IP                                 noarch 1.26-35.fc42                fedora   89.1 KiB
+ perl-Net-LDAP-SID                           noarch 0.001-26.fc42               fedora   10.8 KiB
+ perl-Net-LDAP-Server                        noarch 0.43-27.fc42                fedora   16.6 KiB
+ perl-Net-LDAP-Server-Test                   noarch 0.22-26.fc42                fedora   38.4 KiB
+ perl-Net-SMTP-SSL                           noarch 1.04-26.fc42                fedora    4.2 KiB
+ perl-Object-Pad                             x86_64 0.820-1.fc42                fedora  396.8 KiB
+ perl-Opcode                                 x86_64 1.65-520.fc42               updates  48.4 KiB
+ perl-POSIX-strftime-Compiler                noarch 0.46-5.fc42                 fedora   39.1 KiB
+ perl-PPI                                    noarch 1.281-2.fc42                fedora  710.1 KiB
+ perl-Package-DeprecationManager             noarch 0.18-6.fc42                 fedora   38.7 KiB
+ perl-Package-Generator                      noarch 1.106-33.fc42               fedora   29.9 KiB
+ perl-Package-Stash                          noarch 0.40-9.fc42                 fedora   55.9 KiB
+ perl-Package-Stash-XS                       x86_64 0.30-10.fc42                fedora   64.2 KiB
+ perl-PadWalker                              x86_64 2.5-16.fc42                 fedora   41.0 KiB
+ perl-Parallel-Prefork                       noarch 0.18-27.fc42                fedora   28.5 KiB
+ perl-Params-Classify                        x86_64 0.015-25.fc42               fedora   51.5 KiB
+ perl-Params-Util                            x86_64 1.102-17.fc42               fedora   58.5 KiB
+ perl-Params-Validate                        x86_64 1.31-10.fc42                fedora  148.9 KiB
+ perl-Params-ValidationCompiler              noarch 0.31-7.fc42                 fedora   91.1 KiB
+ perl-Path-Dispatcher                        noarch 1.08-11.fc42                fedora  118.9 KiB
+ perl-Path-Tiny                              noarch 0.148-1.fc42                fedora  234.5 KiB
+ perl-PerlIO-eol                             x86_64 0.19-8.fc42                 fedora   54.3 KiB
+ perl-PerlIO-utf8_strict                     x86_64 0.010-9.fc42                fedora   41.8 KiB
+ perl-Plack                                  noarch 1.0051-5.fc42               fedora  389.5 KiB
+ perl-Plack-Handler-Apache2                  noarch 1.0051-5.fc42               fedora   15.1 KiB
+ perl-Plack-Handler-FCGI                     noarch 1.0051-5.fc42               fedora   17.6 KiB
+ perl-Plack-Middleware-Test-StashWarnings    noarch 0.08-34.fc42                fedora    9.7 KiB
+ perl-Pod-Html                               noarch 1.35-520.fc42               updates  42.2 KiB
+ perl-Pod-POM                                noarch 2.01-30.fc42                fedora  180.1 KiB
+ perl-Proc-Wait3                             x86_64 0.05-33.fc42                fedora   34.1 KiB
+ perl-RT-Test                                noarch 5.0.7-3.fc42                fedora  153.4 KiB
+ perl-Ref-Util                               noarch 0.204-22.fc42               fedora   31.5 KiB
+ perl-Ref-Util-XS                            x86_64 0.117-25.fc42               fedora   42.1 KiB
+ perl-Regexp-Common                          noarch 2024080801-2.fc42           fedora  462.2 KiB
+ perl-Regexp-Common-net-CIDR                 noarch 0.03-29.fc42                fedora    3.1 KiB
+ perl-Regexp-IPv6                            noarch 0.03-41.fc42                fedora    4.1 KiB
+ perl-Role-Basic                             noarch 0.16-1.fc42                 fedora   57.6 KiB
+ perl-Role-Tiny                              noarch 2.002004-13.fc42            fedora   61.7 KiB
+ perl-Safe                                   noarch 2.46-520.fc42               updates  30.6 KiB
+ perl-Safe-Isa                               noarch 1.000010-21.fc42            fedora   13.4 KiB
+ perl-Scope-Guard                            noarch 0.21-29.fc42                fedora   15.3 KiB
+ perl-Scope-Upper                            x86_64 0.34-8.fc42                 fedora  131.9 KiB
+ perl-Server-Starter                         noarch 0.35-17.fc42                fedora   45.9 KiB
+ perl-Set-IntSpan                            noarch 1.19-35.fc42                fedora   63.0 KiB
+ perl-Set-Object                             x86_64 1.42-12.fc42                fedora  103.4 KiB
+ perl-Set-Tiny                               noarch 0.06-3.fc42                 fedora   19.0 KiB
+ perl-Signal-Mask                            noarch 0.008-33.fc42               fedora   27.3 KiB
+ perl-Specio                                 noarch 0.50-1.fc42                 fedora  329.3 KiB
+ perl-Starlet                                noarch 0.31-26.fc42                fedora   34.7 KiB
+ perl-Stream-Buffered                        noarch 0.03-32.fc42                fedora    6.0 KiB
+ perl-String-RewritePrefix                   noarch 0.009-7.fc42                fedora   26.1 KiB
+ perl-String-ShellQuote                      noarch 1.04-45.fc42                fedora   15.2 KiB
+ perl-Sub-Exporter                           noarch 0.991-5.fc42                fedora  194.9 KiB
+ perl-Sub-Exporter-Progressive               noarch 0.001013-26.fc42            fedora   27.3 KiB
+ perl-Sub-HandlesVia                         noarch 0.050002-1.fc42             updates 485.7 KiB
+ perl-Sub-Install                            noarch 0.929-7.fc42                fedora   35.9 KiB
+ perl-Sub-Name                               x86_64 0.28-2.fc42                 fedora   48.9 KiB
+ perl-Sub-Quote                              noarch 2.006008-7.fc42             fedora   65.6 KiB
+ perl-Sub-Uplevel                            noarch 1:0.2800-24.fc42            fedora   53.3 KiB
+ perl-Symbol-Global-Name                     noarch 0.05-34.fc42                fedora    5.9 KiB
+ perl-Sys-Syslog                             x86_64 0.36-513.fc42               fedora   94.7 KiB
+ perl-Task-Weaken                            noarch 1.06-21.fc42                fedora   27.5 KiB
+ perl-TeX-Hyphen                             noarch 1.18-25.fc42                fedora   54.5 KiB
+ perl-Template-Toolkit                       x86_64 3.102-2.fc42                fedora    6.1 MiB
+ perl-Term-ReadLine                          noarch 1.17-520.fc42               updates  17.3 KiB
+ perl-Term-Size-Perl                         x86_64 0.031-21.fc42               fedora   25.4 KiB
+ perl-Term-Table                             noarch 0.025-1.fc42                updates  78.0 KiB
+ perl-Test-Deep                              noarch 1.205-1.fc42                updates 265.7 KiB
+ perl-Test-Email                             noarch 0.07-33.fc42                fedora   23.0 KiB
+ perl-Test-Expect                            noarch 0.34-25.fc42                fedora    9.4 KiB
+ perl-Test-Harness                           noarch 1:3.50-2.fc42               fedora  559.6 KiB
+ perl-Test-LongString                        noarch 0.17-31.fc42                fedora   17.5 KiB
+ perl-Test-MockTime                          noarch 0.17-22.fc42                fedora   10.8 KiB
+ perl-Test-MockTime-HiRes                    noarch 0.08-7.fc42                 fedora   24.8 KiB
+ perl-Test-NoWarnings                        noarch 1.06-10.fc42                fedora   46.4 KiB
+ perl-Test-Simple                            noarch 3:1.302210-1.fc42           fedora    1.7 MiB
+ perl-Test-WWW-Mechanize                     noarch 1.60-7.fc42                 fedora   84.9 KiB
+ perl-Test-WWW-Mechanize-PSGI                noarch 0.39-19.fc42                fedora   38.0 KiB
+ perl-Test-Warn                              noarch 0.37-7.fc42                 fedora   27.2 KiB
+ perl-Text-Autoformat                        noarch 1.750000-17.fc42            fedora   87.3 KiB
+ perl-Text-Balanced                          noarch 2.06-512.fc42               fedora  111.4 KiB
+ perl-Text-Haml                              noarch 0.990118-26.fc42            fedora   56.6 KiB
+ perl-Text-Password-Pronounceable            noarch 0.30-38.fc42                fedora   11.7 KiB
+ perl-Text-Quoted                            noarch 2.10-20.fc42                fedora   14.3 KiB
+ perl-Text-Reform                            noarch 1.20-41.fc42                fedora   83.1 KiB
+ perl-Text-Soundex                           x86_64 3.05-33.fc42                fedora   46.8 KiB
+ perl-Text-Template                          noarch 1.61-7.fc42                 fedora  112.4 KiB
+ perl-Text-Unidecode                         noarch 1.30-26.fc42                fedora  448.7 KiB
+ perl-Text-WikiFormat                        noarch 0.81-30.fc42                fedora   62.1 KiB
+ perl-Text-WordDiff                          noarch 0.09-20.fc42                fedora   65.9 KiB
+ perl-Text-Wrapper                           noarch 1.05-34.fc42                fedora   31.1 KiB
+ perl-Text-vFile-asData                      noarch 0.08-38.fc42                fedora   12.8 KiB
+ perl-Tie                                    noarch 4.6-520.fc42                updates  32.0 KiB
+ perl-Tie-IxHash                             noarch 1.23-40.fc42                fedora   19.6 KiB
+ perl-Tie-RefHash                            noarch 1.41-2.fc42                 fedora   35.9 KiB
+ perl-Time-Duration                          noarch 1.21-18.fc42                fedora   38.6 KiB
+ perl-Time-Duration-Parse                    noarch 0.16-12.fc42                fedora   26.5 KiB
+ perl-Time-HiRes                             x86_64 4:1.9777-512.fc42           fedora  115.8 KiB
+ perl-Time-ParseDate                         noarch 2015.103-30.fc42            fedora   68.6 KiB
+ perl-Time-Piece                             x86_64 1.3401-520.fc42             updates  71.0 KiB
+ perl-TimeDate                               noarch 1:2.33-16.fc42              fedora   95.2 KiB
+ perl-Tree-Simple                            noarch 1.34-13.fc42                fedora  103.6 KiB
+ perl-Try-Tiny                               noarch 0.32-2.fc42                 fedora   67.3 KiB
+ perl-Type-Tiny                              noarch 2.008003-1.fc42             updates   1.0 MiB
+ perl-Types-Serialiser                       noarch 1.01-13.fc42                fedora   22.9 KiB
+ perl-Unicode-Normalize                      x86_64 1.32-512.fc42               fedora  465.1 KiB
+ perl-Unicode-UTF8                           x86_64 0.62-27.fc42                fedora   43.8 KiB
+ perl-User-Identity                          noarch 1.02-7.fc42                 fedora  164.7 KiB
+ perl-Variable-Magic                         x86_64 0.64-4.fc42                 fedora  126.5 KiB
+ perl-WWW-Form-UrlEncoded                    noarch 0.26-18.fc42                fedora   36.5 KiB
+ perl-WWW-Mechanize                          noarch 2.19-2.fc42                 fedora  302.8 KiB
+ perl-WWW-RobotRules                         noarch 6.02-41.fc42                fedora   24.3 KiB
+ perl-Want                                   x86_64 0.29-31.fc42                fedora   58.3 KiB
+ perl-Web-Machine                            noarch 0.17-12.fc42                fedora  130.6 KiB
+ perl-XML-LibXML                             x86_64 1:2.0210-4.fc42             fedora  912.6 KiB
+ perl-XML-NamespaceSupport                   noarch 1.12-25.fc42                fedora   44.7 KiB
+ perl-XML-Parser                             x86_64 2.47-6.fc42                 fedora  649.2 KiB
+ perl-XML-RSS                                noarch 1.63-4.fc42                 fedora  206.3 KiB
+ perl-XML-SAX                                noarch 1.02-18.fc42                fedora  120.2 KiB
+ perl-XML-SAX-Base                           noarch 1.09-25.fc42                fedora  172.7 KiB
+ perl-XML-Simple                             noarch 2.25-22.fc42                fedora  177.6 KiB
+ perl-XS-Parse-Keyword                       x86_64 0.49-1.fc42                 updates 175.2 KiB
+ perl-XS-Parse-Sublike                       x86_64 0.41-1.fc42                 updates 132.0 KiB
+ perl-XString                                x86_64 0.005-15.fc42               fedora   32.9 KiB
+ perl-YAML                                   noarch 1.31-5.fc42                 fedora  188.7 KiB
+ perl-YAML-PP                                noarch 0.39.0-1.fc42               fedora  490.5 KiB
+ perl-asa                                    noarch 1.04-19.fc42                fedora   31.3 KiB
+ perl-autodie                                noarch 2.37-513.fc42               fedora  214.9 KiB
+ perl-boolean                                noarch 0.46-25.fc42                fedora   33.5 KiB
+ perl-common-sense                           x86_64 3.7.5-19.fc42               fedora   47.0 KiB
+ perl-deprecate                              noarch 0.04-520.fc42               updates   6.5 KiB
+ perl-experimental                           noarch 0.034-2.fc42                fedora   42.4 KiB
+ perl-fields                                 noarch 2.27-520.fc42               updates  11.8 KiB
+ perl-libwww-perl                            noarch 6.77-3.fc42                 fedora  521.0 KiB
+ perl-namespace-autoclean                    noarch 0.31-2.fc42                 fedora   43.5 KiB
+ perl-namespace-clean                        noarch 0.27-28.fc42                fedora   38.7 KiB
+ perl-srpm-macros                            noarch 1-57.fc42                   fedora  861.0   B
+ perl-strictures                             noarch 2.000006-21.fc42            fedora   52.0 KiB
+ perl-subs                                   noarch 1.04-520.fc42               updates   2.1 KiB
+ perl-threads                                x86_64 1:2.40-512.fc42             fedora  115.0 KiB
+ perl-version                                x86_64 9:0.99.33-2.fc42            fedora  128.7 KiB
+ perltidy                                    noarch 20250311-1.fc42             fedora    4.1 MiB
+ pyproject-srpm-macros                       noarch 1.22.1-1.fc42               updates   3.2 KiB
+ python-srpm-macros                          noarch 3.13-5.fc42                 updates  51.0 KiB
+ python3-cryptography                        x86_64 44.0.0-3.fc42               fedora    5.0 MiB
+ python3-libvirt                             x86_64 11.0.0-1.fc42               fedora    2.0 MiB
+ python3-pyparsing                           noarch 3.1.2-8.fc42                fedora  996.4 KiB
+ qatlib                                      x86_64 25.08.0-2.fc42              updates 657.7 KiB
+ qatzip-libs                                 x86_64 1.3.1-1.fc42                updates 140.4 KiB
+ qemu-audio-alsa                             x86_64 2:9.2.4-2.fc42              updates  28.5 KiB
+ qemu-audio-dbus                             x86_64 2:9.2.4-2.fc42              updates 268.0 KiB
+ qemu-audio-jack                             x86_64 2:9.2.4-2.fc42              updates  19.9 KiB
+ qemu-audio-oss                              x86_64 2:9.2.4-2.fc42              updates  19.7 KiB
+ qemu-audio-pa                               x86_64 2:9.2.4-2.fc42              updates  27.8 KiB
+ qemu-audio-pipewire                         x86_64 2:9.2.4-2.fc42              updates  44.6 KiB
+ qemu-audio-sdl                              x86_64 2:9.2.4-2.fc42              updates  19.7 KiB
+ qemu-audio-spice                            x86_64 2:9.2.4-2.fc42              updates  15.7 KiB
+ qemu-block-blkio                            x86_64 2:9.2.4-2.fc42              updates  36.1 KiB
+ qemu-block-curl                             x86_64 2:9.2.4-2.fc42              updates  32.2 KiB
+ qemu-block-dmg                              x86_64 2:9.2.4-2.fc42              updates  11.2 KiB
+ qemu-block-gluster                          x86_64 2:9.2.4-2.fc42              updates  31.5 KiB
+ qemu-block-iscsi                            x86_64 2:9.2.4-2.fc42              updates  50.5 KiB
+ qemu-block-nfs                              x86_64 2:9.2.4-2.fc42              updates  28.8 KiB
+ qemu-block-rbd                              x86_64 2:9.2.4-2.fc42              updates  40.9 KiB
+ qemu-block-ssh                              x86_64 2:9.2.4-2.fc42              updates  42.5 KiB
+ qemu-char-baum                              x86_64 2:9.2.4-2.fc42              updates  19.5 KiB
+ qemu-char-spice                             x86_64 2:9.2.4-2.fc42              updates  20.4 KiB
+ qemu-common                                 x86_64 2:9.2.4-2.fc42              updates   2.6 MiB
+ qemu-device-display-qxl                     x86_64 2:9.2.4-2.fc42              updates  88.6 KiB
+ qemu-device-display-vhost-user-gpu          x86_64 2:9.2.4-2.fc42              updates 746.1 KiB
+ qemu-device-display-virtio-gpu              x86_64 2:9.2.4-2.fc42              updates  71.2 KiB
+ qemu-device-display-virtio-gpu-ccw          x86_64 2:9.2.4-2.fc42              updates  11.4 KiB
+ qemu-device-display-virtio-gpu-gl           x86_64 2:9.2.4-2.fc42              updates  46.3 KiB
+ qemu-device-display-virtio-gpu-pci          x86_64 2:9.2.4-2.fc42              updates  15.5 KiB
+ qemu-device-display-virtio-gpu-pci-gl       x86_64 2:9.2.4-2.fc42              updates  11.0 KiB
+ qemu-device-display-virtio-gpu-pci-rutabaga x86_64 2:9.2.4-2.fc42              updates  11.2 KiB
+ qemu-device-display-virtio-gpu-rutabaga     x86_64 2:9.2.4-2.fc42              updates  38.3 KiB
+ qemu-device-display-virtio-vga              x86_64 2:9.2.4-2.fc42              updates  19.7 KiB
+ qemu-device-display-virtio-vga-gl           x86_64 2:9.2.4-2.fc42              updates  11.2 KiB
+ qemu-device-display-virtio-vga-rutabaga     x86_64 2:9.2.4-2.fc42              updates  11.2 KiB
+ qemu-device-usb-host                        x86_64 2:9.2.4-2.fc42              updates  48.8 KiB
+ qemu-device-usb-redirect                    x86_64 2:9.2.4-2.fc42              updates  68.8 KiB
+ qemu-device-usb-smartcard                   x86_64 2:9.2.4-2.fc42              updates  32.6 KiB
+ qemu-img                                    x86_64 2:9.2.4-2.fc42              updates  23.2 MiB
+ qemu-pr-helper                              x86_64 2:9.2.4-2.fc42              updates 973.2 KiB
+ qemu-system-x86                             x86_64 2:9.2.4-2.fc42              updates   0.0   B
+ qemu-system-x86-core                        x86_64 2:9.2.4-2.fc42              updates  54.9 MiB
+ qemu-ui-curses                              x86_64 2:9.2.4-2.fc42              updates  39.6 KiB
+ qemu-ui-egl-headless                        x86_64 2:9.2.4-2.fc42              updates  15.5 KiB
+ qemu-ui-gtk                                 x86_64 2:9.2.4-2.fc42              updates  78.3 KiB
+ qemu-ui-opengl                              x86_64 2:9.2.4-2.fc42              updates  36.3 KiB
+ qemu-ui-sdl                                 x86_64 2:9.2.4-2.fc42              updates  44.8 KiB
+ qemu-ui-spice-app                           x86_64 2:9.2.4-2.fc42              updates  15.4 KiB
+ qemu-ui-spice-core                          x86_64 2:9.2.4-2.fc42              updates  59.8 KiB
+ qt5-srpm-macros                             noarch 5.15.18-1.fc42              updates 500.0   B
+ qt6-srpm-macros                             noarch 6.10.2-1.fc42               updates 472.0   B
+ redhat-rpm-config                           noarch 342-4.fc42                  updates 185.5 KiB
+ rgb                                         x86_64 1.1.0-2.fc42                fedora   30.0 KiB
+ rt                                          noarch 5.0.7-3.fc42                fedora   39.7 MiB
+ rt-mailgate                                 noarch 5.0.7-3.fc42                fedora   33.6 KiB
+ rust-srpm-macros                            noarch 28.4-1.fc42                 updates   5.5 KiB
+ rutabaga-gfx-ffi                            x86_64 0.1.3-3.fc42                fedora  607.3 KiB
+ scrub                                       x86_64 2.6.1-10.fc42               fedora  126.3 KiB
+ seabios-bin                                 noarch 1.17.0-8.fc42               updates 960.8 KiB
+ seavgabios-bin                              noarch 1.17.0-8.fc42               updates 366.8 KiB
+ sombok                                      x86_64 2.4.0-23.fc42               fedora  131.7 KiB
+ spice-server                                x86_64 0.15.1-8.fc42               fedora    1.1 MiB
+ swtpm                                       x86_64 0.10.1-1.fc42               updates  53.2 KiB
+ swtpm-libs                                  x86_64 0.10.1-1.fc42               updates 132.3 KiB
+ swtpm-selinux                               noarch 0.10.1-1.fc42               updates 252.4 KiB
+ swtpm-tools                                 x86_64 0.10.1-1.fc42               updates 274.1 KiB
+ systemd-container                           x86_64 257.13-1.fc42               updates   2.2 MiB
+ systemtap-sdt-devel                         x86_64 5.4-1.fc42                  updates 184.0 KiB
+ systemtap-sdt-dtrace                        x86_64 5.4-1.fc42                  updates 180.6 KiB
+ thrift                                      x86_64 0.20.0-3.fc41               fedora    4.8 MiB
+ tree-sitter-srpm-macros                     noarch 0.1.0-8.fc42                fedora    6.5 KiB
+ usbredir                                    x86_64 0.15.0-1.fc42               fedora  106.1 KiB
+ virglrenderer                               x86_64 1.1.0-2.fc42                fedora    1.1 MiB
+ virt-manager-common                         noarch 5.0.0-2.fc42                fedora    6.2 MiB
+ virtiofsd                                   x86_64 1.13.3-1.fc42               updates   2.5 MiB
+ xen-libs                                    x86_64 4.19.5-2.fc42               updates   1.8 MiB
+ xen-licenses                                x86_64 4.19.5-2.fc42               updates 340.2 KiB
+ zfs-fuse                                    x86_64 0.7.2.2-32.fc42             fedora    6.8 MiB
+ zig-srpm-macros                             noarch 1-4.fc42                    fedora    1.1 KiB
+ zlib-ng                                     x86_64 2.2.5-2.fc42                updates 157.0 KiB
+ zstd                                        x86_64 1.5.7-1.fc42                fedora    1.7 MiB
+將安裝弱依賴項目：
+ apr-util-openssl                            x86_64 1.6.3-25.fc42               updates  19.4 KiB
+ edk2-shell-x64                              noarch 20250812-21.fc42            updates 949.3 KiB
+ nbdkit                                      x86_64 1.42.11-1.fc42              updates   0.0   B
+ nbdkit-curl-plugin                          x86_64 1.42.11-1.fc42              updates  58.0 KiB
+ nbdkit-ssh-plugin                           x86_64 1.42.11-1.fc42              updates  41.5 KiB
+ perl-CPAN-Meta                              noarch 2.150010-512.fc42           fedora  592.2 KiB
+ perl-HTTP-Parser-XS                         x86_64 0.17-34.fc42                fedora   45.7 KiB
+ perl-IO-Compress-Brotli                     x86_64 0.004001-15.fc42            fedora   36.0 KiB
+ perl-Lexical-Var                            x86_64 0.010-8.fc42                fedora   53.6 KiB
+ perl-Term-Size-Any                          noarch 0.002-44.fc42               fedora    8.0 KiB
+ perl-Type-Tiny-XS                           x86_64 0.025-10.fc42               fedora   87.9 KiB
+ perl-Unicode-LineBreak                      x86_64 2019.001-23.fc42            fedora  260.5 KiB
+ perl-devel                                  x86_64 4:5.40.4-520.fc42           updates   8.0 MiB
+ perl-doc                                    noarch 5.40.4-520.fc42             updates  11.1 MiB
+ qatlib-service                              x86_64 25.08.0-2.fc42              updates  68.8 KiB
+ qemu-kvm-core                               x86_64 2:9.2.4-2.fc42              updates   0.0   B
+
+處理事項摘要：
+ 正在安裝：       596 軟體包
+
+傳入的軟體包總大小為 137 MiB。需要下載 137 MiB。
+經這次操作後，會額外使用 479 MiB（安裝 479 MiB，移除 0 B）。
+[  1/596] virt-install-0:5.0.0-2.fc42.n 100% |  26.2 KiB/s |  41.3 KiB |  00m02s
+[  2/596] numactl-0:2.0.19-2.fc42.x86_6 100% |  44.3 KiB/s |  69.9 KiB |  00m02s
+[  3/596] hwloc-0:2.12.0-1.fc42.x86_64  100% | 293.1 KiB/s | 223.9 KiB |  00m01s
+[  4/596] rt-tests-0:5.0.7-3.fc42.noarc 100% | 314.8 KiB/s | 810.5 KiB |  00m03s
+[  5/596] virt-manager-common-0:5.0.0-2 100% | 875.6 KiB/s |   1.2 MiB |  00m01s
+[  6/596] perl-CGI-PSGI-0:0.15-40.fc42. 100% |  23.4 KiB/s |  16.4 KiB |  00m01s
+[  7/596] perl-DBD-SQLite-0:1.76-2.fc42 100% | 282.1 KiB/s | 199.7 KiB |  00m01s
+[  8/596] perl-Encode-HanExtra-0:0.23-4 100% |   2.3 MiB/s |   1.3 MiB |  00m01s
+[  9/596] perl-GnuPG-Interface-0:1.04-6 100% | 141.6 KiB/s |  77.4 KiB |  00m01s
+[ 10/596] perl-GraphViz2-0:2.67-8.fc42. 100% | 156.2 KiB/s |  77.3 KiB |  00m00s
+[ 11/596] perl-HTTP-Cookies-0:6.11-5.fc 100% | 138.5 KiB/s |  37.2 KiB |  00m00s
+[ 12/596] perl-IPC-Run3-0:0.049-3.fc42. 100% | 156.4 KiB/s |  38.2 KiB |  00m00s
+[ 13/596] perl-HTML-Mason-1:1.60-7.fc42 100% | 725.6 KiB/s | 367.9 KiB |  00m01s
+[ 14/596] perl-Net-LDAP-Server-Test-0:0 100% |  84.2 KiB/s |  22.1 KiB |  00m00s
+[ 15/596] perl-JSON-0:4.10-7.fc42.noarc 100% | 191.4 KiB/s |  94.3 KiB |  00m00s
+[ 16/596] perl-Plack-Handler-Apache2-0: 100% |  68.6 KiB/s |  17.7 KiB |  00m00s
+[ 17/596] perl-Plack-0:1.0051-5.fc42.no 100% | 466.8 KiB/s | 230.6 KiB |  00m00s
+[ 18/596] perl-RT-Test-0:5.0.7-3.fc42.n 100% | 163.1 KiB/s |  46.0 KiB |  00m00s
+[ 19/596] perl-Set-Tiny-0:0.06-3.fc42.n 100% |  64.2 KiB/s |  16.7 KiB |  00m00s
+[ 20/596] perl-String-ShellQuote-0:1.04 100% |  73.4 KiB/s |  18.5 KiB |  00m00s
+[ 21/596] perl-Test-Expect-0:0.34-25.fc 100% |  53.1 KiB/s |  13.4 KiB |  00m00s
+[ 22/596] perl-Test-MockTime-0:0.17-22. 100% |  49.5 KiB/s |  14.3 KiB |  00m00s
+[ 23/596] perl-Test-MockTime-HiRes-0:0. 100% |  74.7 KiB/s |  18.7 KiB |  00m00s
+[ 24/596] perl-Test-Harness-1:3.50-2.fc 100% | 567.8 KiB/s | 277.1 KiB |  00m00s
+[ 25/596] perl-Test-Warn-0:0.37-7.fc42. 100% |  72.9 KiB/s |  20.3 KiB |  00m00s
+[ 26/596] perl-Test-Simple-3:1.302210-1 100% |   1.7 MiB/s | 861.5 KiB |  00m00s
+[ 27/596] perl-libwww-perl-0:6.77-3.fc4 100% | 414.7 KiB/s | 207.4 KiB |  00m01s
+[ 28/596] rt-0:5.0.7-3.fc42.noarch      100% |   7.3 MiB/s |  12.8 MiB |  00m02s
+[ 29/596] python3-libvirt-0:11.0.0-1.fc 100% | 229.6 KiB/s | 363.5 KiB |  00m02s
+[ 30/596] hwloc-libs-0:2.12.0-1.fc42.x8 100% |   1.2 MiB/s |   2.1 MiB |  00m02s
+[ 31/596] perl-MooX-HandlesVia-0:0.0010 100% | 126.4 KiB/s |  32.4 KiB |  00m00s
+[ 32/596] perl-MooX-late-0:0.100-10.fc4 100% |  87.2 KiB/s |  22.9 KiB |  00m00s
+[ 33/596] perl-Moo-0:2.005005-8.fc42.no 100% | 132.2 KiB/s |  66.0 KiB |  00m00s
+[ 34/596] perl-Data-Section-Simple-0:0. 100% |  73.3 KiB/s |  19.9 KiB |  00m00s
+[ 35/596] perl-File-Which-0:1.27-13.fc4 100% |  82.2 KiB/s |  21.6 KiB |  00m00s
+[ 36/596] perl-autodie-0:2.37-513.fc42. 100% | 199.5 KiB/s |  96.9 KiB |  00m00s
+[ 37/596] perl-Graph-0:0.97.27-5.fc42.n 100% | 260.9 KiB/s | 127.6 KiB |  00m00s
+[ 38/596] mod_perl-0:2.0.13-9.fc42.x86_ 100% |   5.1 MiB/s |   3.0 MiB |  00m01s
+[ 39/596] perl-CHI-0:0.61-11.fc42.noarc 100% | 225.8 KiB/s | 110.0 KiB |  00m00s
+[ 40/596] perl-Class-Container-0:0.13-2 100% | 118.9 KiB/s |  33.7 KiB |  00m00s
+[ 41/596] perl-Exception-Class-0:1.45-1 100% | 167.4 KiB/s |  43.5 KiB |  00m00s
+[ 42/596] perl-Cache-Cache-0:1.08-31.fc 100% | 168.3 KiB/s |  83.1 KiB |  00m00s
+[ 43/596] perl-HTML-Parser-0:3.83-2.fc4 100% | 250.3 KiB/s | 124.7 KiB |  00m00s
+[ 44/596] perl-Log-Any-0:1.717-5.fc42.n 100% | 200.7 KiB/s |  99.9 KiB |  00m00s
+[ 45/596] perl-Params-Validate-0:1.31-1 100% | 137.2 KiB/s |  67.8 KiB |  00m00s
+[ 46/596] perl-HTTP-Date-0:6.06-6.fc42. 100% |  92.5 KiB/s |  24.3 KiB |  00m00s
+[ 47/596] perl-Convert-ASN1-0:0.34-5.fc 100% | 224.7 KiB/s |  59.3 KiB |  00m00s
+[ 48/596] perl-YAML-0:1.31-5.fc42.noarc 100% | 162.3 KiB/s |  86.2 KiB |  00m01s
+[ 49/596] perl-Data-Dump-0:1.25-12.fc42 100% | 114.7 KiB/s |  32.6 KiB |  00m00s
+[ 50/596] perl-Net-LDAP-SID-0:0.001-26. 100% |  54.4 KiB/s |  14.1 KiB |  00m00s
+[ 51/596] perl-Net-LDAP-Server-0:0.43-2 100% |  68.5 KiB/s |  17.6 KiB |  00m00s
+[ 52/596] perl-LDAP-1:0.68-15.fc42.noar 100% | 737.6 KiB/s | 385.8 KiB |  00m01s
+[ 53/596] perl-Apache-LogFormat-Compile 100% |  88.4 KiB/s |  22.5 KiB |  00m00s
+[ 54/596] perl-CGI-Compile-0:0.27-2.fc4 100% | 143.7 KiB/s |  35.4 KiB |  00m00s
+[ 55/596] perl-CGI-Emulate-PSGI-0:0.23- 100% |  95.1 KiB/s |  24.5 KiB |  00m00s
+[ 56/596] perl-Cookie-Baker-0:0.12-5.fc 100% |  78.6 KiB/s |  21.1 KiB |  00m00s
+[ 57/596] perl-Devel-StackTrace-1:2.05- 100% | 124.3 KiB/s |  30.6 KiB |  00m00s
+[ 58/596] perl-Devel-StackTrace-AsHTML- 100% |  99.4 KiB/s |  24.9 KiB |  00m00s
+[ 59/596] perl-Filesys-Notify-Simple-0: 100% |  57.9 KiB/s |  14.6 KiB |  00m00s
+[ 60/596] perl-HTTP-Entity-Parser-0:0.2 100% | 122.9 KiB/s |  31.0 KiB |  00m00s
+[ 61/596] perl-HTTP-Headers-Fast-0:0.22 100% |  90.9 KiB/s |  23.6 KiB |  00m00s
+[ 62/596] perl-Hash-MultiValue-0:0.16-3 100% |  98.7 KiB/s |  26.6 KiB |  00m00s
+[ 63/596] perl-Module-Refresh-0:0.18-10 100% |  49.6 KiB/s |  14.4 KiB |  00m00s
+[ 64/596] perl-Stream-Buffered-0:0.03-3 100% |  47.7 KiB/s |  12.8 KiB |  00m00s
+[ 65/596] perl-Time-HiRes-4:1.9777-512. 100% | 234.7 KiB/s |  57.5 KiB |  00m00s
+[ 66/596] perl-Try-Tiny-0:0.32-2.fc42.n 100% | 147.7 KiB/s |  37.7 KiB |  00m00s
+[ 67/596] perl-WWW-Form-UrlEncoded-0:0. 100% |  84.2 KiB/s |  23.9 KiB |  00m00s
+[ 68/596] perl-Email-Abstract-0:3.010-5 100% | 129.7 KiB/s |  35.4 KiB |  00m00s
+[ 69/596] perl-Test-Email-0:0.07-33.fc4 100% |  76.3 KiB/s |  19.4 KiB |  00m00s
+[ 70/596] perl-Test-NoWarnings-0:1.06-1 100% | 104.1 KiB/s |  26.6 KiB |  00m00s
+[ 71/596] perl-Mojolicious-0:9.39-2.fc4 100% |   1.9 MiB/s |   1.0 MiB |  00m01s
+[ 72/596] perl-Test-WWW-Mechanize-0:1.6 100% | 139.8 KiB/s |  35.1 KiB |  00m00s
+[ 73/596] perl-Test-WWW-Mechanize-PSGI- 100% |  97.7 KiB/s |  25.3 KiB |  00m00s
+[ 74/596] perl-Class-Accessor-Chained-0 100% |  52.4 KiB/s |  13.5 KiB |  00m00s
+[ 75/596] perl-Expect-Simple-0:0.04-48. 100% |  94.5 KiB/s |  24.0 KiB |  00m00s
+[ 76/596] perl-threads-1:2.40-512.fc42. 100% | 234.9 KiB/s |  58.0 KiB |  00m00s
+[ 77/596] perl-Sub-Uplevel-1:0.2800-24. 100% | 109.1 KiB/s |  27.9 KiB |  00m00s
+[ 78/596] perl-JSON-PP-1:4.16-513.fc42. 100% | 135.7 KiB/s |  65.5 KiB |  00m00s
+[ 79/596] perl-Encode-Locale-0:1.05-31. 100% |  76.0 KiB/s |  18.5 KiB |  00m00s
+[ 80/596] perl-File-Listing-0:6.16-5.fc 100% |  97.9 KiB/s |  24.7 KiB |  00m00s
+[ 81/596] perl-HTTP-Negotiate-0:6.01-40 100% |  77.1 KiB/s |  19.5 KiB |  00m00s
+[ 82/596] perl-LWP-MediaTypes-0:6.04-20 100% | 125.2 KiB/s |  32.9 KiB |  00m00s
+[ 83/596] perl-Module-Load-1:0.36-512.f 100% |  71.4 KiB/s |  17.3 KiB |  00m00s
+[ 84/596] perl-NTLM-0:1.09-40.fc42.noar 100% |  81.5 KiB/s |  21.7 KiB |  00m00s
+[ 85/596] perl-WWW-RobotRules-0:6.02-41 100% |  75.2 KiB/s |  19.5 KiB |  00m00s
+[ 86/596] perl-Business-Hours-0:0.13-20 100% |  90.7 KiB/s |  23.4 KiB |  00m00s
+[ 87/596] mod_fcgid-0:2.3.9-35.fc42.x86 100% | 148.2 KiB/s |  75.1 KiB |  00m01s
+[ 88/596] perl-Apache-Session-0:1.94-14 100% | 206.5 KiB/s | 102.4 KiB |  00m00s
+[ 89/596] perl-CSS-Minifier-XS-0:0.13-1 100% | 113.3 KiB/s |  30.8 KiB |  00m00s
+[ 90/596] perl-CSS-Squish-0:0.10-43.fc4 100% |  67.8 KiB/s |  18.0 KiB |  00m00s
+[ 91/596] perl-Calendar-Simple-0:2.1.0- 100% |  61.8 KiB/s |  16.3 KiB |  00m00s
+[ 92/596] perl-Class-Accessor-0:0.51-22 100% | 112.0 KiB/s |  28.3 KiB |  00m00s
+[ 93/596] perl-Clone-0:0.47-2.fc42.x86_ 100% |  83.7 KiB/s |  21.9 KiB |  00m00s
+[ 94/596] perl-Crypt-Eksblowfish-0:0.00 100% | 110.3 KiB/s |  51.5 KiB |  00m00s
+[ 95/596] perl-Crypt-X509-0:0.55-6.fc42 100% |  59.9 KiB/s |  26.0 KiB |  00m00s
+[ 96/596] perl-DBIx-SearchBuilder-0:1.8 100% | 208.2 KiB/s | 118.7 KiB |  00m01s
+[ 97/596] perl-Data-GUID-0:0.051-7.fc42 100% |  91.3 KiB/s |  22.6 KiB |  00m00s
+[ 98/596] perl-Data-Page-0:2.03-18.fc42 100% |  83.6 KiB/s |  21.5 KiB |  00m00s
+[ 99/596] perl-Data-ICal-0:0.24-17.fc42 100% |  53.8 KiB/s |  71.8 KiB |  00m01s
+[100/596] perl-Data-Page-Pageset-0:1.02 100% |  12.2 KiB/s |  14.5 KiB |  00m01s
+[101/596] perl-Devel-GlobalDestruction- 100% |  40.7 KiB/s |  17.1 KiB |  00m00s
+[102/596] perl-DateTime-2:1.66-1.fc42.x 100% |  97.7 KiB/s | 132.5 KiB |  00m01s
+[103/596] perl-DateTime-Format-Natural- 100% | 130.1 KiB/s |  84.4 KiB |  00m01s
+[104/596] perl-Digest-SHA-1:6.04-513.fc 100% | 258.1 KiB/s |  62.2 KiB |  00m00s
+[105/596] perl-Email-Address-0:1.913-7. 100% |  33.0 KiB/s |  40.4 KiB |  00m01s
+[106/596] perl-Email-Address-List-0:0.0 100% |  14.3 KiB/s |  16.1 KiB |  00m01s
+[107/596] perl-File-ShareDir-0:1.118-13 100% | 115.5 KiB/s |  29.7 KiB |  00m00s
+[108/596] perl-Encode-Detect-0:1.01-49. 100% |  63.5 KiB/s |  87.1 KiB |  00m01s
+[109/596] perl-GDTextUtil-0:0.86-58.fc4 100% | 148.9 KiB/s |  38.7 KiB |  00m00s
+[110/596] perl-HTML-FormatText-WithLink 100% |  79.2 KiB/s |  20.7 KiB |  00m00s
+[111/596] perl-GDGraph-1:1.56-8.fc42.no 100% | 334.1 KiB/s | 176.1 KiB |  00m01s
+[112/596] perl-HTML-Gumbo-0:0.18-17.fc4 100% | 121.7 KiB/s |  33.8 KiB |  00m00s
+[113/596] perl-HTML-Mason-PSGIHandler-0 100% |  78.2 KiB/s |  20.2 KiB |  00m00s
+[114/596] perl-HTML-Quoted-0:0.04-36.fc 100% |  53.4 KiB/s |  13.7 KiB |  00m00s
+[115/596] perl-HTML-RewriteAttributes-0 100% |  79.4 KiB/s |  20.4 KiB |  00m00s
+[116/596] perl-HTML-Scrubber-0:0.19-17. 100% | 119.5 KiB/s |  31.5 KiB |  00m00s
+[117/596] perl-JavaScript-Minifier-XS-0 100% | 112.4 KiB/s |  30.7 KiB |  00m00s
+[118/596] perl-List-MoreUtils-0:0.430-1 100% | 234.1 KiB/s |  61.8 KiB |  00m00s
+[119/596] perl-Locale-Maketext-Fuzzy-0: 100% |  70.8 KiB/s |  18.2 KiB |  00m00s
+[120/596] perl-Locale-Maketext-0:1.33-5 100% | 191.5 KiB/s |  93.7 KiB |  00m00s
+[121/596] perl-Locale-PO-0:0.27-29.fc42 100% |  75.2 KiB/s |  19.8 KiB |  00m00s
+[122/596] perl-Locale-Maketext-Lexicon- 100% | 262.2 KiB/s | 134.0 KiB |  00m01s
+[123/596] perl-Log-Dispatch-Perl-0:0.05 100% |  77.8 KiB/s |  20.3 KiB |  00m00s
+[124/596] perl-Log-Dispatch-0:2.71-6.fc 100% | 166.6 KiB/s |  84.0 KiB |  00m01s
+[125/596] perl-MIME-Types-0:2.27-1.fc42 100% | 146.5 KiB/s |  71.1 KiB |  00m00s
+[126/596] perl-MIME-tools-0:5.515-3.fc4 100% | 456.3 KiB/s | 235.0 KiB |  00m01s
+[127/596] perl-Module-Pluggable-2:6.3-2 100% | 130.1 KiB/s |  31.9 KiB |  00m00s
+[128/596] perl-MailTools-0:2.22-2.fc42. 100% | 209.8 KiB/s | 107.8 KiB |  00m01s
+[129/596] perl-Module-Runtime-0:0.016-2 100% |  93.9 KiB/s |  22.8 KiB |  00m00s
+[130/596] perl-Module-Versions-Report-0 100% |  56.7 KiB/s |  15.0 KiB |  00m00s
+[131/596] perl-MooseX-NonMoose-0:0.27-2 100% | 123.1 KiB/s |  33.2 KiB |  00m00s
+[132/596] perl-Moose-0:2.2207-6.fc42.x8 100% |   1.6 MiB/s |   1.3 MiB |  00m01s
+[133/596] perl-MooseX-Role-Parameterize 100% | 114.8 KiB/s |  72.0 KiB |  00m01s
+[134/596] perl-Net-IP-0:1.26-35.fc42.no 100% |  76.7 KiB/s |  35.3 KiB |  00m00s
+[135/596] perl-PerlIO-eol-0:0.19-8.fc42 100% | 119.1 KiB/s |  31.1 KiB |  00m00s
+[136/596] perl-Plack-Handler-FCGI-0:1.0 100% |  64.0 KiB/s |  17.4 KiB |  00m00s
+[137/596] perl-Path-Dispatcher-0:1.08-1 100% | 160.7 KiB/s |  80.2 KiB |  00m00s
+[138/596] perl-Plack-Middleware-Test-St 100% |  54.8 KiB/s |  14.1 KiB |  00m00s
+[139/596] perl-Regexp-Common-net-CIDR-0 100% |  43.0 KiB/s |  11.0 KiB |  00m00s
+[140/596] perl-Regexp-IPv6-0:0.03-41.fc 100% |  45.5 KiB/s |  11.6 KiB |  00m00s
+[141/596] perl-Regexp-Common-0:20240808 100% | 366.5 KiB/s | 185.1 KiB |  00m01s
+[142/596] perl-Role-Basic-0:0.16-1.fc42 100% | 123.4 KiB/s |  33.1 KiB |  00m00s
+[143/596] perl-Scope-Upper-0:0.34-8.fc4 100% | 213.3 KiB/s |  58.2 KiB |  00m00s
+[144/596] perl-Starlet-0:0.31-26.fc42.n 100% |  76.5 KiB/s |  21.0 KiB |  00m00s
+[145/596] perl-Symbol-Global-Name-0:0.0 100% |  48.1 KiB/s |  12.0 KiB |  00m00s
+[146/596] perl-Text-Password-Pronouncea 100% |  53.6 KiB/s |  14.0 KiB |  00m00s
+[147/596] perl-Sub-Exporter-0:0.991-5.f 100% | 159.9 KiB/s |  77.6 KiB |  00m00s
+[148/596] perl-Text-Quoted-0:2.10-20.fc 100% |  61.0 KiB/s |  15.5 KiB |  00m00s
+[149/596] perl-Text-Template-0:1.61-7.f 100% | 244.3 KiB/s |  59.1 KiB |  00m00s
+[150/596] perl-Text-WikiFormat-0:0.81-3 100% | 141.9 KiB/s |  37.2 KiB |  00m00s
+[151/596] perl-Text-WordDiff-0:0.09-20. 100% | 152.6 KiB/s |  38.9 KiB |  00m00s
+[152/596] perl-Text-Wrapper-0:1.05-34.f 100% |  83.1 KiB/s |  21.7 KiB |  00m00s
+[153/596] perl-Time-ParseDate-0:2015.10 100% | 149.7 KiB/s |  38.3 KiB |  00m00s
+[154/596] perl-TimeDate-1:2.33-16.fc42. 100% | 238.1 KiB/s |  57.6 KiB |  00m00s
+[155/596] perl-Tree-Simple-0:1.34-13.fc 100% | 201.6 KiB/s |  51.2 KiB |  00m00s
+[156/596] perl-Web-Machine-0:0.17-12.fc 100% | 142.0 KiB/s |  69.6 KiB |  00m00s
+[157/596] perl-XML-RSS-0:1.63-4.fc42.no 100% | 162.2 KiB/s |  80.6 KiB |  00m00s
+[158/596] perl-XML-Simple-0:2.25-22.fc4 100% | 163.7 KiB/s |  79.2 KiB |  00m00s
+[159/596] perl-namespace-autoclean-0:0. 100% | 102.1 KiB/s |  26.3 KiB |  00m00s
+[160/596] rt-mailgate-0:5.0.7-3.fc42.no 100% |  92.6 KiB/s |  23.6 KiB |  00m00s
+[161/596] perl-Class-Method-Modifiers-0 100% | 188.6 KiB/s |  49.8 KiB |  00m00s
+[162/596] perl-Import-Into-0:1.002005-2 100% |  65.6 KiB/s |  17.3 KiB |  00m00s
+[163/596] perl-Role-Tiny-0:2.002004-13. 100% | 127.7 KiB/s |  31.9 KiB |  00m00s
+[164/596] perl-Sub-Quote-0:2.006008-7.f 100% | 134.0 KiB/s |  34.7 KiB |  00m00s
+[165/596] perl-Data-Perl-0:0.002011-16. 100% | 225.5 KiB/s |  60.9 KiB |  00m00s
+[166/596] perl-strictures-0:2.000006-21 100% | 112.7 KiB/s |  29.4 KiB |  00m00s
+[167/596] perl-IPC-System-Simple-0:1.30 100% | 160.2 KiB/s |  38.8 KiB |  00m00s
+[168/596] perl-Tie-RefHash-0:1.41-2.fc4 100% |  96.3 KiB/s |  23.6 KiB |  00m00s
+[169/596] perl-Heap-0:0.80-47.fc42.noar 100% | 168.7 KiB/s |  44.7 KiB |  00m00s
+[170/596] perl-Set-Object-0:1.42-12.fc4 100% | 214.9 KiB/s |  56.3 KiB |  00m00s
+[171/596] perl-BSD-Resource-0:1.291.100 100% | 173.3 KiB/s |  45.9 KiB |  00m00s
+[172/596] perl-Linux-Pid-0:0.04-58.fc42 100% |  62.3 KiB/s |  15.7 KiB |  00m00s
+[173/596] perl-Cache-FastMmap-0:1.57-14 100% | 217.8 KiB/s |  57.5 KiB |  00m00s
+[174/596] perl-Carp-Assert-0:0.22-7.fc4 100% |  88.7 KiB/s |  22.5 KiB |  00m00s
+[175/596] perl-Data-UUID-0:1.227-4.fc42 100% | 111.5 KiB/s |  28.7 KiB |  00m00s
+[176/596] perl-Digest-JHash-0:0.10-30.f 100% |  70.2 KiB/s |  18.1 KiB |  00m00s
+[177/596] perl-Hash-MoreUtils-0:0.06-22 100% |  65.4 KiB/s |  17.1 KiB |  00m00s
+[178/596] perl-JSON-MaybeXS-0:1.004008- 100% | 108.4 KiB/s |  27.2 KiB |  00m00s
+[179/596] perl-MooX-Types-MooseLike-0:0 100% |  95.0 KiB/s |  23.8 KiB |  00m00s
+[180/596] perl-MooX-Types-MooseLike-Num 100% |  47.4 KiB/s |  12.1 KiB |  00m00s
+[181/596] perl-String-RewritePrefix-0:0 100% |  74.9 KiB/s |  19.5 KiB |  00m00s
+[182/596] perl-Time-Duration-0:1.21-18. 100% |  51.0 KiB/s |  24.7 KiB |  00m00s
+[183/596] perl-Time-Duration-Parse-0:0. 100% |  76.6 KiB/s |  20.1 KiB |  00m00s
+[184/596] perl-IPC-ShareLite-0:0.17-48. 100% |  62.6 KiB/s |  31.7 KiB |  00m01s
+[185/596] perl-Class-Data-Inheritable-0 100% |  47.7 KiB/s |  12.9 KiB |  00m00s
+[186/596] perl-HTML-Tagset-0:3.24-3.fc4 100% |  63.4 KiB/s |  18.4 KiB |  00m00s
+[187/596] perl-Sys-Syslog-0:0.36-513.fc 100% | 190.2 KiB/s |  46.6 KiB |  00m00s
+[188/596] perl-Module-Implementation-0: 100% |  76.5 KiB/s |  19.1 KiB |  00m00s
+[189/596] perl-Text-Soundex-0:3.05-33.f 100% | 118.7 KiB/s |  29.7 KiB |  00m00s
+[190/596] perl-POSIX-strftime-Compiler- 100% |  92.4 KiB/s |  23.7 KiB |  00m00s
+[191/596] perl-File-pushd-0:1.016-22.fc 100% |  90.2 KiB/s |  23.3 KiB |  00m00s
+[192/596] perl-Sub-Name-0:0.28-2.fc42.x 100% | 115.9 KiB/s |  29.3 KiB |  00m00s
+[193/596] perl-Linux-Inotify2-0:2.3-12. 100% | 102.8 KiB/s |  29.1 KiB |  00m00s
+[194/596] perl-HTTP-MultiPartParser-0:0 100% |  58.8 KiB/s |  17.0 KiB |  00m00s
+[195/596] perl-Email-MIME-0:1.954-3.fc4 100% | 189.7 KiB/s |  53.5 KiB |  00m00s
+[196/596] perl-Email-Simple-0:2.218-7.f 100% | 138.2 KiB/s |  35.1 KiB |  00m00s
+[197/596] perl-MRO-Compat-0:0.15-11.fc4 100% |  94.9 KiB/s |  25.4 KiB |  00m00s
+[198/596] perl-CPAN-Meta-YAML-0:0.020-2 100% | 109.0 KiB/s |  26.8 KiB |  00m00s
+[199/596] perl-Mail-Message-0:3.016-2.f 100% | 946.5 KiB/s | 484.6 KiB |  00m01s
+[200/596] perl-IO-Compress-0:2.213-3.fc 100% | 594.7 KiB/s | 305.7 KiB |  00m01s
+[201/596] perl-experimental-0:0.034-2.f 100% | 106.3 KiB/s |  27.0 KiB |  00m00s
+[202/596] perl-Unicode-Normalize-0:1.32 100% | 153.5 KiB/s |  74.1 KiB |  00m00s
+[203/596] perl-Mail-POP3Client-0:2.21-1 100% | 111.9 KiB/s |  28.5 KiB |  00m00s
+[204/596] perl-Carp-Assert-More-0:2.8.0 100% |  56.2 KiB/s |  24.9 KiB |  00m00s
+[205/596] perl-Test-LongString-0:0.17-3 100% |  65.7 KiB/s |  17.2 KiB |  00m00s
+[206/596] perl-Digest-HMAC-0:1.05-2.fc4 100% |  77.6 KiB/s |  22.6 KiB |  00m00s
+[207/596] perl-WWW-Mechanize-0:2.19-2.f 100% | 311.6 KiB/s | 154.9 KiB |  00m00s
+[208/596] perl-Expect-0:1.38-3.fc42.noa 100% | 157.5 KiB/s |  81.0 KiB |  00m01s
+[209/596] perl-IPC-SysV-0:2.09-513.fc42 100% | 168.7 KiB/s |  40.8 KiB |  00m00s
+[210/596] perl-Set-IntSpan-0:1.19-35.fc 100% | 120.0 KiB/s |  31.2 KiB |  00m00s
+[211/596] perl-DB_File-0:1.859-513.fc42 100% | 159.4 KiB/s |  81.0 KiB |  00m01s
+[212/596] perl-Class-Mix-0:0.006-23.fc4 100% |  36.3 KiB/s |  17.3 KiB |  00m00s
+[213/596] perl-Cache-Simple-TimedExpiry 100% |  46.8 KiB/s |  11.9 KiB |  00m00s
+[214/596] perl-Class-ReturnValue-0:0.55 100% |  56.3 KiB/s |  14.8 KiB |  00m00s
+[215/596] perl-Want-0:0.29-31.fc42.x86_ 100% | 123.8 KiB/s |  35.9 KiB |  00m00s
+[216/596] perl-version-9:0.99.33-2.fc42 100% | 247.9 KiB/s |  63.0 KiB |  00m00s
+[217/596] perl-DBIx-DBSchema-0:0.47-8.f 100% | 127.9 KiB/s |  65.6 KiB |  00m01s
+[218/596] perl-Sub-Install-0:0.929-7.fc 100% |  93.2 KiB/s |  22.6 KiB |  00m00s
+[219/596] perl-Text-vFile-asData-0:0.08 100% |  63.4 KiB/s |  16.0 KiB |  00m00s
+[220/596] perl-Dist-CheckConflicts-0:0. 100% |  90.6 KiB/s |  23.2 KiB |  00m00s
+[221/596] perl-Params-ValidationCompile 100% | 143.2 KiB/s |  37.2 KiB |  00m00s
+[222/596] perl-DateTime-HiRes-0:0.04-8. 100% |  80.9 KiB/s |  20.1 KiB |  00m00s
+[223/596] perl-boolean-0:0.46-25.fc42.n 100% |  86.8 KiB/s |  22.0 KiB |  00m00s
+[224/596] perl-Specio-0:0.50-1.fc42.noa 100% | 312.5 KiB/s | 157.8 KiB |  00m01s
+[225/596] perl-Sub-Exporter-Progressive 100% |  80.3 KiB/s |  21.0 KiB |  00m00s
+[226/596] perl-Class-Inspector-0:1.36-1 100% | 122.7 KiB/s |  30.3 KiB |  00m00s
+[227/596] perl-HTML-FormatText-WithLink 100% |  64.0 KiB/s |  17.2 KiB |  00m00s
+[228/596] perl-GD-0:2.83-3.fc42.x86_64  100% | 350.0 KiB/s | 179.2 KiB |  00m01s
+[229/596] perl-HTML-Tree-1:5.07-28.fc42 100% | 403.9 KiB/s | 208.0 KiB |  00m01s
+[230/596] perl-Alien-LibGumbo-0:0.05-12 100% |  64.0 KiB/s |  15.9 KiB |  00m00s
+[231/596] gumbo-parser-1:0.12.1-3.fc42. 100% | 271.8 KiB/s | 135.1 KiB |  00m00s
+[232/596] perl-Exporter-Tiny-0:1.006002 100% | 196.6 KiB/s |  51.3 KiB |  00m00s
+[233/596] perl-List-MoreUtils-XS-0:0.43 100% | 233.5 KiB/s |  61.9 KiB |  00m00s
+[234/596] perl-Lingua-EN-Sentence-0:0.3 100% |  99.9 KiB/s |  26.8 KiB |  00m00s
+[235/596] perl-PPI-0:1.281-2.fc42.noarc 100% | 738.6 KiB/s | 367.8 KiB |  00m00s
+[236/596] perl-Text-Haml-0:0.990118-26. 100% | 100.3 KiB/s |  25.9 KiB |  00m00s
+[237/596] perl-Template-Toolkit-0:3.102 100% |   2.4 MiB/s |   1.3 MiB |  00m01s
+[238/596] perl-Mail-Sender-1:0.903-26.f 100% | 193.8 KiB/s |  50.6 KiB |  00m00s
+[239/596] perl-Mail-Sendmail-0:0.80-23. 100% | 138.6 KiB/s |  35.9 KiB |  00m00s
+[240/596] perl-MIME-Lite-0:3.033-14.fc4 100% | 190.1 KiB/s |  93.9 KiB |  00m00s
+[241/596] perl-Convert-BinHex-0:1.125-3 100% | 169.2 KiB/s |  43.7 KiB |  00m00s
+[242/596] perl-Net-SMTP-SSL-0:1.04-26.f 100% |  45.6 KiB/s |  11.7 KiB |  00m00s
+[243/596] perl-Class-Load-0:0.25-27.fc4 100% | 105.7 KiB/s |  27.4 KiB |  00m00s
+[244/596] perl-Class-Load-XS-0:0.10-27. 100% |  91.4 KiB/s |  22.8 KiB |  00m00s
+[245/596] perl-Data-OptList-0:0.114-6.f 100% | 109.9 KiB/s |  26.8 KiB |  00m00s
+[246/596] perl-Devel-OverloadInfo-0:0.0 100% |  79.7 KiB/s |  20.3 KiB |  00m00s
+[247/596] perl-Devel-PartialDump-0:0.20 100% | 105.9 KiB/s |  26.6 KiB |  00m00s
+[248/596] perl-Eval-Closure-0:0.14-25.f 100% |  96.0 KiB/s |  23.8 KiB |  00m00s
+[249/596] perl-Filter-Simple-0:0.96-512 100% | 109.4 KiB/s |  27.0 KiB |  00m00s
+[250/596] perl-Module-Runtime-Conflicts 100% |  76.2 KiB/s |  20.1 KiB |  00m00s
+[251/596] perl-Package-DeprecationManag 100% |  95.3 KiB/s |  24.2 KiB |  00m00s
+[252/596] perl-Package-Stash-0:0.40-9.f 100% | 121.0 KiB/s |  32.5 KiB |  00m00s
+[253/596] perl-Package-Stash-XS-0:0.30- 100% | 142.8 KiB/s |  36.0 KiB |  00m00s
+[254/596] perl-Params-Util-0:1.102-17.f 100% | 135.1 KiB/s |  32.7 KiB |  00m00s
+[255/596] perl-namespace-clean-0:0.27-2 100% | 132.5 KiB/s |  34.2 KiB |  00m00s
+[256/596] perl-MooX-TypeTiny-0:0.002003 100% |  78.1 KiB/s |  19.8 KiB |  00m00s
+[257/596] perl-FCGI-ProcManager-0:0.28- 100% | 120.3 KiB/s |  33.9 KiB |  00m00s
+[258/596] perl-Parallel-Prefork-0:0.18- 100% |  83.4 KiB/s |  21.2 KiB |  00m00s
+[259/596] perl-Server-Starter-0:0.35-17 100% | 101.1 KiB/s |  25.5 KiB |  00m00s
+[260/596] perl-Package-Generator-0:1.10 100% |  92.6 KiB/s |  22.4 KiB |  00m00s
+[261/596] perl-Text-Autoformat-0:1.7500 100% | 155.3 KiB/s |  44.4 KiB |  00m00s
+[262/596] perl-Algorithm-Diff-0:1.2010- 100% | 164.5 KiB/s |  46.4 KiB |  00m00s
+[263/596] perl-IO-Handle-Util-0:0.02-20 100% |  95.1 KiB/s |  26.7 KiB |  00m00s
+[264/596] perl-DateTime-Format-Mail-1:0 100% |  94.0 KiB/s |  26.8 KiB |  00m00s
+[265/596] perl-HTTP-Headers-ActionPack- 100% | 110.6 KiB/s |  85.4 KiB |  00m01s
+[266/596] perl-DateTime-Format-W3CDTF-0 100% |  81.9 KiB/s |  21.8 KiB |  00m00s
+[267/596] perl-XML-NamespaceSupport-0:1 100% | 101.4 KiB/s |  25.8 KiB |  00m00s
+[268/596] perl-XML-Parser-0:2.47-6.fc42 100% | 460.2 KiB/s | 236.6 KiB |  00m01s
+[269/596] perl-XML-SAX-0:1.02-18.fc42.n 100% | 235.4 KiB/s |  62.4 KiB |  00m00s
+[270/596] perl-B-Hooks-EndOfScope-0:0.2 100% | 165.8 KiB/s |  43.1 KiB |  00m00s
+[271/596] perl-XString-0:0.005-15.fc42. 100% |  85.9 KiB/s |  22.7 KiB |  00m00s
+[272/596] perl-common-sense-0:3.7.5-19. 100% | 117.1 KiB/s |  29.8 KiB |  00m00s
+[273/596] perl-Email-Address-XS-0:1.05- 100% | 155.3 KiB/s |  38.7 KiB |  00m00s
+[274/596] perl-Text-Unidecode-0:1.30-26 100% | 346.2 KiB/s | 181.4 KiB |  00m01s
+[275/596] perl-Email-MIME-ContentType-0 100% |  97.8 KiB/s |  25.3 KiB |  00m00s
+[276/596] perl-Email-MIME-Encodings-0:1 100% |  75.3 KiB/s |  19.7 KiB |  00m00s
+[277/596] perl-Email-MessageID-0:1.408- 100% |  40.2 KiB/s |  20.2 KiB |  00m01s
+[278/596] perl-Email-Date-Format-0:1.00 100% |  69.7 KiB/s |  18.8 KiB |  00m00s
+[279/596] perl-HTML-Formatter-0:2.16-27 100% | 190.7 KiB/s |  50.9 KiB |  00m00s
+[280/596] perl-IO-stringy-0:2.113-16.fc 100% | 242.4 KiB/s |  62.1 KiB |  00m00s
+[281/596] perl-Mail-Transport-0:3.005-1 100% | 225.3 KiB/s |  59.0 KiB |  00m00s
+[282/596] perl-Compress-Raw-Bzip2-0:2.2 100% | 147.7 KiB/s |  36.3 KiB |  00m00s
+[283/596] perl-HTML-Form-0:6.12-2.fc42. 100% | 186.8 KiB/s |  46.3 KiB |  00m00s
+[284/596] perl-User-Identity-0:1.02-7.f 100% | 160.7 KiB/s |  85.0 KiB |  00m01s
+[285/596] perl-IO-Tty-0:1.20-6.fc42.x86 100% | 172.1 KiB/s |  42.3 KiB |  00m00s
+[286/596] perl-Params-Classify-0:0.015- 100% | 115.1 KiB/s |  30.7 KiB |  00m00s
+[287/596] libdb-0:5.3.28-64.fc42.x86_64 100% |   1.5 MiB/s | 775.9 KiB |  00m01s
+[288/596] perl-Ref-Util-0:0.204-22.fc42 100% |  90.6 KiB/s |  23.5 KiB |  00m00s
+[289/596] perl-DBD-Pg-0:3.18.0-6.fc42.x 100% | 435.0 KiB/s | 220.1 KiB |  00m01s
+[290/596] perl-Class-XSAccessor-0:1.19- 100% | 181.2 KiB/s |  46.4 KiB |  00m00s
+[291/596] perl-Safe-Isa-0:1.000010-21.f 100% |  56.9 KiB/s |  14.5 KiB |  00m00s
+[292/596] perl-Alien-Base-0:2.84-2.fc42 100% | 135.0 KiB/s |  67.1 KiB |  00m00s
+[293/596] perl-Task-Weaken-0:1.06-21.fc 100% |  84.9 KiB/s |  20.8 KiB |  00m00s
+[294/596] perl-YAML-PP-0:0.39.0-1.fc42. 100% | 295.4 KiB/s | 151.2 KiB |  00m01s
+[295/596] perl-AppConfig-0:1.71-32.fc42 100% | 158.6 KiB/s |  79.0 KiB |  00m00s
+[296/596] perl-Image-Info-0:1.45-2.fc42 100% | 184.8 KiB/s |  90.5 KiB |  00m00s
+[297/596] perl-Class-Tiny-0:1.008-13.fc 100% | 104.7 KiB/s |  28.6 KiB |  00m00s
+[298/596] perl-Devel-LexAlias-0:0.05-39 100% |  65.0 KiB/s |  16.3 KiB |  00m00s
+[299/596] perl-Pod-POM-0:2.01-30.fc42.n 100% | 192.5 KiB/s |  96.8 KiB |  00m01s
+[300/596] perl-Text-Balanced-0:2.06-512 100% | 199.2 KiB/s |  48.8 KiB |  00m00s
+[301/596] perltidy-0:20250311-1.fc42.no 100% |   1.6 MiB/s | 848.1 KiB |  00m01s
+[302/596] perl-Filter-2:1.64-513.fc42.x 100% | 164.0 KiB/s |  86.0 KiB |  00m01s
+[303/596] perl-Class-Accessor-Lite-0:0. 100% |  56.6 KiB/s |  14.4 KiB |  00m00s
+[304/596] perl-Proc-Wait3-0:0.05-33.fc4 100% |  91.7 KiB/s |  23.7 KiB |  00m00s
+[305/596] perl-Scope-Guard-0:0.21-29.fc 100% |  54.4 KiB/s |  14.9 KiB |  00m00s
+[306/596] perl-Signal-Mask-0:0.008-33.f 100% |  66.7 KiB/s |  20.6 KiB |  00m00s
+[307/596] perl-Text-Reform-0:1.20-41.fc 100% | 160.7 KiB/s |  42.9 KiB |  00m00s
+[308/596] perl-IO-String-0:1.08-52.fc42 100% |  62.0 KiB/s |  17.1 KiB |  00m00s
+[309/596] perl-asa-0:1.04-19.fc42.noarc 100% |  62.6 KiB/s |  23.0 KiB |  00m00s
+[310/596] perl-XML-SAX-Base-0:1.09-25.f 100% |  77.5 KiB/s |  29.2 KiB |  00m00s
+[311/596] perl-Variable-Magic-0:0.64-4. 100% | 147.9 KiB/s |  55.0 KiB |  00m00s
+[312/596] perl-Font-AFM-0:1.20-50.fc42. 100% |  80.8 KiB/s |  21.0 KiB |  00m00s
+[313/596] perl-Geography-Countries-0:20 100% |  73.2 KiB/s |  21.2 KiB |  00m00s
+[314/596] perl-Hash-Ordered-0:0.014-6.f 100% | 142.8 KiB/s |  40.7 KiB |  00m00s
+[315/596] perl-Devel-CallChecker-0:0.00 100% |  92.2 KiB/s |  23.7 KiB |  00m00s
+[316/596] perl-Ref-Util-XS-0:0.117-25.f 100% |  91.1 KiB/s |  23.6 KiB |  00m00s
+[317/596] perl-Capture-Tiny-0:0.50-2.fc 100% | 135.5 KiB/s |  34.2 KiB |  00m00s
+[318/596] libpq-0:16.4-2.fc42.x86_64    100% | 518.6 KiB/s | 251.0 KiB |  00m00s
+[319/596] perl-FFI-CheckLib-0:0.31-8.fc 100% | 125.1 KiB/s |  31.5 KiB |  00m00s
+[320/596] perl-Tie-IxHash-0:1.23-40.fc4 100% |  68.0 KiB/s |  17.8 KiB |  00m00s
+[321/596] perl-Image-Xbm-0:1.11-2.fc42. 100% |  75.9 KiB/s |  18.9 KiB |  00m00s
+[322/596] perl-Path-Tiny-0:0.148-1.fc42 100% | 136.9 KiB/s |  72.6 KiB |  00m01s
+[323/596] perl-Image-Xpm-0:1.13-26.fc42 100% |  78.3 KiB/s |  20.1 KiB |  00m00s
+[324/596] rgb-0:1.1.0-2.fc42.x86_64     100% |  73.7 KiB/s |  18.3 KiB |  00m00s
+[325/596] perl-Devel-Caller-0:2.07-8.fc 100% |  73.3 KiB/s |  19.0 KiB |  00m00s
+[326/596] perl-XML-LibXML-1:2.0210-4.fc 100% | 694.3 KiB/s | 351.3 KiB |  00m01s
+[327/596] perl-IPC-Signal-0:1.00-43.fc4 100% |  47.7 KiB/s |  12.3 KiB |  00m00s
+[328/596] perl-TeX-Hyphen-0:1.18-25.fc4 100% | 140.5 KiB/s |  35.8 KiB |  00m00s
+[329/596] perl-DynaLoader-Functions-0:0 100% |  71.2 KiB/s |  18.7 KiB |  00m00s
+[330/596] perl-Env-0:1.06-512.fc42.noar 100% |  79.7 KiB/s |  19.7 KiB |  00m00s
+[331/596] perl-PerlIO-utf8_strict-0:0.0 100% | 100.4 KiB/s |  25.4 KiB |  00m00s
+[332/596] perl-Unicode-UTF8-0:0.62-27.f 100% | 107.9 KiB/s |  26.6 KiB |  00m00s
+[333/596] perl-Image-Base-0:1.17-31.fc4 100% |  86.5 KiB/s |  22.9 KiB |  00m00s
+[334/596] perl-PadWalker-0:2.5-16.fc42. 100% | 108.7 KiB/s |  27.1 KiB |  00m00s
+[335/596] qemu-kvm-2:9.2.4-2.fc42.x86_6 100% |  26.2 KiB/s |  12.5 KiB |  00m00s
+[336/596] qemu-audio-alsa-2:9.2.4-2.fc4 100% |  36.5 KiB/s |  22.4 KiB |  00m01s
+[337/596] qemu-system-x86-2:9.2.4-2.fc4 100% |  21.5 KiB/s |  14.1 KiB |  00m01s
+[338/596] qemu-audio-dbus-2:9.2.4-2.fc4 100% | 168.3 KiB/s |  70.9 KiB |  00m00s
+[339/596] qemu-audio-jack-2:9.2.4-2.fc4 100% |  93.3 KiB/s |  21.1 KiB |  00m00s
+[340/596] qemu-audio-oss-2:9.2.4-2.fc42 100% | 101.4 KiB/s |  21.2 KiB |  00m00s
+[341/596] qemu-audio-pa-2:9.2.4-2.fc42. 100% | 103.1 KiB/s |  22.7 KiB |  00m00s
+[342/596] qemu-audio-pipewire-2:9.2.4-2 100% | 136.8 KiB/s |  29.3 KiB |  00m00s
+[343/596] qemu-audio-sdl-2:9.2.4-2.fc42 100% |  89.1 KiB/s |  19.7 KiB |  00m00s
+[344/596] qemu-audio-spice-2:9.2.4-2.fc 100% |  89.3 KiB/s |  18.7 KiB |  00m00s
+[345/596] qemu-block-blkio-2:9.2.4-2.fc 100% | 116.7 KiB/s |  25.0 KiB |  00m00s
+[346/596] qemu-block-curl-2:9.2.4-2.fc4 100% | 104.9 KiB/s |  24.0 KiB |  00m00s
+[347/596] qemu-block-dmg-2:9.2.4-2.fc42 100% |  78.7 KiB/s |  16.7 KiB |  00m00s
+[348/596] qemu-block-gluster-2:9.2.4-2. 100% | 110.5 KiB/s |  25.8 KiB |  00m00s
+[349/596] qemu-block-iscsi-2:9.2.4-2.fc 100% | 143.3 KiB/s |  32.7 KiB |  00m00s
+[350/596] qemu-block-nfs-2:9.2.4-2.fc42 100% | 111.3 KiB/s |  24.4 KiB |  00m00s
+[351/596] qemu-block-rbd-2:9.2.4-2.fc42 100% | 133.7 KiB/s |  28.7 KiB |  00m00s
+[352/596] qemu-char-baum-2:9.2.4-2.fc42 100% | 102.2 KiB/s |  21.4 KiB |  00m00s
+[353/596] qemu-block-ssh-2:9.2.4-2.fc42 100% | 118.9 KiB/s |  27.2 KiB |  00m00s
+[354/596] qemu-device-display-qxl-2:9.2 100% | 197.6 KiB/s |  42.1 KiB |  00m00s
+[355/596] qemu-char-spice-2:9.2.4-2.fc4 100% |  86.4 KiB/s |  20.1 KiB |  00m00s
+[356/596] qemu-device-display-virtio-gp 100% | 176.6 KiB/s |  38.0 KiB |  00m00s
+[357/596] qemu-device-display-virtio-gp 100% |  78.5 KiB/s |  16.9 KiB |  00m00s
+[358/596] qemu-device-display-virtio-gp 100% | 133.1 KiB/s |  27.8 KiB |  00m00s
+[359/596] qemu-device-display-vhost-use 100% | 406.9 KiB/s | 255.5 KiB |  00m01s
+[360/596] qemu-device-display-virtio-gp 100% |  81.6 KiB/s |  17.5 KiB |  00m00s
+[361/596] qemu-device-display-virtio-gp 100% |  77.8 KiB/s |  16.4 KiB |  00m00s
+[362/596] qemu-device-display-virtio-gp 100% |  78.0 KiB/s |  16.5 KiB |  00m00s
+[363/596] qemu-device-display-virtio-gp 100% | 118.1 KiB/s |  26.0 KiB |  00m00s
+[364/596] qemu-device-display-virtio-vg 100% |  90.4 KiB/s |  19.1 KiB |  00m00s
+[365/596] qemu-device-display-virtio-vg 100% |  77.4 KiB/s |  16.8 KiB |  00m00s
+[366/596] qemu-device-display-virtio-vg 100% |  81.4 KiB/s |  16.8 KiB |  00m00s
+[367/596] qemu-device-usb-host-2:9.2.4- 100% | 141.2 KiB/s |  30.2 KiB |  00m00s
+[368/596] qemu-device-usb-smartcard-2:9 100% | 110.5 KiB/s |  24.9 KiB |  00m00s
+[369/596] qemu-device-usb-redirect-2:9. 100% | 153.0 KiB/s |  37.0 KiB |  00m00s
+[370/596] qemu-ui-egl-headless-2:9.2.4- 100% |  87.1 KiB/s |  18.5 KiB |  00m00s
+[371/596] qemu-ui-curses-2:9.2.4-2.fc42 100% | 107.0 KiB/s |  24.5 KiB |  00m00s
+[372/596] qemu-ui-opengl-2:9.2.4-2.fc42 100% | 114.6 KiB/s |  25.5 KiB |  00m00s
+[373/596] qemu-ui-gtk-2:9.2.4-2.fc42.x8 100% | 176.1 KiB/s |  40.7 KiB |  00m00s
+[374/596] qemu-ui-sdl-2:9.2.4-2.fc42.x8 100% | 134.7 KiB/s |  28.8 KiB |  00m00s
+[375/596] qemu-ui-spice-app-2:9.2.4-2.f 100% |  78.3 KiB/s |  18.9 KiB |  00m00s
+[376/596] qemu-ui-spice-core-2:9.2.4-2. 100% | 155.4 KiB/s |  35.4 KiB |  00m00s
+[377/596] qemu-common-2:9.2.4-2.fc42.x8 100% |   1.3 MiB/s | 557.9 KiB |  00m00s
+[378/596] qemu-system-x86-core-2:9.2.4- 100% |   5.6 MiB/s |   8.4 MiB |  00m01s
+[379/596] spice-server-0:0.15.1-8.fc42. 100% | 269.7 KiB/s | 390.0 KiB |  00m01s
+[380/596] libiscsi-0:1.20.0-4.fc42.x86_ 100% |  74.5 KiB/s |  90.6 KiB |  00m01s
+[381/596] virglrenderer-0:1.1.0-2.fc42. 100% | 344.7 KiB/s | 393.6 KiB |  00m01s
+[382/596] usbredir-0:0.15.0-1.fc42.x86_ 100% | 191.2 KiB/s |  50.3 KiB |  00m00s
+[383/596] rutabaga-gfx-ffi-0:0.1.3-3.fc 100% | 518.7 KiB/s | 267.1 KiB |  00m01s
+[384/596] libcacard-3:2.8.1-11.fc42.x86 100% | 218.7 KiB/s |  55.3 KiB |  00m00s
+[385/596] libfdt-0:1.7.2-3.fc42.x86_64  100% | 139.3 KiB/s |  35.0 KiB |  00m00s
+[386/596] libpmem-0:2.1.0-3.fc42.x86_64 100% | 212.3 KiB/s | 106.1 KiB |  00m01s
+[387/596] librdmacm-0:55.0-1.fc42.x86_6 100% | 143.4 KiB/s |  71.7 KiB |  00m01s
+[388/596] libslirp-0:4.8.0-3.fc42.x86_6 100% | 155.5 KiB/s |  77.9 KiB |  00m01s
+[389/596] libvirt-0:11.0.0-5.fc42.x86_6 100% |  25.3 KiB/s |  10.5 KiB |  00m00s
+[390/596] ipxe-roms-qemu-0:20240119-2.g 100% |   2.2 MiB/s |   1.7 MiB |  00m01s
+[391/596] libvirt-client-qemu-0:11.0.0- 100% |  75.4 KiB/s |  30.9 KiB |  00m00s
+[392/596] libvirt-daemon-config-network 100% |  58.2 KiB/s |  12.8 KiB |  00m00s
+[393/596] libvirt-client-0:11.0.0-5.fc4 100% | 340.9 KiB/s | 419.0 KiB |  00m01s
+[394/596] libvirt-daemon-config-nwfilte 100% |  99.2 KiB/s |  22.9 KiB |  00m00s
+[395/596] libvirt-daemon-driver-ch-0:11 100% | 984.1 KiB/s | 226.4 KiB |  00m00s
+[396/596] libvirt-daemon-driver-libxl-0 100% |   1.1 MiB/s | 298.9 KiB |  00m00s
+[397/596] libvirt-daemon-0:11.0.0-5.fc4 100% | 185.8 KiB/s | 192.0 KiB |  00m01s
+[398/596] libvirt-daemon-driver-interfa 100% | 314.0 KiB/s | 197.2 KiB |  00m01s
+[399/596] libvirt-daemon-driver-lxc-0:1 100% |   1.3 MiB/s | 312.8 KiB |  00m00s
+[400/596] libvirt-daemon-driver-nodedev 100% | 864.5 KiB/s | 220.5 KiB |  00m00s
+[401/596] libvirt-daemon-driver-nwfilte 100% |   1.0 MiB/s | 233.3 KiB |  00m00s
+[402/596] libvirt-daemon-driver-network 100% | 593.2 KiB/s | 246.8 KiB |  00m00s
+[403/596] libvirt-daemon-driver-storage 100% |  48.5 KiB/s |  10.2 KiB |  00m00s
+[404/596] libvirt-daemon-driver-secret- 100% | 806.0 KiB/s | 194.3 KiB |  00m00s
+[405/596] libvirt-daemon-driver-qemu-0: 100% |   2.1 MiB/s | 960.4 KiB |  00m00s
+[406/596] libvirt-daemon-driver-vbox-0: 100% |   1.1 MiB/s | 266.5 KiB |  00m00s
+[407/596] libvirt-daemon-common-0:11.0. 100% | 545.8 KiB/s | 121.7 KiB |  00m00s
+[408/596] libvirt-daemon-lock-0:11.0.0- 100% | 222.2 KiB/s |  47.1 KiB |  00m00s
+[409/596] libvirt-daemon-log-0:11.0.0-5 100% | 236.9 KiB/s |  50.9 KiB |  00m00s
+[410/596] libvirt-daemon-plugin-lockd-0 100% | 103.5 KiB/s |  21.6 KiB |  00m00s
+[411/596] libvirt-daemon-proxy-0:11.0.0 100% | 811.4 KiB/s | 189.9 KiB |  00m00s
+[412/596] python3-cryptography-0:44.0.0 100% |   1.2 MiB/s |   1.4 MiB |  00m01s
+[413/596] numad-0:0.5-46.20150602git.fc 100% |  64.9 KiB/s |  37.7 KiB |  00m01s
+[414/596] lzop-0:1.04-16.fc42.x86_64    100% | 226.0 KiB/s |  55.6 KiB |  00m00s
+[415/596] mdevctl-0:1.4.0-1.fc42.x86_64 100% |   1.5 MiB/s | 980.6 KiB |  00m01s
+[416/596] libvirt-daemon-driver-storage 100% |   1.0 MiB/s | 251.7 KiB |  00m00s
+[417/596] libvirt-daemon-driver-storage 100% |  98.2 KiB/s |  21.4 KiB |  00m00s
+[418/596] zstd-0:1.5.7-1.fc42.x86_64    100% | 938.0 KiB/s | 485.9 KiB |  00m01s
+[419/596] libvirt-daemon-driver-storage 100% | 108.8 KiB/s |  23.1 KiB |  00m00s
+[420/596] libvirt-daemon-driver-storage 100% |  88.0 KiB/s |  18.5 KiB |  00m00s
+[421/596] libvirt-daemon-driver-storage 100% |  97.9 KiB/s |  20.7 KiB |  00m00s
+[422/596] libvirt-daemon-driver-storage 100% | 104.1 KiB/s |  22.3 KiB |  00m00s
+[423/596] libvirt-daemon-driver-storage 100% |  75.0 KiB/s |  16.1 KiB |  00m00s
+[424/596] libvirt-daemon-driver-storage 100% | 123.1 KiB/s |  26.7 KiB |  00m00s
+[425/596] libvirt-daemon-driver-storage 100% |  84.7 KiB/s |  18.4 KiB |  00m00s
+[426/596] libvirt-daemon-driver-storage 100% |  84.5 KiB/s |  18.4 KiB |  00m00s
+[427/596] scrub-0:2.6.1-10.fc42.x86_64  100% | 175.7 KiB/s |  43.6 KiB |  00m00s
+[428/596] iproute-tc-0:6.12.0-3.fc42.x8 100% | 900.7 KiB/s | 450.4 KiB |  00m01s
+[429/596] zfs-fuse-0:0.7.2.2-32.fc42.x8 100% |   2.3 MiB/s |   1.7 MiB |  00m01s
+[430/596] initscripts-rename-device-0:1 100% |  39.5 KiB/s |  16.8 KiB |  00m00s
+[431/596] initscripts-0:10.26-3.fc42.x8 100% | 303.9 KiB/s | 226.4 KiB |  00m01s
+[432/596] xorriso-0:1.5.8-1.fc42.x86_64 100% | 341.8 KiB/s | 349.3 KiB |  00m01s
+[433/596] stress-ng-0:0.20.00-1.fc42.x8 100% |   3.1 MiB/s |   3.8 MiB |  00m01s
+[434/596] libburn-0:1.5.8-1.fc42.x86_64 100% | 770.4 KiB/s | 171.8 KiB |  00m00s
+[435/596] libisofs-0:1.5.8-2.fc42.x86_6 100% |   1.0 MiB/s | 242.0 KiB |  00m00s
+[436/596] libisoburn-0:1.5.8-1.fc42.x86 100% | 374.4 KiB/s | 456.0 KiB |  00m01s
+[437/596] Judy-0:1.0.5-42.fc42.x86_64   100% | 454.8 KiB/s | 136.9 KiB |  00m00s
+[438/596] SDL2_image-0:2.8.12-1.fc42.x8 100% | 492.1 KiB/s | 108.8 KiB |  00m00s
+[439/596] libxdp-0:1.5.7-1.fc42.x86_64  100% | 320.4 KiB/s |  69.5 KiB |  00m00s
+[440/596] qatzip-libs-0:1.3.1-1.fc42.x8 100% | 293.3 KiB/s |  66.0 KiB |  00m00s
+[441/596] seabios-bin-0:1.17.0-8.fc42.n 100% | 834.3 KiB/s | 189.4 KiB |  00m00s
+[442/596] seavgabios-bin-0:1.17.0-8.fc4 100% | 241.6 KiB/s |  51.5 KiB |  00m00s
+[443/596] qemu-pr-helper-2:9.2.4-2.fc42 100% |   1.3 MiB/s | 341.5 KiB |  00m00s
+[444/596] xen-libs-0:4.19.5-2.fc42.x86_ 100% |   1.4 MiB/s | 647.9 KiB |  00m00s
+[445/596] virtiofsd-0:1.13.3-1.fc42.x86 100% |   4.0 MiB/s |   1.0 MiB |  00m00s
+[446/596] edk2-ovmf-0:20250812-21.fc42. 100% |  13.5 MiB/s |  17.7 MiB |  00m01s
+[447/596] device-mapper-multipath-libs- 100% | 392.8 KiB/s | 292.3 KiB |  00m01s
+[448/596] librados2-2:19.2.3-9.fc42.x86 100% |   9.5 MiB/s |   4.3 MiB |  00m00s
+[449/596] libnfs-0:6.0.2-6.fc42.x86_64  100% | 822.1 KiB/s | 171.8 KiB |  00m00s
+[450/596] libgfapi0-0:11.2-1.fc42.x86_6 100% | 454.3 KiB/s |  94.9 KiB |  00m00s
+[451/596] thrift-0:0.20.0-3.fc41.x86_64 100% |   1.5 MiB/s |   1.7 MiB |  00m01s
+[452/596] libglusterfs0-0:11.2-1.fc42.x 100% |   1.2 MiB/s | 284.5 KiB |  00m00s
+[453/596] libgfrpc0-0:11.2-1.fc42.x86_6 100% | 221.3 KiB/s |  50.0 KiB |  00m00s
+[454/596] librbd1-2:19.2.3-9.fc42.x86_6 100% |   3.0 MiB/s |   3.7 MiB |  00m01s
+[455/596] libgfxdr0-0:11.2-1.fc42.x86_6 100% |  60.5 KiB/s |  24.4 KiB |  00m00s
+[456/596] glusterfs-cli-0:11.2-1.fc42.x 100% | 403.1 KiB/s | 184.2 KiB |  00m00s
+[457/596] glusterfs-fuse-0:11.2-1.fc42. 100% | 600.2 KiB/s | 135.7 KiB |  00m00s
+[458/596] glusterfs-client-xlators-0:11 100% | 527.2 KiB/s | 769.1 KiB |  00m01s
+[459/596] glusterfs-0:11.2-1.fc42.x86_6 100% |   2.3 MiB/s | 582.7 KiB |  00m00s
+[460/596] libblkio-0:1.5.0-5.fc42.x86_6 100% |   1.5 MiB/s | 340.7 KiB |  00m00s
+[461/596] libssh2-0:1.11.1-3.fc42.x86_6 100% | 298.6 KiB/s | 147.2 KiB |  00m00s
+[462/596] libvirt-libs-0:11.0.0-5.fc42. 100% |   4.9 MiB/s |   5.1 MiB |  00m01s
+[463/596] libwsman1-0:2.7.2-12.fc42.x86 100% | 263.7 KiB/s | 129.2 KiB |  00m00s
+[464/596] qatlib-0:25.08.0-2.fc42.x86_6 100% | 198.8 KiB/s | 243.5 KiB |  00m01s
+[465/596] libnbd-0:1.22.5-1.fc42.x86_64 100% | 811.9 KiB/s | 172.9 KiB |  00m00s
+[466/596] swtpm-tools-0:0.10.1-1.fc42.x 100% | 583.9 KiB/s | 121.5 KiB |  00m00s
+[467/596] qemu-img-2:9.2.4-2.fc42.x86_6 100% |   5.5 MiB/s |   2.5 MiB |  00m00s
+[468/596] swtpm-0:0.10.1-1.fc42.x86_64  100% | 174.5 KiB/s |  35.6 KiB |  00m00s
+[469/596] perl-HTTP-Message-0:7.01-1.fc 100% | 455.1 KiB/s | 100.1 KiB |  00m00s
+[470/596] perl-IO-HTML-0:1.004-14.fc42. 100% | 107.3 KiB/s |  27.4 KiB |  00m00s
+[471/596] httpd-filesystem-0:2.4.66-1.f 100% |  57.5 KiB/s |  12.1 KiB |  00m00s
+[472/596] systemd-container-0:257.13-1. 100% |   1.4 MiB/s | 872.7 KiB |  00m01s
+[473/596] httpd-tools-0:2.4.66-1.fc42.x 100% | 381.6 KiB/s |  79.4 KiB |  00m00s
+[474/596] perl-CGI-0:4.69-1.fc42.noarch 100% | 927.7 KiB/s | 202.2 KiB |  00m00s
+[475/596] perl-DBD-MySQL-0:5.013-1.fc42 100% | 597.9 KiB/s | 145.9 KiB |  00m00s
+[476/596] httpd-core-0:2.4.66-1.fc42.x8 100% |   1.7 MiB/s |   1.4 MiB |  00m01s
+[477/596] perl-I18N-LangTags-0:0.45-520 100% | 254.6 KiB/s |  51.7 KiB |  00m00s
+[478/596] perl-Test-Deep-0:1.205-1.fc42 100% |  98.6 KiB/s | 120.2 KiB |  00m01s
+[479/596] perl-Net-CIDR-0:0.27-1.fc42.n 100% | 104.8 KiB/s |  22.3 KiB |  00m00s
+[480/596] perl-Term-ReadLine-0:1.17-520 100% |  89.0 KiB/s |  18.3 KiB |  00m00s
+[481/596] perl-English-0:1.11-520.fc42. 100% |  61.8 KiB/s |  12.8 KiB |  00m00s
+[482/596] perl-Pod-Html-0:1.35-520.fc42 100% | 135.8 KiB/s |  28.7 KiB |  00m00s
+[483/596] perl-Net-HTTP-0:6.24-1.fc42.n 100% | 185.6 KiB/s |  39.2 KiB |  00m00s
+[484/596] perl-Cpanel-JSON-XS-0:4.40-1. 100% | 675.1 KiB/s | 150.6 KiB |  00m00s
+[485/596] perl-JSON-XS-1:4.04-1.fc42.x8 100% | 483.7 KiB/s | 107.4 KiB |  00m00s
+[486/596] perl-Tie-0:4.6-520.fc42.noarc 100% | 129.9 KiB/s |  26.9 KiB |  00m00s
+[487/596] perl-deprecate-0:0.04-520.fc4 100% |  64.4 KiB/s |  13.8 KiB |  00m00s
+[488/596] perl-Types-Serialiser-0:1.01- 100% |  39.5 KiB/s |  19.4 KiB |  00m00s
+[489/596] perl-Term-Table-0:0.025-1.fc4 100% | 201.9 KiB/s |  43.0 KiB |  00m00s
+[490/596] perl-Time-Piece-0:1.3401-520. 100% | 187.4 KiB/s |  39.5 KiB |  00m00s
+[491/596] perl-Benchmark-0:1.25-520.fc4 100% | 125.4 KiB/s |  26.0 KiB |  00m00s
+[492/596] perl-FindBin-0:1.54-520.fc42. 100% |  64.0 KiB/s |  13.4 KiB |  00m00s
+[493/596] perl-FCGI-1:0.82-14.fc42.x86_ 100% | 228.0 KiB/s |  48.6 KiB |  00m00s
+[494/596] perl-DirHandle-0:1.05-520.fc4 100% |  53.8 KiB/s |  11.7 KiB |  00m00s
+[495/596] perl-File-Compare-0:1.100.800 100% |  57.7 KiB/s |  12.5 KiB |  00m00s
+[496/596] perl-fields-0:2.27-520.fc42.n 100% |  70.4 KiB/s |  15.3 KiB |  00m00s
+[497/596] perl-Type-Tiny-0:2.008003-1.f 100% |   1.0 MiB/s | 421.3 KiB |  00m00s
+[498/596] perl-Mouse-0:2.5.11-2.fc42.x8 100% | 295.8 KiB/s | 364.1 KiB |  00m01s
+[499/596] perl-Compress-Raw-Zlib-0:2.22 100% | 327.3 KiB/s |  67.7 KiB |  00m00s
+[500/596] perl-Object-Pad-0:0.820-1.fc4 100% | 114.3 KiB/s | 158.2 KiB |  00m01s
+[501/596] perl-Sub-HandlesVia-0:0.05000 100% |  90.6 KiB/s | 154.2 KiB |  00m02s
+[502/596] perl-Hash-Util-FieldHash-0:1. 100% | 182.4 KiB/s |  37.9 KiB |  00m00s
+[503/596] perl-Authen-SASL-0:2.1900-1.f 100% | 318.8 KiB/s |  68.5 KiB |  00m00s
+[504/596] perl-GSSAPI-0:0.28-48.fc42.x8 100% | 201.1 KiB/s |  54.9 KiB |  00m00s
+[505/596] perl-subs-0:1.04-520.fc42.noa 100% |  51.5 KiB/s |  10.9 KiB |  00m00s
+[506/596] perl-Safe-0:2.46-520.fc42.noa 100% | 115.9 KiB/s |  24.1 KiB |  00m00s
+[507/596] perl-I18N-Langinfo-0:0.24-520 100% | 115.7 KiB/s |  24.8 KiB |  00m00s
+[508/596] perl-Class-Singleton-0:1.6-13 100% |  98.6 KiB/s |  25.4 KiB |  00m00s
+[509/596] perl-DateTime-TimeZone-Tzfile 100% |  75.0 KiB/s |  19.5 KiB |  00m00s
+[510/596] perl-DateTime-TimeZone-0:2.68 100% | 948.4 KiB/s | 392.6 KiB |  00m00s
+[511/596] perl-Date-ISO8601-0:0.005-22. 100% |  75.4 KiB/s |  19.2 KiB |  00m00s
+[512/596] perl-DateTime-TimeZone-System 100% |  86.9 KiB/s |  22.6 KiB |  00m00s
+[513/596] apr-0:1.7.6-3.fc42.x86_64     100% | 312.8 KiB/s | 129.8 KiB |  00m00s
+[514/596] apr-util-0:1.6.3-25.fc42.x86_ 100% | 235.1 KiB/s |  97.8 KiB |  00m00s
+[515/596] apr-util-lmdb-0:1.6.3-25.fc42 100% |  66.3 KiB/s |  14.1 KiB |  00m00s
+[516/596] perl-DateTime-Locale-0:1.45-1 100% |   4.8 MiB/s |   4.1 MiB |  00m01s
+[517/596] perl-ExtUtils-Install-0:2.22- 100% | 175.2 KiB/s |  43.5 KiB |  00m00s
+[518/596] perl-ExtUtils-MakeMaker-2:7.7 100% | 721.8 KiB/s | 294.5 KiB |  00m00s
+[519/596] perl-ExtUtils-Manifest-1:1.75 100% | 138.2 KiB/s |  34.1 KiB |  00m00s
+[520/596] chkconfig-0:1.33-3.fc42.x86_6 100% | 846.6 KiB/s | 177.8 KiB |  00m00s
+[521/596] xen-licenses-0:4.19.5-2.fc42. 100% | 219.3 KiB/s |  49.1 KiB |  00m00s
+[522/596] gnutls-utils-0:3.8.11-3.fc42. 100% |   1.4 MiB/s | 306.2 KiB |  00m00s
+[523/596] perl-ExtUtils-ParseXS-1:3.51- 100% | 382.0 KiB/s | 187.2 KiB |  00m00s
+[524/596] swtpm-libs-0:0.10.1-1.fc42.x8 100% | 305.7 KiB/s |  63.6 KiB |  00m00s
+[525/596] perl-Hash-Util-0:0.32-520.fc4 100% | 165.5 KiB/s |  33.8 KiB |  00m00s
+[526/596] perl-Opcode-0:1.65-520.fc42.x 100% | 169.8 KiB/s |  35.0 KiB |  00m00s
+[527/596] perl-ExtUtils-Command-2:7.76- 100% |  68.5 KiB/s |  14.0 KiB |  00m00s
+[528/596] libtpms-0:0.10.2-1.fc42.x86_6 100% | 687.3 KiB/s | 419.9 KiB |  00m01s
+[529/596] mysql-common-0:8.0.46-1.fc42. 100% | 353.3 KiB/s |  74.2 KiB |  00m00s
+[530/596] perl-Crypt-URandom-0:0.55-1.f 100% | 141.0 KiB/s |  31.0 KiB |  00m00s
+[531/596] mysql-libs-0:8.0.46-1.fc42.x8 100% |   2.9 MiB/s |   1.2 MiB |  00m00s
+[532/596] perl-XS-Parse-Keyword-0:0.49- 100% | 377.2 KiB/s |  76.9 KiB |  00m00s
+[533/596] perl-XS-Parse-Sublike-0:0.41- 100% | 295.7 KiB/s |  63.0 KiB |  00m00s
+[534/596] perl-AutoSplit-0:5.74-520.fc4 100% |  96.0 KiB/s |  20.8 KiB |  00m00s
+[535/596] swtpm-selinux-0:0.10.1-1.fc42 100% | 114.1 KiB/s |  23.8 KiB |  00m00s
+[536/596] perl-HTTP-Parser-XS-0:0.17-34 100% | 103.8 KiB/s |  28.3 KiB |  00m00s
+[537/596] perl-MIME-Charset-0:1.013.1-7 100% |  99.7 KiB/s |  47.9 KiB |  00m00s
+[538/596] sombok-0:2.4.0-23.fc42.x86_64 100% | 126.2 KiB/s |  48.3 KiB |  00m00s
+[539/596] perl-Unicode-LineBreak-0:2019 100% | 203.6 KiB/s | 118.9 KiB |  00m01s
+[540/596] perl-Lexical-Var-0:0.010-8.fc 100% | 120.7 KiB/s |  32.9 KiB |  00m00s
+[541/596] perl-Lexical-SealRequireHints 100% |  91.1 KiB/s |  26.1 KiB |  00m00s
+[542/596] nbdkit-0:1.42.11-1.fc42.x86_6 100% |  68.7 KiB/s |  14.0 KiB |  00m00s
+[543/596] nbdkit-server-0:1.42.11-1.fc4 100% | 624.2 KiB/s | 136.1 KiB |  00m00s
+[544/596] nbdkit-basic-filters-0:1.42.1 100% | 839.1 KiB/s | 357.4 KiB |  00m00s
+[545/596] nbdkit-curl-plugin-0:1.42.11- 100% | 216.4 KiB/s |  44.4 KiB |  00m00s
+[546/596] nbdkit-basic-plugins-0:1.42.1 100% | 330.0 KiB/s | 203.6 KiB |  00m01s
+[547/596] nbdkit-ssh-plugin-0:1.42.11-1 100% | 160.1 KiB/s |  33.8 KiB |  00m00s
+[548/596] edk2-shell-x64-0:20250812-21. 100% |   1.3 MiB/s | 279.4 KiB |  00m00s
+[549/596] qatlib-service-0:25.08.0-2.fc 100% | 180.8 KiB/s |  38.9 KiB |  00m00s
+[550/596] qemu-kvm-core-2:9.2.4-2.fc42. 100% |  57.9 KiB/s |  12.5 KiB |  00m00s
+[551/596] perl-IO-Compress-Brotli-0:0.0 100% | 101.0 KiB/s |  27.0 KiB |  00m00s
+[552/596] perl-File-Slurper-0:0.014-7.f 100% |  82.3 KiB/s |  21.0 KiB |  00m00s
+[553/596] perl-Term-Size-Any-0:0.002-44 100% |  51.4 KiB/s |  13.1 KiB |  00m00s
+[554/596] perl-Term-Size-Perl-0:0.031-2 100% |  84.4 KiB/s |  20.8 KiB |  00m00s
+[555/596] apr-util-openssl-0:1.6.3-25.f 100% |  76.2 KiB/s |  15.8 KiB |  00m00s
+[556/596] perl-Type-Tiny-XS-0:0.025-10. 100% | 164.6 KiB/s |  43.3 KiB |  00m00s
+[557/596] perl-devel-4:5.40.4-520.fc42. 100% |   1.2 MiB/s | 763.1 KiB |  00m01s
+[558/596] perl-Devel-PPPort-0:3.72-513. 100% | 435.4 KiB/s | 220.8 KiB |  00m01s
+[559/596] perl-CPAN-Meta-0:2.150010-512 100% | 388.5 KiB/s | 190.8 KiB |  00m00s
+[560/596] perl-ExtUtils-Constant-0:0.25 100% | 207.3 KiB/s |  42.9 KiB |  00m00s
+[561/596] perl-CPAN-Meta-Requirements-0 100% | 140.1 KiB/s |  35.2 KiB |  00m00s
+[562/596] redhat-rpm-config-0:342-4.fc4 100% | 363.6 KiB/s |  81.1 KiB |  00m00s
+[563/596] gcc-plugin-annobin-0:15.2.1-7 100% | 290.9 KiB/s |  60.8 KiB |  00m00s
+[564/596] ansible-srpm-macros-0:1-17.1. 100% |  83.9 KiB/s |  20.3 KiB |  00m00s
+[565/596] forge-srpm-macros-0:0.4.0-2.f 100% |  82.0 KiB/s |  19.9 KiB |  00m00s
+[566/596] fpc-srpm-macros-0:1.3-14.fc42 100% |  32.7 KiB/s |   8.0 KiB |  00m00s
+[567/596] ghc-srpm-macros-0:1.9.2-2.fc4 100% |  37.5 KiB/s |   9.2 KiB |  00m00s
+[568/596] gnat-srpm-macros-0:6-7.fc42.n 100% |  35.6 KiB/s |   8.6 KiB |  00m00s
+[569/596] kernel-srpm-macros-0:1.0-25.f 100% |  40.1 KiB/s |   9.9 KiB |  00m00s
+[570/596] lua-srpm-macros-0:1-15.fc42.n 100% |  36.8 KiB/s |   8.9 KiB |  00m00s
+[571/596] ocaml-srpm-macros-0:10-4.fc42 100% |  38.0 KiB/s |   9.2 KiB |  00m00s
+[572/596] openblas-srpm-macros-0:2-19.f 100% |  31.4 KiB/s |   7.8 KiB |  00m00s
+[573/596] package-notes-srpm-macros-0:0 100% |  38.4 KiB/s |   9.3 KiB |  00m00s
+[574/596] perl-srpm-macros-0:1-57.fc42. 100% |  35.3 KiB/s |   8.5 KiB |  00m00s
+[575/596] tree-sitter-srpm-macros-0:0.1 100% |  45.7 KiB/s |  11.2 KiB |  00m00s
+[576/596] zig-srpm-macros-0:1-4.fc42.no 100% |  34.2 KiB/s |   8.2 KiB |  00m00s
+[577/596] systemtap-sdt-dtrace-0:5.4-1. 100% | 323.4 KiB/s |  69.8 KiB |  00m00s
+[578/596] systemtap-sdt-devel-0:5.4-1.f 100% | 171.1 KiB/s |  69.1 KiB |  00m00s
+[579/596] nbdkit-selinux-0:1.42.11-1.fc 100% | 134.4 KiB/s |  28.8 KiB |  00m00s
+[580/596] zlib-ng-0:2.2.5-2.fc42.x86_64 100% | 372.9 KiB/s |  86.5 KiB |  00m00s
+[581/596] python3-pyparsing-0:3.1.2-8.f 100% | 560.5 KiB/s | 278.0 KiB |  00m00s
+[582/596] annobin-docs-0:12.94-1.fc42.n 100% | 414.8 KiB/s |  90.4 KiB |  00m00s
+[583/596] build-reproducibility-srpm-ma 100% |  28.9 KiB/s |  11.9 KiB |  00m00s
+[584/596] annobin-plugin-gcc-0:12.94-1. 100% |   1.2 MiB/s | 981.9 KiB |  00m01s
+[585/596] add-determinism-0:0.6.0-3.fc4 100% |   1.4 MiB/s | 898.8 KiB |  00m01s
+[586/596] efi-srpm-macros-0:6-3.fc42.no 100% | 108.1 KiB/s |  22.5 KiB |  00m00s
+[587/596] filesystem-srpm-macros-0:3.18 100% | 124.2 KiB/s |  26.1 KiB |  00m00s
+[588/596] dwz-0:0.16-1.fc42.x86_64      100% | 218.3 KiB/s | 135.5 KiB |  00m01s
+[589/596] fonts-srpm-macros-1:2.0.5-22. 100% | 130.2 KiB/s |  27.2 KiB |  00m00s
+[590/596] go-srpm-macros-0:3.8.0-1.fc42 100% | 130.4 KiB/s |  28.3 KiB |  00m00s
+[591/596] pyproject-srpm-macros-0:1.22. 100% |  70.9 KiB/s |  15.3 KiB |  00m00s
+[592/596] python-srpm-macros-0:3.13-5.f 100% | 108.0 KiB/s |  22.5 KiB |  00m00s
+[593/596] qt5-srpm-macros-0:5.15.18-1.f 100% |  41.7 KiB/s |   8.6 KiB |  00m00s
+[594/596] qt6-srpm-macros-0:6.10.2-1.fc 100% |  43.8 KiB/s |   9.0 KiB |  00m00s
+[595/596] rust-srpm-macros-0:28.4-1.fc4 100% |  52.3 KiB/s |  10.8 KiB |  00m00s
+[596/596] perl-doc-0:5.40.4-520.fc42.no 100% |   5.7 MiB/s |   4.9 MiB |  00m01s
+--------------------------------------------------------------------------------
+[596/596] 總計                        100% |   1.8 MiB/s | 137.2 MiB |  01m16s
+執行處理事項
+[  1/598] 核驗軟體包檔案         100% | 985.0   B/s | 596.0   B |  00m01s
+[  2/598] 準備處理事項            100% | 806.0   B/s | 596.0   B |  00m01s
+[  3/598] 正在安裝 perl-Module-Runt 100% |   2.6 MiB/s |  31.5 KiB |  00m00s
+[  4/598] 正在安裝 perl-Try-Tiny-0: 100% |  11.6 MiB/s |  71.1 KiB |  00m00s
+[  5/598] 正在安裝 perl-Time-HiRes- 100% |  11.5 MiB/s | 117.8 KiB |  00m00s
+[  6/598] 正在安裝 perl-version-9:0 100% |  21.4 MiB/s | 131.5 KiB |  00m00s
+[  7/598] 正在安裝 libgfrpc0-0:11.2 100% |  43.4 MiB/s | 222.1 KiB |  00m00s
+[  8/598] 正在安裝 libgfxdr0-0:11.2 100% |  17.2 MiB/s |  52.9 KiB |  00m00s
+[  9/598] 正在安裝 libglusterfs0-0: 100% | 123.4 MiB/s | 884.9 KiB |  00m00s
+[ 10/598] 正在安裝 perl-Devel-Stack 100% |  12.3 MiB/s |  50.6 KiB |  00m00s
+[ 11/598] 正在安裝 perl-Dist-CheckC 100% |   8.1 MiB/s |  33.1 KiB |  00m00s
+[ 12/598] 正在安裝 perl-Clone-0:0.4 100% |   6.7 MiB/s |  34.2 KiB |  00m00s
+[ 13/598] 正在安裝 perl-JSON-PP-1:4 100% |   5.2 MiB/s | 143.6 KiB |  00m00s
+[ 14/598] 正在安裝 nbdkit-server-0: 100% |   7.7 MiB/s | 236.9 KiB |  00m00s
+[ 15/598] 正在安裝 perl-Params-Util 100% |   6.0 MiB/s |  61.0 KiB |  00m00s
+[ 16/598] 正在安裝 perl-Digest-SHA- 100% |   3.7 MiB/s | 115.0 KiB |  00m00s
+[ 17/598] 正在安裝 perl-Class-Acces 100% |   7.0 MiB/s |  42.9 KiB |  00m00s
+[ 18/598] 正在安裝 perl-experimenta 100% |   8.6 MiB/s |  43.9 KiB |  00m00s
+[ 19/598] 正在安裝 perl-Module-Impl 100% |   5.1 MiB/s |  26.1 KiB |  00m00s
+[ 20/598] 正在安裝 perl-Params-Vali 100% |  24.8 MiB/s | 152.2 KiB |  00m00s
+[ 21/598] 正在安裝 apr-0:1.7.6-3.fc 100% |  49.1 MiB/s | 301.5 KiB |  00m00s
+[ 22/598] 正在安裝 apr-util-0:1.6.3 100% |  42.6 MiB/s | 218.0 KiB |  00m00s
+[ 23/598] 正在安裝 perl-Compress-Ra 100% |  34.1 MiB/s | 174.8 KiB |  00m00s
+[ 24/598] 正在安裝 perl-File-Compar 100% |   2.0 MiB/s |   6.1 KiB |  00m00s
+[ 25/598] 正在安裝 perl-English-0:1 100% |  74.3 KiB/s |   6.6 KiB |  00m00s
+>>> 正在執行 sysusers 命令小稿：httpd-filesystem-0:2.4.66-1.fc42.noarch         
+>>> 完成 sysusers 命令小稿：httpd-filesystem-0:2.4.66-1.fc42.noarch             
+>>> 命令小稿輸出：                                                              
+>>> Creating group 'apache' with GID 48.                                        
+>>> Creating user 'apache' (Apache) with UID 48 and GID 48.                     
+>>>                                                                             
+[ 26/598] 正在安裝 httpd-filesystem 100% | 270.5 KiB/s |   2.2 KiB |  00m00s
+[ 27/598] 正在安裝 spice-server-0:0 100% | 103.2 MiB/s |   1.1 MiB |  00m00s
+[ 28/598] 正在安裝 perl-Sub-Install 100% |   9.1 MiB/s |  37.2 KiB |  00m00s
+[ 29/598] 正在安裝 perl-MRO-Compat- 100% |   8.8 MiB/s |  44.9 KiB |  00m00s
+[ 30/598] 正在安裝 perl-TimeDate-1: 100% |  12.7 MiB/s | 103.7 KiB |  00m00s
+[ 31/598] 正在安裝 perl-HTTP-Date-0 100% |   8.3 MiB/s |  42.6 KiB |  00m00s
+[ 32/598] 正在安裝 perl-MIME-Types- 100% |  36.5 MiB/s | 186.7 KiB |  00m00s
+[ 33/598] 正在安裝 perl-LWP-MediaTy 100% |  19.6 MiB/s |  80.5 KiB |  00m00s
+[ 34/598] 正在安裝 perl-Convert-ASN 100% |  33.9 MiB/s | 173.4 KiB |  00m00s
+[ 35/598] 正在安裝 perl-JSON-0:4.10 100% |  53.3 MiB/s | 273.0 KiB |  00m00s
+[ 36/598] 正在安裝 perl-IPC-Run3-0: 100% |  12.4 MiB/s |  63.3 KiB |  00m00s
+[ 37/598] 正在安裝 perl-Data-OptLis 100% |  10.2 MiB/s |  52.2 KiB |  00m00s
+[ 38/598] 正在安裝 perl-Class-Acces 100% |   2.0 MiB/s |   8.1 KiB |  00m00s
+[ 39/598] 正在安裝 perl-subs-0:1.04 100% | 830.7 KiB/s |   2.5 KiB |  00m00s
+[ 40/598] 正在安裝 perl-Hash-Util-F 100% |  12.5 MiB/s |  64.3 KiB |  00m00s
+[ 41/598] 正在安裝 perl-FindBin-0:1 100% |   1.7 MiB/s |   7.1 KiB |  00m00s
+[ 42/598] 正在安裝 perl-Tie-0:4.6-5 100% |  11.0 MiB/s |  33.7 KiB |  00m00s
+[ 43/598] 正在安裝 librdmacm-0:55.0 100% |  23.4 MiB/s | 144.0 KiB |  00m00s
+[ 44/598] 正在安裝 perl-IO-stringy- 100% |  25.2 MiB/s | 129.1 KiB |  00m00s
+[ 45/598] 正在安裝 perl-common-sens 100% |  11.9 MiB/s |  48.9 KiB |  00m00s
+[ 46/598] 正在安裝 perl-XML-Namespa 100% |  11.3 MiB/s |  46.1 KiB |  00m00s
+[ 47/598] 正在安裝 perl-Exporter-Ti 100% |  15.1 MiB/s |  92.7 KiB |  00m00s
+[ 48/598] 正在安裝 perl-Type-Tiny-0 100% |  57.3 MiB/s |   1.0 MiB |  00m00s
+[ 49/598] 正在安裝 perl-HTML-Tagset 100% |   4.8 MiB/s |  19.7 KiB |  00m00s
+[ 50/598] 正在安裝 perl-Class-Metho 100% |  15.3 MiB/s | 109.6 KiB |  00m00s
+[ 51/598] 正在安裝 perl-Role-Tiny-0 100% |  12.4 MiB/s |  63.5 KiB |  00m00s
+[ 52/598] 正在安裝 perl-Module-Load 100% |   5.2 MiB/s |  15.9 KiB |  00m00s
+[ 53/598] 正在安裝 perl-File-Which- 100% |   7.7 MiB/s |  31.4 KiB |  00m00s
+[ 54/598] 正在安裝 libiscsi-0:1.20. 100% |   2.1 MiB/s | 229.8 KiB |  00m00s
+[ 55/598] 正在安裝 perl-Data-Dump-0 100% |   8.5 MiB/s |  52.2 KiB |  00m00s
+[ 56/598] 正在安裝 perl-Data-Page-0 100% |   7.9 MiB/s |  32.3 KiB |  00m00s
+[ 57/598] 正在安裝 perl-Digest-HMAC 100% |   6.1 MiB/s |  31.5 KiB |  00m00s
+[ 58/598] 正在安裝 perl-Class-Retur 100% |   2.9 MiB/s |  11.8 KiB |  00m00s
+[ 59/598] 正在安裝 glusterfs-client 100% | 147.7 MiB/s |   3.2 MiB |  00m00s
+[ 60/598] 正在安裝 libgfapi0-0:11.2 100% |  36.3 MiB/s | 222.8 KiB |  00m00s
+[ 61/598] 正在安裝 perl-MooX-Types- 100% |  10.3 MiB/s |  42.3 KiB |  00m00s
+[ 62/598] 正在安裝 libtpms-0:0.10.2 100% | 113.0 MiB/s |   1.0 MiB |  00m00s
+[ 63/598] 正在安裝 perl-ExtUtils-Pa 100% |  12.8 MiB/s | 405.1 KiB |  00m00s
+[ 64/598] 正在安裝 perl-Date-ISO860 100% |   6.2 MiB/s |  25.5 KiB |  00m00s
+[ 65/598] 正在安裝 perl-Benchmark-0 100% |  12.0 MiB/s |  36.7 KiB |  00m00s
+[ 66/598] 正在安裝 perl-Test-Harnes 100% |  15.8 MiB/s | 582.4 KiB |  00m00s
+[ 67/598] 正在安裝 perl-Time-Piece- 100% |  17.7 MiB/s |  72.7 KiB |  00m00s
+[ 68/598] 正在安裝 perl-Test-MockTi 100% |   1.9 MiB/s |  11.7 KiB |  00m00s
+[ 69/598] 正在安裝 perl-deprecate-0 100% |   2.3 MiB/s |   6.9 KiB |  00m00s
+[ 70/598] 正在安裝 perl-Module-Plug 100% |  14.2 MiB/s |  58.1 KiB |  00m00s
+[ 71/598] 正在安裝 perl-Cpanel-JSON 100% |  17.7 MiB/s | 399.3 KiB |  00m00s
+[ 72/598] 正在安裝 perl-JSON-MaybeX 100% |  15.3 MiB/s |  47.1 KiB |  00m00s
+[ 73/598] 正在安裝 perl-Term-ReadLi 100% |   5.8 MiB/s |  17.8 KiB |  00m00s
+[ 74/598] 正在安裝 perl-I18N-LangTa 100% |  20.4 MiB/s |  83.6 KiB |  00m00s
+[ 75/598] 正在安裝 perl-Locale-Make 100% |  42.5 MiB/s | 173.9 KiB |  00m00s
+[ 76/598] 正在安裝 systemd-containe 100% |  47.7 MiB/s |   2.2 MiB |  00m00s
+[ 77/598] 正在安裝 libnbd-0:1.22.5- 100% |  14.8 MiB/s | 453.4 KiB |  00m00s
+[ 78/598] 正在安裝 qemu-img-2:9.2.4 100% | 195.0 MiB/s |  23.2 MiB |  00m00s
+>>> 正在執行 sysusers 命令小稿：qatlib-0:25.08.0-2.fc42.x86_64                  
+>>> 完成 sysusers 命令小稿：qatlib-0:25.08.0-2.fc42.x86_64                      
+>>> 命令小稿輸出：                                                              
+>>> Creating group 'qat' with GID 972.                                          
+>>>                                                                             
+[ 79/598] 正在安裝 qatlib-0:25.08.0 100% |  64.5 MiB/s | 660.0 KiB |  00m00s
+[ 80/598] 正在安裝 numad-0:0.5-46.2 100% | 967.4 KiB/s |  57.1 KiB |  00m00s
+[ 81/598] 正在安裝 virglrenderer-0: 100% | 102.2 MiB/s |   1.1 MiB |  00m00s
+[ 82/598] 正在安裝 perl-Image-Base- 100% |  11.8 MiB/s |  36.2 KiB |  00m00s
+[ 83/598] 正在安裝 perl-XML-SAX-Bas 100% |  42.6 MiB/s | 174.5 KiB |  00m00s
+[ 84/598] 正在安裝 perl-Email-Date- 100% |   5.1 MiB/s |  26.0 KiB |  00m00s
+[ 85/598] 正在安裝 perl-Email-Simpl 100% |  11.5 MiB/s |  70.6 KiB |  00m00s
+[ 86/598] 正在安裝 perl-Text-Unidec 100% |  14.6 MiB/s | 491.8 KiB |  00m00s
+[ 87/598] 正在安裝 perl-XString-0:0 100% |   5.7 MiB/s |  34.8 KiB |  00m00s
+[ 88/598] 正在安裝 perl-Sub-Quote-0 100% |  16.4 MiB/s |  67.2 KiB |  00m00s
+[ 89/598] 正在安裝 perl-Package-Sta 100% |  13.1 MiB/s |  66.9 KiB |  00m00s
+[ 90/598] 正在安裝 perl-Package-Sta 100% |   2.2 MiB/s |  58.1 KiB |  00m00s
+[ 91/598] 正在安裝 perl-Class-Load- 100% |   8.7 MiB/s |  44.5 KiB |  00m00s
+[ 92/598] 正在安裝 gumbo-parser-1:0 100% |  74.1 MiB/s | 379.6 KiB |  00m00s
+[ 93/598] 正在安裝 perl-GD-0:2.83-3 100% |  13.7 MiB/s | 405.5 KiB |  00m00s
+[ 94/598] 正在安裝 perl-GDTextUtil- 100% |  15.7 MiB/s |  64.3 KiB |  00m00s
+[ 95/598] 正在安裝 perl-boolean-0:0 100% |  11.3 MiB/s |  34.8 KiB |  00m00s
+[ 96/598] 正在安裝 perl-CPAN-Meta-Y 100% |  17.4 MiB/s |  53.5 KiB |  00m00s
+[ 97/598] 正在安裝 perl-Sys-Syslog- 100% |  23.7 MiB/s |  96.9 KiB |  00m00s
+[ 98/598] 正在安裝 perl-Data-UUID-0 100% |   9.8 MiB/s |  40.0 KiB |  00m00s
+[ 99/598] 正在安裝 perl-Tie-RefHash 100% |  12.2 MiB/s |  37.4 KiB |  00m00s
+[100/598] 正在安裝 perl-strictures- 100% |  13.1 MiB/s |  53.6 KiB |  00m00s
+[101/598] 正在安裝 perl-Regexp-Comm 100% |  42.1 MiB/s | 474.0 KiB |  00m00s
+[102/598] 正在安裝 perl-Email-Addre 100% |  30.4 MiB/s | 124.6 KiB |  00m00s
+[103/598] 正在安裝 perl-threads-1:2 100% |  22.9 MiB/s | 117.1 KiB |  00m00s
+[104/598] 正在安裝 perl-WWW-Form-Ur 100% |   9.4 MiB/s |  38.5 KiB |  00m00s
+[105/598] 正在安裝 perl-Stream-Buff 100% |   1.9 MiB/s |   7.7 KiB |  00m00s
+[106/598] 正在安裝 perl-Hash-MultiV 100% |  15.9 MiB/s |  49.0 KiB |  00m00s
+[107/598] 正在安裝 perl-YAML-0:1.31 100% |  23.8 MiB/s | 195.3 KiB |  00m00s
+[108/598] 正在安裝 perl-String-Shel 100% | 752.3 KiB/s |  16.6 KiB |  00m00s
+[109/598] 正在安裝 perl-Encode-HanE 100% | 243.3 MiB/s |   5.1 MiB |  00m00s
+[110/598] 正在安裝 perl-Email-Addre 100% |   6.8 MiB/s |  20.8 KiB |  00m00s
+[111/598] 正在安裝 perl-Regexp-Comm 100% |   1.4 MiB/s |   4.3 KiB |  00m00s
+[112/598] 正在安裝 perl-GDGraph-1:1 100% |  47.8 MiB/s | 440.1 KiB |  00m00s
+[113/598] 正在安裝 perl-Class-Load- 100% |   7.5 MiB/s |  30.8 KiB |  00m00s
+[114/598] 正在安裝 perl-Devel-Overl 100% |  10.0 MiB/s |  30.9 KiB |  00m00s
+[115/598] 正在安裝 perl-Package-Dep 100% |   9.9 MiB/s |  40.4 KiB |  00m00s
+[116/598] 正在安裝 perl-Text-Sounde 100% |  12.0 MiB/s |  49.0 KiB |  00m00s
+[117/598] 正在安裝 perl-Email-MIME- 100% |  15.6 MiB/s |  47.8 KiB |  00m00s
+[118/598] 正在安裝 perl-MIME-Lite-0 100% |  60.8 MiB/s | 248.9 KiB |  00m00s
+[119/598] 正在安裝 perl-Image-Xbm-0 100% |  11.2 MiB/s |  34.3 KiB |  00m00s
+[120/598] 正在安裝 perl-Image-Xpm-0 100% |   9.1 MiB/s |  28.1 KiB |  00m00s
+[121/598] 正在安裝 qatzip-libs-0:1. 100% |  34.7 MiB/s | 142.2 KiB |  00m00s
+[122/598] 正在安裝 perl-Locale-Make 100% |   7.0 MiB/s |  21.6 KiB |  00m00s
+[123/598] 正在安裝 swtpm-libs-0:0.1 100% |  32.7 MiB/s | 133.8 KiB |  00m00s
+[124/598] 正在安裝 swtpm-0:0.10.1-1 100% |   1.4 MiB/s |  54.6 KiB |  00m00s
+[125/598] 正在安裝 swtpm-selinux-0: 100% |  14.7 KiB/s | 252.9 KiB |  00m17s
+[126/598] 正在安裝 perl-MooX-Types- 100% |   1.6 MiB/s |   8.1 KiB |  00m00s
+[127/598] 正在安裝 perl-NTLM-0:1.09 100% |  10.6 MiB/s |  32.7 KiB |  00m00s
+[128/598] 正在安裝 perl-Data-Page-P 100% |   3.8 MiB/s |  11.8 KiB |  00m00s
+[129/598] 正在安裝 perl-Linux-Inoti 100% |   9.1 MiB/s |  55.7 KiB |  00m00s
+[130/598] 正在安裝 perl-Filesys-Not 100% |   4.6 MiB/s |  14.1 KiB |  00m00s
+[131/598] 正在安裝 perl-Types-Seria 100% |   6.0 MiB/s |  24.8 KiB |  00m00s
+[132/598] 正在安裝 perl-JSON-XS-1:4 100% |  11.0 MiB/s | 270.1 KiB |  00m00s
+[133/598] 正在安裝 perl-Env-0:1.06- 100% |   8.9 MiB/s |  27.2 KiB |  00m00s
+[134/598] 正在安裝 perl-FFI-CheckLi 100% |  15.0 MiB/s |  61.6 KiB |  00m00s
+[135/598] 正在安裝 perl-Pod-POM-0:2 100% |   5.1 MiB/s | 189.3 KiB |  00m00s
+[136/598] 正在安裝 perl-Hash-Util-0 100% |  11.0 MiB/s |  56.4 KiB |  00m00s
+[137/598] 正在安裝 perl-fields-0:2. 100% |   4.0 MiB/s |  12.2 KiB |  00m00s
+[138/598] 正在安裝 perl-IPC-ShareLi 100% |  10.3 MiB/s |  53.0 KiB |  00m00s
+[139/598] 正在安裝 perl-Cache-Cache 100% |  24.9 MiB/s | 178.7 KiB |  00m00s
+[140/598] 正在安裝 perl-Opcode-0:1. 100% |  12.1 MiB/s |  49.7 KiB |  00m00s
+[141/598] 正在安裝 perl-Safe-0:2.46 100% |  10.1 MiB/s |  31.0 KiB |  00m00s
+[142/598] 正在安裝 perl-Text-vFile- 100% |   4.5 MiB/s |  13.9 KiB |  00m00s
+[143/598] 正在安裝 perl-Data-ICal-0 100% |  19.3 MiB/s | 118.3 KiB |  00m00s
+[144/598] 正在安裝 perl-Crypt-X509- 100% |  20.2 MiB/s |  62.0 KiB |  00m00s
+[145/598] 正在安裝 perl-HTTP-Header 100% |  10.5 MiB/s |  43.2 KiB |  00m00s
+[146/598] 正在安裝 perl-File-Listin 100% |  13.8 MiB/s |  42.5 KiB |  00m00s
+[147/598] 正在安裝 perl-Lingua-EN-S 100% |  14.0 MiB/s |  43.2 KiB |  00m00s
+[148/598] 正在安裝 perl-Crypt-URand 100% |  15.6 MiB/s |  63.7 KiB |  00m00s
+[149/598] 正在安裝 httpd-tools-0:2. 100% |   8.6 MiB/s | 202.6 KiB |  00m00s
+[150/598] 正在安裝 apr-util-lmdb-0: 100% |   1.7 MiB/s |  12.0 KiB |  00m00s
+[151/598] 正在安裝 httpd-core-0:2.4 100% |  45.9 MiB/s |   4.6 MiB |  00m00s
+[152/598] 正在安裝 mod_fcgid-0:2.3. 100% |  38.3 MiB/s | 235.1 KiB |  00m00s
+[153/598] 正在安裝 perl-Class-Conta 100% |  20.0 MiB/s |  61.4 KiB |  00m00s
+[154/598] 正在安裝 nbdkit-basic-plu 100% |  56.8 MiB/s | 465.2 KiB |  00m00s
+[155/598] 正在安裝 perl-Module-Runt 100% |   9.2 MiB/s |  28.1 KiB |  00m00s
+[156/598] 正在安裝 perl-Devel-Stack 100% |  35.9 MiB/s |  73.4 KiB |  00m00s
+[157/598] 正在安裝 glusterfs-cli-0: 100% |   5.5 MiB/s | 462.6 KiB |  00m00s
+>>> 正在執行 sysusers 命令小稿：glusterfs-0:11.2-1.fc42.x86_64                  
+>>> 完成 sysusers 命令小稿：glusterfs-0:11.2-1.fc42.x86_64                      
+>>> 命令小稿輸出：                                                              
+>>> Creating group 'gluster' with GID 971.                                      
+>>> Creating user 'gluster' (GlusterFS daemons) with UID 971 and GID 971.       
+>>>                                                                             
+[158/598] 正在安裝 glusterfs-0:11.2 100% |  63.6 MiB/s |   2.5 MiB |  00m00s
+[159/598] 正在安裝 glusterfs-fuse-0 100% |  15.4 MiB/s | 521.0 KiB |  00m00s
+[160/598] 正在安裝 perl-CPAN-Meta-R 100% |  16.3 MiB/s |  83.4 KiB |  00m00s
+[161/598] 正在安裝 perl-Import-Into 100% |   6.8 MiB/s |  21.0 KiB |  00m00s
+[162/598] 正在安裝 rust-srpm-macros 100% |   2.1 MiB/s |   6.4 KiB |  00m00s
+[163/598] 正在安裝 qt6-srpm-macros- 100% | 365.2 KiB/s | 748.0   B |  00m00s
+[164/598] 正在安裝 qt5-srpm-macros- 100% | 378.9 KiB/s | 776.0   B |  00m00s
+[165/598] 正在安裝 pyproject-srpm-m 100% |   1.9 MiB/s |   3.8 KiB |  00m00s
+[166/598] 正在安裝 filesystem-srpm- 100% |  12.7 MiB/s |  38.9 KiB |  00m00s
+[167/598] 正在安裝 efi-srpm-macros- 100% |  13.4 MiB/s |  41.1 KiB |  00m00s
+[168/598] 正在安裝 dwz-0:0.16-1.fc4 100% |  11.7 MiB/s | 288.5 KiB |  00m00s
+[169/598] 正在安裝 add-determinism- 100% |  83.2 MiB/s |   2.3 MiB |  00m00s
+[170/598] 正在安裝 build-reproducib 100% | 500.0 KiB/s |   1.0 KiB |  00m00s
+[171/598] 正在安裝 annobin-docs-0:1 100% |  32.6 MiB/s | 100.0 KiB |  00m00s
+[172/598] 正在安裝 annobin-plugin-g 100% |  54.0 MiB/s | 995.1 KiB |  00m00s
+[173/598] 正在安裝 nbdkit-selinux-0 100% |   1.0 KiB/s |  17.0 KiB |  00m17s
+[174/598] 正在安裝 zlib-ng-0:2.2.5- 100% |  12.9 MiB/s | 158.3 KiB |  00m00s
+[175/598] 正在安裝 nbdkit-basic-fil 100% |  39.0 MiB/s | 878.3 KiB |  00m00s
+[176/598] 正在安裝 python3-pyparsin 100% |  98.1 MiB/s |   1.0 MiB |  00m00s
+[177/598] 正在安裝 systemtap-sdt-dt 100% |   6.3 MiB/s | 181.9 KiB |  00m00s
+[178/598] 正在安裝 systemtap-sdt-de 100% |  45.3 MiB/s | 185.5 KiB |  00m00s
+[179/598] 正在安裝 zig-srpm-macros- 100% | 554.7 KiB/s |   1.7 KiB |  00m00s
+[180/598] 正在安裝 tree-sitter-srpm 100% |   2.4 MiB/s |   7.4 KiB |  00m00s
+[181/598] 正在安裝 perl-srpm-macros 100% | 556.6 KiB/s |   1.1 KiB |  00m00s
+[182/598] 正在安裝 package-notes-sr 100% |   1.0 MiB/s |   2.0 KiB |  00m00s
+[183/598] 正在安裝 openblas-srpm-ma 100% | 191.4 KiB/s | 392.0   B |  00m00s
+[184/598] 正在安裝 ocaml-srpm-macro 100% |   1.1 MiB/s |   2.2 KiB |  00m00s
+[185/598] 正在安裝 lua-srpm-macros- 100% | 951.2 KiB/s |   1.9 KiB |  00m00s
+[186/598] 正在安裝 kernel-srpm-macr 100% |   1.1 MiB/s |   2.3 KiB |  00m00s
+[187/598] 正在安裝 gnat-srpm-macros 100% | 632.8 KiB/s |   1.3 KiB |  00m00s
+[188/598] 正在安裝 ghc-srpm-macros- 100% |   1.0 MiB/s |   1.0 KiB |  00m00s
+[189/598] 正在安裝 fpc-srpm-macros- 100% | 205.1 KiB/s | 420.0   B |  00m00s
+[190/598] 正在安裝 ansible-srpm-mac 100% |  17.7 MiB/s |  36.2 KiB |  00m00s
+[191/598] 正在安裝 gcc-plugin-annob 100% |  14.3 MiB/s |  58.8 KiB |  00m00s
+[192/598] 正在安裝 forge-srpm-macro 100% |  13.1 MiB/s |  40.3 KiB |  00m00s
+[193/598] 正在安裝 fonts-srpm-macro 100% |  18.6 MiB/s |  57.0 KiB |  00m00s
+[194/598] 正在安裝 go-srpm-macros-0 100% |  20.5 MiB/s |  63.0 KiB |  00m00s
+[195/598] 正在安裝 python-srpm-macr 100% |  10.2 MiB/s |  52.2 KiB |  00m00s
+[196/598] 正在安裝 redhat-rpm-confi 100% |   4.0 MiB/s | 192.2 KiB |  00m00s
+[197/598] 正在安裝 perl-ExtUtils-Co 100% |  17.1 MiB/s |  87.6 KiB |  00m00s
+[198/598] 正在安裝 perl-Devel-PPPor 100% | 109.2 MiB/s | 894.5 KiB |  00m00s
+[199/598] 正在安裝 perl-Term-Size-P 100% |   8.9 MiB/s |  27.4 KiB |  00m00s
+[200/598] 正在安裝 perl-File-Slurpe 100% |   9.8 MiB/s |  30.0 KiB |  00m00s
+[201/598] 正在安裝 perl-Lexical-Sea 100% |  11.0 MiB/s |  44.9 KiB |  00m00s
+[202/598] 正在安裝 sombok-0:2.4.0-2 100% |  32.7 MiB/s | 133.8 KiB |  00m00s
+[203/598] 正在安裝 perl-MIME-Charse 100% |  26.2 MiB/s | 107.3 KiB |  00m00s
+[204/598] 正在安裝 perl-AutoSplit-0 100% |  11.5 MiB/s |  23.5 KiB |  00m00s
+[205/598] 正在安裝 perl-XS-Parse-Su 100% |  26.4 MiB/s | 135.0 KiB |  00m00s
+[206/598] 正在安裝 perl-XS-Parse-Ke 100% |  34.8 MiB/s | 178.1 KiB |  00m00s
+[207/598] 正在安裝 perl-Object-Pad- 100% |  56.0 MiB/s | 401.5 KiB |  00m00s
+[208/598] 正在安裝 mysql-common-0:8 100% |  62.8 MiB/s | 450.0 KiB |  00m00s
+[209/598] 正在安裝 mysql-libs-0:8.0 100% | 228.5 MiB/s |   6.4 MiB |  00m00s
+[210/598] 正在安裝 perl-DBD-MySQL-0 100% |  59.5 MiB/s | 365.7 KiB |  00m00s
+[211/598] 正在安裝 perl-ExtUtils-Co 100% |   5.0 MiB/s |  10.2 KiB |  00m00s
+[212/598] 正在安裝 gnutls-utils-0:3 100% |  50.4 MiB/s |   1.3 MiB |  00m00s
+[213/598] 正在安裝 swtpm-tools-0:0. 100% |  11.4 MiB/s | 279.2 KiB |  00m00s
+[214/598] 正在安裝 xen-licenses-0:4 100% |  34.5 MiB/s | 353.3 KiB |  00m00s
+[215/598] 正在安裝 xen-libs-0:4.19. 100% | 120.5 MiB/s |   1.8 MiB |  00m00s
+[216/598] 正在安裝 chkconfig-0:1.33 100% |  16.8 MiB/s | 772.2 KiB |  00m00s
+[217/598] 正在安裝 perl-ExtUtils-Ma 100% |  21.1 MiB/s |  86.3 KiB |  00m00s
+[218/598] 正在安裝 perl-ExtUtils-In 100% |  17.0 MiB/s |  87.2 KiB |  00m00s
+[219/598] 正在安裝 perl-ExtUtils-Ma 100% |  22.2 MiB/s | 750.3 KiB |  00m00s
+[220/598] 正在安裝 perl-Class-Singl 100% |  13.5 MiB/s |  41.4 KiB |  00m00s
+[221/598] 正在安裝 perl-I18N-Langin 100% |  11.7 MiB/s |  36.0 KiB |  00m00s
+[222/598] 正在安裝 perl-Encode-Loca 100% |   6.5 MiB/s |  20.1 KiB |  00m00s
+[223/598] 正在安裝 perl-GSSAPI-0:0. 100% |  24.3 MiB/s | 124.2 KiB |  00m00s
+[224/598] 正在安裝 perl-Authen-SASL 100% |  26.2 MiB/s | 134.3 KiB |  00m00s
+[225/598] 正在安裝 perl-DirHandle-0 100% |   1.9 MiB/s |   3.8 KiB |  00m00s
+[226/598] 正在安裝 perl-FCGI-1:0.82 100% |  22.4 MiB/s |  91.8 KiB |  00m00s
+[227/598] 正在安裝 perl-Term-Table- 100% |  15.9 MiB/s |  81.2 KiB |  00m00s
+[228/598] 正在安裝 perl-Test-Simple 100% |  45.4 MiB/s |   1.8 MiB |  00m00s
+[229/598] 正在安裝 perl-Log-Any-0:1 100% |  31.6 MiB/s | 194.1 KiB |  00m00s
+[230/598] 正在安裝 perl-Test-MockTi 100% |   8.6 MiB/s |  26.3 KiB |  00m00s
+[231/598] 正在安裝 perl-Test-NoWarn 100% |  23.5 MiB/s |  48.0 KiB |  00m00s
+[232/598] 正在安裝 perl-Test-LongSt 100% |   9.1 MiB/s |  18.6 KiB |  00m00s
+[233/598] 正在安裝 perl-Test-Deep-0 100% |  30.5 MiB/s | 280.8 KiB |  00m00s
+[234/598] 正在安裝 perl-Pod-Html-0: 100% |   2.4 MiB/s |  43.8 KiB |  00m00s
+[235/598] 正在安裝 perl-Net-CIDR-0: 100% |  10.9 MiB/s |  33.5 KiB |  00m00s
+[236/598] 正在安裝 perl-IO-HTML-0:1 100% |  15.2 MiB/s |  46.8 KiB |  00m00s
+[237/598] 正在安裝 libwsman1-0:2.7. 100% |  58.3 MiB/s | 357.9 KiB |  00m00s
+[238/598] 正在安裝 libssh2-0:1.11.1 100% |  52.8 MiB/s | 324.4 KiB |  00m00s
+[239/598] 正在安裝 libvirt-libs-0:1 100% | 233.0 MiB/s |  27.3 MiB |  00m00s
+[240/598] 正在安裝 libvirt-daemon-l 100% |   3.1 MiB/s | 108.1 KiB |  00m00s
+[241/598] 正在安裝 python3-libvirt- 100% | 128.5 MiB/s |   2.1 MiB |  00m00s
+[242/598] 正在安裝 libvirt-client-0 100% |  18.9 MiB/s | 969.3 KiB |  00m00s
+[243/598] 正在安裝 libvirt-daemon-l 100% |   3.5 MiB/s | 101.7 KiB |  00m00s
+[244/598] 正在安裝 libvirt-daemon-p 100% |   1.1 MiB/s |  28.5 KiB |  00m00s
+[245/598] 正在安裝 libvirt-daemon-p 100% |  21.5 MiB/s | 726.4 KiB |  00m00s
+[246/598] 正在安裝 libblkio-0:1.5.0 100% |  83.2 MiB/s | 766.6 KiB |  00m00s
+[247/598] 正在安裝 libnfs-0:6.0.2-6 100% |  88.5 MiB/s | 544.0 KiB |  00m00s
+[248/598] 正在安裝 thrift-0:0.20.0- 100% | 123.5 MiB/s |   4.8 MiB |  00m00s
+[249/598] 正在安裝 librados2-2:19.2 100% |  51.7 MiB/s |  17.3 MiB |  00m00s
+[250/598] 正在安裝 librbd1-2:19.2.3 100% |  55.9 MiB/s |  15.4 MiB |  00m00s
+[251/598] 正在安裝 device-mapper-mu 100% |  78.8 MiB/s | 887.1 KiB |  00m00s
+[252/598] 正在安裝 qemu-pr-helper-2 100% |  28.8 MiB/s | 974.3 KiB |  00m00s
+[253/598] 正在安裝 seavgabios-bin-0 100% |  72.1 MiB/s | 369.0 KiB |  00m00s
+[254/598] 正在安裝 seabios-bin-0:1. 100% | 156.6 MiB/s | 962.3 KiB |  00m00s
+[255/598] 正在安裝 libxdp-0:1.5.7-1 100% |  41.4 MiB/s | 169.7 KiB |  00m00s
+[256/598] 正在安裝 edk2-ovmf-0:2025 100% | 483.9 MiB/s |  45.0 MiB |  00m00s
+[257/598] 正在安裝 SDL2_image-0:2.8 100% |  10.0 MiB/s | 215.6 KiB |  00m00s
+[258/598] 正在安裝 Judy-0:1.0.5-42. 100% |  51.3 MiB/s | 367.7 KiB |  00m00s
+[259/598] 正在安裝 libisofs-0:1.5.8 100% | 102.0 MiB/s | 522.4 KiB |  00m00s
+[260/598] 正在安裝 libburn-0:1.5.8- 100% |  71.9 MiB/s | 368.1 KiB |  00m00s
+[261/598] 正在安裝 libisoburn-0:1.5 100% | 166.8 MiB/s |   1.2 MiB |  00m00s
+[262/598] 正在安裝 xorriso-0:1.5.8- 100% |   9.5 MiB/s | 368.3 KiB |  00m00s
+[263/598] 正在安裝 virt-manager-com 100% | 140.0 MiB/s |   6.3 MiB |  00m00s
+[264/598] 正在安裝 initscripts-rena 100% |   6.7 MiB/s |  20.5 KiB |  00m00s
+[265/598] 正在安裝 initscripts-0:10 100% |  15.6 MiB/s |   1.1 MiB |  00m00s
+>>> 正在執行 %post 命令小稿：initscripts-0:10.26-3.fc42.x86_64                  
+>>> 完成 %post 命令小稿：initscripts-0:10.26-3.fc42.x86_64                      
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sysinit.target.wants/import-state.servi
+>>>                                                                             
+[266/598] 正在安裝 zfs-fuse-0:0.7.2 100% |  76.2 MiB/s |   6.8 MiB |  00m00s
+[267/598] 正在安裝 scrub-0:2.6.1-10 100% |   6.0 MiB/s | 128.0 KiB |  00m00s
+[268/598] 正在安裝 iproute-tc-0:6.1 100% |  10.9 MiB/s | 913.1 KiB |  00m00s
+[269/598] 正在安裝 libvirt-daemon-c 100% |   5.5 MiB/s | 332.6 KiB |  00m00s
+[270/598] 正在安裝 libvirt-daemon-d 100% |  16.2 MiB/s | 911.2 KiB |  00m00s
+[271/598] 正在安裝 libvirt-daemon-d 100% |   1.8 MiB/s | 885.0 KiB |  00m00s
+[272/598] 正在安裝 libvirt-daemon-d 100% |  15.5 MiB/s | 842.7 KiB |  00m00s
+[273/598] 正在安裝 libvirt-daemon-c 100% |  88.5 KiB/s |  14.2 KiB |  00m00s
+[274/598] 正在安裝 libvirt-daemon-c 100% |  12.8 KiB/s | 644.0   B |  00m00s
+[275/598] 正在安裝 libvirt-daemon-d 100% |  29.5 MiB/s |   1.1 MiB |  00m00s
+[276/598] 正在安裝 libvirt-daemon-d 100% |   9.3 MiB/s |  28.6 KiB |  00m00s
+[277/598] 正在安裝 libvirt-daemon-d 100% |   8.9 MiB/s |  36.4 KiB |  00m00s
+[278/598] 正在安裝 libvirt-daemon-d 100% |   6.7 MiB/s |  20.4 KiB |  00m00s
+[279/598] 正在安裝 libvirt-daemon-d 100% |   9.3 MiB/s |  28.6 KiB |  00m00s
+[280/598] 正在安裝 libvirt-daemon-d 100% |   9.3 MiB/s |  28.7 KiB |  00m00s
+[281/598] 正在安裝 libvirt-daemon-d 100% | 563.6 KiB/s |  16.3 KiB |  00m00s
+[282/598] 正在安裝 libvirt-daemon-d 100% |   9.9 MiB/s |  40.7 KiB |  00m00s
+[283/598] 正在安裝 libvirt-daemon-d 100% |   5.0 MiB/s |  20.5 KiB |  00m00s
+[284/598] 正在安裝 libvirt-daemon-d 100% |   6.7 MiB/s |  20.4 KiB |  00m00s
+[285/598] 正在安裝 libvirt-daemon-d 100% |   5.5 KiB/s | 124.0   B |  00m00s
+[286/598] 正在安裝 libvirt-daemon-0 100% |  12.3 MiB/s | 729.1 KiB |  00m00s
+[287/598] 正在安裝 libvirt-daemon-d 100% |  14.9 MiB/s | 840.2 KiB |  00m00s
+[288/598] 正在安裝 libvirt-daemon-d 100% |  14.4 MiB/s | 752.8 KiB |  00m00s
+[289/598] 正在安裝 libvirt-daemon-d 100% |  18.6 MiB/s |   1.0 MiB |  00m00s
+[290/598] 正在安裝 libvirt-daemon-d 100% |  13.2 MiB/s | 744.5 KiB |  00m00s
+[291/598] 正在安裝 libvirt-daemon-d 100% |  29.1 MiB/s | 952.2 KiB |  00m00s
+[292/598] 正在安裝 zstd-0:1.5.7-1.f 100% |  65.8 MiB/s |   1.7 MiB |  00m00s
+[293/598] 正在安裝 lzop-0:1.04-16.f 100% | 974.5 KiB/s | 100.4 KiB |  00m00s
+>>> 正在執行 sysusers 命令小稿：libvirt-daemon-driver-qemu-0:11.0.0-5.fc42.x86_6
+>>> 完成 sysusers 命令小稿：libvirt-daemon-driver-qemu-0:11.0.0-5.fc42.x86_64   
+>>> 命令小稿輸出：                                                              
+>>> Creating group 'qemu' with GID 107.                                         
+>>> Creating user 'qemu' (qemu user) with UID 107 and GID 107.                  
+>>>                                                                             
+[294/598] 正在安裝 libvirt-daemon-d 100% |  59.5 MiB/s |   2.8 MiB |  00m00s
+[295/598] 正在安裝 mdevctl-0:1.4.0- 100% |  45.6 MiB/s |   2.5 MiB |  00m00s
+[296/598] 正在安裝 libvirt-daemon-d 100% |  22.8 MiB/s | 817.4 KiB |  00m00s
+[297/598] 正在安裝 python3-cryptogr 100% |  94.9 MiB/s |   5.1 MiB |  00m00s
+[298/598] 正在安裝 libvirt-client-q 100% |   3.3 MiB/s |  64.7 KiB |  00m00s
+[299/598] 正在安裝 ipxe-roms-qemu-0 100% |  63.9 MiB/s |   2.7 MiB |  00m00s
+[300/598] 正在安裝 qemu-common-2:9. 100% | 116.9 MiB/s |   2.6 MiB |  00m00s
+[301/598] 正在安裝 qemu-device-disp 100% |  23.4 MiB/s |  71.9 KiB |  00m00s
+[302/598] 正在安裝 qemu-ui-opengl-2 100% |  12.0 MiB/s |  36.9 KiB |  00m00s
+[303/598] 正在安裝 qemu-ui-spice-co 100% |  19.7 MiB/s |  60.5 KiB |  00m00s
+[304/598] 正在安裝 qemu-device-disp 100% |   7.9 MiB/s |  16.2 KiB |  00m00s
+[305/598] 正在安裝 qemu-device-disp 100% |  10.0 MiB/s |  20.4 KiB |  00m00s
+[306/598] 正在安裝 qemu-char-spice- 100% |  10.3 MiB/s |  21.1 KiB |  00m00s
+[307/598] 正在安裝 qemu-device-disp 100% |  15.3 MiB/s |  47.0 KiB |  00m00s
+[308/598] 正在安裝 qemu-device-disp 100% |   5.7 MiB/s |  11.6 KiB |  00m00s
+[309/598] 正在安裝 qemu-ui-spice-ap 100% |   7.9 MiB/s |  16.1 KiB |  00m00s
+[310/598] 正在安裝 qemu-device-disp 100% |   5.8 MiB/s |  11.9 KiB |  00m00s
+[311/598] 正在安裝 qemu-device-disp 100% |   5.8 MiB/s |  12.0 KiB |  00m00s
+[312/598] 正在安裝 qemu-device-disp 100% |   5.8 MiB/s |  11.9 KiB |  00m00s
+[313/598] 正在安裝 qemu-audio-spice 100% |   7.9 MiB/s |  16.2 KiB |  00m00s
+[314/598] 正在安裝 qemu-device-disp 100% |  29.1 MiB/s |  89.3 KiB |  00m00s
+[315/598] 正在安裝 qemu-ui-egl-head 100% |   7.9 MiB/s |  16.2 KiB |  00m00s
+[316/598] 正在安裝 qemu-ui-gtk-2:9. 100% |  25.7 MiB/s |  79.0 KiB |  00m00s
+[317/598] 正在安裝 qemu-ui-sdl-2:9. 100% |  14.8 MiB/s |  45.4 KiB |  00m00s
+[318/598] 正在安裝 qemu-device-disp 100% |   5.9 MiB/s |  12.1 KiB |  00m00s
+[319/598] 正在安裝 qemu-audio-alsa- 100% |  14.2 MiB/s |  29.2 KiB |  00m00s
+[320/598] 正在安裝 qemu-audio-dbus- 100% |  87.5 MiB/s | 268.7 KiB |  00m00s
+[321/598] 正在安裝 qemu-audio-jack- 100% |  10.0 MiB/s |  20.6 KiB |  00m00s
+[322/598] 正在安裝 qemu-audio-oss-2 100% |  10.0 MiB/s |  20.4 KiB |  00m00s
+[323/598] 正在安裝 qemu-audio-pa-2: 100% |   9.3 MiB/s |  28.5 KiB |  00m00s
+[324/598] 正在安裝 qemu-audio-pipew 100% |  22.1 MiB/s |  45.3 KiB |  00m00s
+[325/598] 正在安裝 qemu-audio-sdl-2 100% |  10.0 MiB/s |  20.4 KiB |  00m00s
+[326/598] 正在安裝 qemu-block-blkio 100% |  18.0 MiB/s |  36.8 KiB |  00m00s
+[327/598] 正在安裝 qemu-block-curl- 100% |  10.7 MiB/s |  32.8 KiB |  00m00s
+[328/598] 正在安裝 qemu-block-dmg-2 100% |   5.8 MiB/s |  11.9 KiB |  00m00s
+[329/598] 正在安裝 qemu-block-glust 100% |  15.7 MiB/s |  32.2 KiB |  00m00s
+[330/598] 正在安裝 qemu-block-iscsi 100% |  25.0 MiB/s |  51.2 KiB |  00m00s
+[331/598] 正在安裝 qemu-block-nfs-2 100% |  14.4 MiB/s |  29.5 KiB |  00m00s
+[332/598] 正在安裝 qemu-block-rbd-2 100% |  20.3 MiB/s |  41.6 KiB |  00m00s
+[333/598] 正在安裝 qemu-block-ssh-2 100% |  21.1 MiB/s |  43.2 KiB |  00m00s
+[334/598] 正在安裝 qemu-char-baum-2 100% |   9.9 MiB/s |  20.2 KiB |  00m00s
+[335/598] 正在安裝 qemu-device-disp 100% | 145.9 MiB/s | 746.9 KiB |  00m00s
+[336/598] 正在安裝 qemu-device-usb- 100% |  24.2 MiB/s |  49.5 KiB |  00m00s
+[337/598] 正在安裝 qemu-ui-curses-2 100% |  19.7 MiB/s |  40.3 KiB |  00m00s
+[338/598] 正在安裝 virtiofsd-0:1.13 100% | 210.6 MiB/s |   2.5 MiB |  00m00s
+[339/598] 正在安裝 libslirp-0:4.8.0 100% |  37.3 MiB/s | 152.9 KiB |  00m00s
+[340/598] 正在安裝 libpmem-0:2.1.0- 100% |  81.9 MiB/s | 419.4 KiB |  00m00s
+[341/598] 正在安裝 libfdt-0:1.7.2-3 100% |  16.4 MiB/s |  67.1 KiB |  00m00s
+[342/598] 正在安裝 qemu-system-x86- 100% | 200.3 MiB/s |  54.9 MiB |  00m00s
+[343/598] 正在安裝 libcacard-3:2.8. 100% | 907.0 KiB/s | 120.6 KiB |  00m00s
+[344/598] 正在安裝 qemu-device-usb- 100% |   8.1 MiB/s |  33.3 KiB |  00m00s
+[345/598] 正在安裝 usbredir-0:0.15. 100% |  26.3 MiB/s | 107.8 KiB |  00m00s
+[346/598] 正在安裝 qemu-device-usb- 100% |  22.6 MiB/s |  69.5 KiB |  00m00s
+[347/598] 正在安裝 rutabaga-gfx-ffi 100% |  99.1 MiB/s | 608.6 KiB |  00m00s
+[348/598] 正在安裝 qemu-device-disp 100% |  12.6 MiB/s |  38.8 KiB |  00m00s
+[349/598] 正在安裝 qemu-system-x86- 100% | 121.1 KiB/s | 124.0   B |  00m00s
+[350/598] 正在安裝 perl-PadWalker-0 100% |  13.9 MiB/s |  42.6 KiB |  00m00s
+[351/598] 正在安裝 perl-Devel-Calle 100% |   8.1 MiB/s |  25.0 KiB |  00m00s
+[352/598] 正在安裝 perl-Devel-LexAl 100% |   4.1 MiB/s |  16.9 KiB |  00m00s
+[353/598] 正在安裝 perl-Unicode-UTF 100% |  11.2 MiB/s |  45.9 KiB |  00m00s
+[354/598] 正在安裝 perl-PerlIO-utf8 100% |  10.8 MiB/s |  44.1 KiB |  00m00s
+[355/598] 正在安裝 perl-Path-Tiny-0 100% |  57.6 MiB/s | 236.0 KiB |  00m00s
+[356/598] 正在安裝 perl-DynaLoader- 100% |  10.1 MiB/s |  20.7 KiB |  00m00s
+[357/598] 正在安裝 perl-Devel-CallC 100% |   8.6 MiB/s |  35.1 KiB |  00m00s
+[358/598] 正在安裝 perl-Params-Clas 100% |  13.0 MiB/s |  53.4 KiB |  00m00s
+[359/598] 正在安裝 perl-Class-Mix-0 100% |   4.8 MiB/s |  19.6 KiB |  00m00s
+[360/598] 正在安裝 perl-Crypt-Eksbl 100% |  16.7 MiB/s |  85.4 KiB |  00m00s
+[361/598] 正在安裝 perl-DateTime-Ti 100% |   9.6 MiB/s |  29.6 KiB |  00m00s
+[362/598] 正在安裝 perl-DateTime-Ti 100% |   8.4 MiB/s |  25.8 KiB |  00m00s
+[363/598] 正在安裝 perl-TeX-Hyphen- 100% |  18.4 MiB/s |  56.6 KiB |  00m00s
+[364/598] 正在安裝 perl-Text-Reform 100% |  21.1 MiB/s |  86.6 KiB |  00m00s
+[365/598] 正在安裝 perl-Text-Autofo 100% |  29.1 MiB/s |  89.4 KiB |  00m00s
+[366/598] 正在安裝 perl-Text-Quoted 100% |   7.5 MiB/s |  15.3 KiB |  00m00s
+[367/598] 正在安裝 perl-IPC-Signal- 100% |   3.1 MiB/s |   6.4 KiB |  00m00s
+[368/598] 正在安裝 perl-Signal-Mask 100% |   9.4 MiB/s |  28.9 KiB |  00m00s
+[369/598] 正在安裝 rgb-0:1.1.0-2.fc 100% |   1.4 MiB/s |  30.9 KiB |  00m00s
+[370/598] 正在安裝 perl-Tie-IxHash- 100% |   6.7 MiB/s |  20.6 KiB |  00m00s
+[371/598] 正在安裝 perl-Capture-Tin 100% |  23.6 MiB/s |  72.6 KiB |  00m00s
+[372/598] 正在安裝 perl-Alien-Base- 100% |  41.7 MiB/s | 170.9 KiB |  00m00s
+[373/598] 正在安裝 perl-Alien-LibGu 100% |   3.7 MiB/s |  11.5 KiB |  00m00s
+[374/598] 正在安裝 perl-HTML-Gumbo- 100% |  19.3 MiB/s |  59.4 KiB |  00m00s
+[375/598] 正在安裝 perl-Ref-Util-XS 100% |  14.5 MiB/s |  44.6 KiB |  00m00s
+[376/598] 正在安裝 perl-Ref-Util-0: 100% |  16.2 MiB/s |  33.2 KiB |  00m00s
+[377/598] 正在安裝 libpq-0:16.4-2.f 100% | 118.4 MiB/s | 969.5 KiB |  00m00s
+[378/598] 正在安裝 perl-DBD-Pg-0:3. 100% | 125.0 MiB/s | 639.8 KiB |  00m00s
+[379/598] 正在安裝 perl-DBIx-DBSche 100% |  32.9 MiB/s | 134.7 KiB |  00m00s
+[380/598] 正在安裝 perl-Hash-Ordere 100% |  30.5 MiB/s |  93.7 KiB |  00m00s
+[381/598] 正在安裝 perl-Geography-C 100% |  13.8 MiB/s |  28.4 KiB |  00m00s
+[382/598] 正在安裝 perl-User-Identi 100% |  28.0 MiB/s | 172.0 KiB |  00m00s
+[383/598] 正在安裝 perl-Font-AFM-0: 100% |  15.6 MiB/s |  48.0 KiB |  00m00s
+[384/598] 正在安裝 perl-Variable-Ma 100% |  41.9 MiB/s | 128.6 KiB |  00m00s
+[385/598] 正在安裝 perl-asa-0:1.04- 100% |  15.9 MiB/s |  32.6 KiB |  00m00s
+[386/598] 正在安裝 perl-IO-String-0 100% |   8.7 MiB/s |  17.8 KiB |  00m00s
+[387/598] 正在安裝 perl-Scope-Guard 100% |   5.5 MiB/s |  16.9 KiB |  00m00s
+[388/598] 正在安裝 perl-Proc-Wait3- 100% |  11.8 MiB/s |  36.4 KiB |  00m00s
+[389/598] 正在安裝 perl-Class-Acces 100% |   7.4 MiB/s |  15.2 KiB |  00m00s
+[390/598] 正在安裝 perl-Text-Balanc 100% |  36.7 MiB/s | 112.7 KiB |  00m00s
+[391/598] 正在安裝 perl-Filter-2:1. 100% |  23.2 MiB/s | 166.2 KiB |  00m00s
+[392/598] 正在安裝 perl-Filter-Simp 100% |  16.8 MiB/s |  51.7 KiB |  00m00s
+[393/598] 正在安裝 perl-Mouse-0:2.5 100% |  26.7 MiB/s |   1.1 MiB |  00m00s
+[394/598] 正在安裝 perl-Class-Tiny- 100% |  17.7 MiB/s |  54.3 KiB |  00m00s
+[395/598] 正在安裝 perl-AppConfig-0 100% |  46.8 MiB/s | 191.8 KiB |  00m00s
+[396/598] 正在安裝 perl-Task-Weaken 100% |  14.2 MiB/s |  29.0 KiB |  00m00s
+[397/598] 正在安裝 perl-Safe-Isa-0: 100% |   7.0 MiB/s |  14.4 KiB |  00m00s
+[398/598] 正在安裝 perl-Class-XSAcc 100% |  33.0 MiB/s | 101.5 KiB |  00m00s
+[399/598] 正在安裝 libdb-0:5.3.28-6 100% | 207.8 MiB/s |   1.9 MiB |  00m00s
+[400/598] 正在安裝 perl-DB_File-0:1 100% |  62.0 MiB/s | 190.6 KiB |  00m00s
+[401/598] 正在安裝 perl-IO-Tty-0:1. 100% |  28.5 MiB/s |  87.4 KiB |  00m00s
+[402/598] 正在安裝 perl-Expect-0:1. 100% |  42.9 MiB/s | 175.8 KiB |  00m00s
+[403/598] 正在安裝 perl-Expect-Simp 100% |  18.4 MiB/s |  37.7 KiB |  00m00s
+[404/598] 正在安裝 perl-Test-Expect 100% |   5.1 MiB/s |  10.4 KiB |  00m00s
+[405/598] 正在安裝 perl-Compress-Ra 100% |  22.7 MiB/s |  69.6 KiB |  00m00s
+[406/598] 正在安裝 perl-IO-Compress 100% |  36.8 MiB/s |   1.0 MiB |  00m00s
+[407/598] 正在安裝 perl-HTTP-Messag 100% |  35.8 MiB/s | 220.0 KiB |  00m00s
+[408/598] 正在安裝 perl-HTML-Parser 100% |  46.2 MiB/s | 283.7 KiB |  00m00s
+[409/598] 正在安裝 perl-HTML-Tree-1 100% |  21.3 MiB/s | 479.1 KiB |  00m00s
+[410/598] 正在安裝 perl-CGI-0:4.69- 100% |  78.0 MiB/s | 558.9 KiB |  00m00s
+[411/598] 正在安裝 perl-HTTP-Cookie 100% |  24.6 MiB/s |  75.7 KiB |  00m00s
+[412/598] 正在安裝 perl-CGI-PSGI-0: 100% |   8.3 MiB/s |  17.1 KiB |  00m00s
+[413/598] 正在安裝 perl-HTML-Format 100% |  32.0 MiB/s | 131.2 KiB |  00m00s
+[414/598] 正在安裝 perl-CGI-Emulate 100% |  12.2 MiB/s |  37.4 KiB |  00m00s
+[415/598] 正在安裝 perl-HTTP-Negoti 100% |  14.0 MiB/s |  28.7 KiB |  00m00s
+[416/598] 正在安裝 perl-HTML-Format 100% |   9.2 MiB/s |  18.7 KiB |  00m00s
+[417/598] 正在安裝 perl-HTML-Format 100% |  14.9 MiB/s |  30.6 KiB |  00m00s
+[418/598] 正在安裝 perl-HTML-Quoted 100% |   6.5 MiB/s |  13.3 KiB |  00m00s
+[419/598] 正在安裝 perl-HTML-Rewrit 100% |  11.1 MiB/s |  22.7 KiB |  00m00s
+[420/598] 正在安裝 perl-HTML-Scrubb 100% |  32.5 MiB/s |  66.5 KiB |  00m00s
+[421/598] 正在安裝 perl-HTML-Form-0 100% |  22.3 MiB/s |  91.2 KiB |  00m00s
+[422/598] 正在安裝 perl-YAML-PP-0:0 100% |  18.2 MiB/s | 504.0 KiB |  00m00s
+[423/598] 正在安裝 perl-PPI-0:1.281 100% |  38.2 MiB/s | 742.9 KiB |  00m00s
+[424/598] 正在安裝 perltidy-0:20250 100% | 121.8 MiB/s |   4.1 MiB |  00m00s
+[425/598] 正在安裝 perl-Eval-Closur 100% |  11.3 MiB/s |  34.6 KiB |  00m00s
+[426/598] 正在安裝 perl-Specio-0:0. 100% |  33.6 MiB/s | 344.4 KiB |  00m00s
+[427/598] 正在安裝 perl-Net-HTTP-0: 100% |  19.2 MiB/s |  78.6 KiB |  00m00s
+[428/598] 正在安裝 perl-Email-Messa 100% |  14.3 MiB/s |  29.3 KiB |  00m00s
+[429/598] 正在安裝 perl-Email-MIME- 100% |  13.2 MiB/s |  27.1 KiB |  00m00s
+[430/598] 正在安裝 perl-Email-Addre 100% |  23.4 MiB/s |  71.8 KiB |  00m00s
+[431/598] 正在安裝 perl-Email-MIME- 100% |  30.8 MiB/s | 126.2 KiB |  00m00s
+[432/598] 正在安裝 perl-Algorithm-D 100% |  53.5 MiB/s | 109.5 KiB |  00m00s
+[433/598] 正在安裝 perl-Text-WordDi 100% |   3.9 MiB/s |  68.4 KiB |  00m00s
+[434/598] 正在安裝 perl-Package-Gen 100% |   7.7 MiB/s |  31.5 KiB |  00m00s
+[435/598] 正在安裝 perl-Sub-Exporte 100% |  32.9 MiB/s | 201.9 KiB |  00m00s
+[436/598] 正在安裝 perl-Sub-Exporte 100% |   9.4 MiB/s |  28.9 KiB |  00m00s
+[437/598] 正在安裝 perl-Devel-Globa 100% |   6.2 MiB/s |  19.0 KiB |  00m00s
+[438/598] 正在安裝 perl-Moo-0:2.005 100% |  42.0 MiB/s | 172.1 KiB |  00m00s
+[439/598] 正在安裝 perl-B-Hooks-End 100% |  14.7 MiB/s |  75.1 KiB |  00m00s
+[440/598] 正在安裝 perl-namespace-c 100% |  10.9 MiB/s |  44.6 KiB |  00m00s
+[441/598] 正在安裝 perl-namespace-a 100% |  22.0 MiB/s |  45.0 KiB |  00m00s
+[442/598] 正在安裝 perl-Devel-Parti 100% |   6.1 MiB/s |  43.6 KiB |  00m00s
+[443/598] 正在安裝 perl-Moose-0:2.2 100% |  30.1 MiB/s |   3.6 MiB |  00m00s
+[444/598] 正在安裝 perl-MooseX-NonM 100% |  12.2 MiB/s |  62.4 KiB |  00m00s
+[445/598] 正在安裝 perl-MooseX-Role 100% |  19.8 MiB/s | 141.9 KiB |  00m00s
+[446/598] 正在安裝 perl-Sub-Handles 100% |  48.8 MiB/s | 500.2 KiB |  00m00s
+[447/598] 正在安裝 perl-MooX-late-0 100% |  17.8 MiB/s |  36.4 KiB |  00m00s
+[448/598] 正在安裝 perl-MooX-TypeTi 100% |  13.2 MiB/s |  27.0 KiB |  00m00s
+[449/598] 正在安裝 perl-Path-Dispat 100% |  20.8 MiB/s | 127.6 KiB |  00m00s
+[450/598] 正在安裝 perl-Data-GUID-0 100% |  18.7 MiB/s |  38.4 KiB |  00m00s
+[451/598] 正在安裝 perl-String-Rewr 100% |   8.9 MiB/s |  27.5 KiB |  00m00s
+[452/598] 正在安裝 perl-HTTP-Header 100% |  19.9 MiB/s | 143.0 KiB |  00m00s
+[453/598] 正在安裝 perl-IO-Handle-U 100% |  13.4 MiB/s |  41.1 KiB |  00m00s
+[454/598] 正在安裝 perl-Server-Star 100% |  15.5 MiB/s |  47.5 KiB |  00m00s
+[455/598] 正在安裝 perl-FCGI-ProcMa 100% |  21.3 MiB/s |  65.4 KiB |  00m00s
+[456/598] 正在安裝 perl-Net-SMTP-SS 100% |   2.6 MiB/s |   5.3 KiB |  00m00s
+[457/598] 正在安裝 perl-MailTools-0 100% |  29.6 MiB/s | 212.5 KiB |  00m00s
+[458/598] 正在安裝 perl-Convert-Bin 100% |   5.1 MiB/s |  99.6 KiB |  00m00s
+[459/598] 正在安裝 perl-MIME-tools- 100% |  18.7 MiB/s | 517.9 KiB |  00m00s
+[460/598] 正在安裝 perl-Mail-Transp 100% |  21.7 MiB/s | 111.0 KiB |  00m00s
+[461/598] 正在安裝 perl-Mail-Messag 100% |  59.5 MiB/s |   1.2 MiB |  00m00s
+[462/598] 正在安裝 perl-Email-Abstr 100% |  12.3 MiB/s |  63.1 KiB |  00m00s
+[463/598] 正在安裝 perl-Mail-Sendma 100% |  21.7 MiB/s |  66.5 KiB |  00m00s
+[464/598] 正在安裝 perl-Mail-Sender 100% |  39.7 MiB/s | 162.5 KiB |  00m00s
+[465/598] 正在安裝 perl-Text-Haml-0 100% |  28.1 MiB/s |  57.5 KiB |  00m00s
+[466/598] 正在安裝 perl-List-MoreUt 100% |  40.4 MiB/s | 165.7 KiB |  00m00s
+[467/598] 正在安裝 perl-List-MoreUt 100% |  40.3 MiB/s | 165.0 KiB |  00m00s
+[468/598] 正在安裝 perl-Data-Perl-0 100% |  13.4 MiB/s |  95.7 KiB |  00m00s
+[469/598] 正在安裝 perl-MooX-Handle 100% |   9.3 MiB/s |  47.4 KiB |  00m00s
+[470/598] 正在安裝 perl-Parallel-Pr 100% |   7.4 MiB/s |  30.4 KiB |  00m00s
+[471/598] 正在安裝 perl-Class-Inspe 100% |  19.3 MiB/s |  59.3 KiB |  00m00s
+[472/598] 正在安裝 perl-File-ShareD 100% |  14.5 MiB/s |  59.2 KiB |  00m00s
+[473/598] 正在安裝 perl-Want-0:0.29 100% |  14.6 MiB/s |  59.8 KiB |  00m00s
+[474/598] 正在安裝 perl-Cache-Simpl 100% |   2.0 MiB/s |   6.0 KiB |  00m00s
+[475/598] 正在安裝 perl-DBIx-Search 100% |  41.0 MiB/s | 293.6 KiB |  00m00s
+[476/598] 正在安裝 perl-Set-IntSpan 100% |  20.8 MiB/s |  64.0 KiB |  00m00s
+[477/598] 正在安裝 perl-Business-Ho 100% |  13.0 MiB/s |  39.9 KiB |  00m00s
+[478/598] 正在安裝 perl-IPC-SysV-0: 100% |  18.7 MiB/s |  76.7 KiB |  00m00s
+[479/598] 正在安裝 perl-Apache-Sess 100% |  20.1 MiB/s | 185.7 KiB |  00m00s
+[480/598] 正在安裝 perl-Carp-Assert 100% |  16.9 MiB/s |  51.9 KiB |  00m00s
+[481/598] 正在安裝 perl-Mail-POP3Cl 100% |  20.0 MiB/s |  61.5 KiB |  00m00s
+[482/598] 正在安裝 perl-Test-Email- 100% |   4.8 MiB/s |  24.4 KiB |  00m00s
+[483/598] 正在安裝 perl-Unicode-Nor 100% |  65.2 MiB/s | 467.4 KiB |  00m00s
+[484/598] 正在安裝 perl-Mojolicious 100% |  48.1 MiB/s |   2.9 MiB |  00m00s
+[485/598] 正在安裝 perl-HTTP-MultiP 100% |   5.7 MiB/s |  23.4 KiB |  00m00s
+[486/598] 正在安裝 perl-HTTP-Entity 100% |  10.4 MiB/s |  53.3 KiB |  00m00s
+[487/598] 正在安裝 perl-Sub-Name-0: 100% |  12.5 MiB/s |  51.2 KiB |  00m00s
+[488/598] 正在安裝 perl-File-pushd- 100% |  12.1 MiB/s |  37.2 KiB |  00m00s
+[489/598] 正在安裝 perl-CGI-Compile 100% |   7.7 MiB/s |  47.3 KiB |  00m00s
+[490/598] 正在安裝 perl-POSIX-strft 100% |  13.2 MiB/s |  40.7 KiB |  00m00s
+[491/598] 正在安裝 perl-Apache-LogF 100% |  10.9 MiB/s |  33.5 KiB |  00m00s
+[492/598] 正在安裝 perl-Class-Data- 100% |   2.3 MiB/s |   7.0 KiB |  00m00s
+[493/598] 正在安裝 perl-Exception-C 100% |  23.1 MiB/s |  94.6 KiB |  00m00s
+[494/598] 正在安裝 perl-Params-Vali 100% |  18.4 MiB/s |  94.2 KiB |  00m00s
+[495/598] 正在安裝 perl-Log-Dispatc 100% |  20.9 MiB/s | 150.0 KiB |  00m00s
+[496/598] 正在安裝 perl-Log-Dispatc 100% |   2.0 MiB/s |  30.0 KiB |  00m00s
+[497/598] 正在安裝 perl-DateTime-Lo 100% |  76.4 MiB/s |  23.4 MiB |  00m00s
+[498/598] 正在安裝 perl-DateTime-Ti 100% | 138.4 MiB/s |   6.2 MiB |  00m00s
+[499/598] 正在安裝 perl-DateTime-2: 100% |  62.5 MiB/s | 383.8 KiB |  00m00s
+[500/598] 正在安裝 perl-DateTime-Hi 100% |   9.5 MiB/s |  29.2 KiB |  00m00s
+[501/598] 正在安裝 perl-DateTime-Fo 100% |  13.9 MiB/s | 313.9 KiB |  00m00s
+[502/598] 正在安裝 perl-DateTime-Fo 100% |  13.5 MiB/s |  41.6 KiB |  00m00s
+[503/598] 正在安裝 perl-DateTime-Fo 100% |  11.0 MiB/s |  33.8 KiB |  00m00s
+[504/598] 正在安裝 perl-Time-Durati 100% |   9.1 MiB/s |  28.0 KiB |  00m00s
+[505/598] 正在安裝 perl-Time-Durati 100% |  19.5 MiB/s |  40.0 KiB |  00m00s
+[506/598] 正在安裝 perl-Hash-MoreUt 100% |  12.5 MiB/s |  25.6 KiB |  00m00s
+[507/598] 正在安裝 perl-Digest-JHas 100% |   9.6 MiB/s |  19.6 KiB |  00m00s
+[508/598] 正在安裝 perl-Carp-Assert 100% |  13.7 MiB/s |  28.1 KiB |  00m00s
+[509/598] 正在安裝 perl-Cache-FastM 100% |  28.0 MiB/s | 114.8 KiB |  00m00s
+[510/598] 正在安裝 perl-CHI-0:0.61- 100% |  36.0 MiB/s | 221.3 KiB |  00m00s
+[511/598] 正在安裝 perl-Linux-Pid-0 100% |   5.3 MiB/s |  16.3 KiB |  00m00s
+[512/598] 正在安裝 perl-BSD-Resourc 100% |  11.2 MiB/s |  80.4 KiB |  00m00s
+[513/598] 正在安裝 mod_perl-0:2.0.1 100% |  75.6 MiB/s |   6.3 MiB |  00m00s
+[514/598] 正在安裝 perl-HTML-Mason- 100% |  30.8 MiB/s | 913.5 KiB |  00m00s
+[515/598] 正在安裝 perl-HTML-Mason- 100% |   6.9 MiB/s |  28.2 KiB |  00m00s
+[516/598] 正在安裝 perl-Set-Object- 100% |  20.8 MiB/s | 106.6 KiB |  00m00s
+[517/598] 正在安裝 perl-Heap-0:0.80 100% |  16.4 MiB/s |  67.3 KiB |  00m00s
+[518/598] 正在安裝 perl-Graph-0:0.9 100% |  50.3 MiB/s | 308.8 KiB |  00m00s
+[519/598] 正在安裝 perl-IPC-System- 100% |  23.9 MiB/s |  73.5 KiB |  00m00s
+[520/598] 正在安裝 perl-autodie-0:2 100% |  42.8 MiB/s | 219.1 KiB |  00m00s
+[521/598] 正在安裝 perl-GnuPG-Inter 100% |  32.9 MiB/s | 168.7 KiB |  00m00s
+[522/598] 正在安裝 perl-Tree-Simple 100% |  34.3 MiB/s | 105.4 KiB |  00m00s
+[523/598] 正在安裝 perl-Time-ParseD 100% |  17.3 MiB/s |  70.9 KiB |  00m00s
+[524/598] 正在安裝 perl-Text-Wrappe 100% |  10.5 MiB/s |  32.4 KiB |  00m00s
+[525/598] 正在安裝 perl-Text-WikiFo 100% |  20.8 MiB/s |  63.9 KiB |  00m00s
+[526/598] 正在安裝 perl-Text-Templa 100% |  37.1 MiB/s | 114.0 KiB |  00m00s
+[527/598] 正在安裝 perl-Text-Passwo 100% |   6.3 MiB/s |  12.9 KiB |  00m00s
+[528/598] 正在安裝 perl-Symbol-Glob 100% |   3.5 MiB/s |   7.1 KiB |  00m00s
+[529/598] 正在安裝 perl-Scope-Upper 100% |  32.9 MiB/s | 134.6 KiB |  00m00s
+[530/598] 正在安裝 perl-Role-Basic- 100% |  19.2 MiB/s |  59.1 KiB |  00m00s
+[531/598] 正在安裝 perl-Regexp-IPv6 100% |   2.5 MiB/s |   5.1 KiB |  00m00s
+[532/598] 正在安裝 perl-PerlIO-eol- 100% |  18.4 MiB/s |  56.5 KiB |  00m00s
+[533/598] 正在安裝 perl-Net-IP-0:1. 100% |   4.4 MiB/s |  90.7 KiB |  00m00s
+[534/598] 正在安裝 perl-Module-Vers 100% |   4.2 MiB/s |  13.0 KiB |  00m00s
+[535/598] 正在安裝 perl-Locale-PO-0 100% |  10.8 MiB/s |  33.0 KiB |  00m00s
+[536/598] 正在安裝 perl-JavaScript- 100% |  12.7 MiB/s |  52.1 KiB |  00m00s
+[537/598] 正在安裝 perl-Encode-Dete 100% |  43.9 MiB/s | 179.6 KiB |  00m00s
+[538/598] 正在安裝 perl-Calendar-Si 100% | 738.1 KiB/s |  14.0 KiB |  00m00s
+[539/598] 正在安裝 perl-CSS-Squish- 100% |   6.8 MiB/s |  21.0 KiB |  00m00s
+[540/598] 正在安裝 perl-CSS-Minifie 100% |  13.0 MiB/s |  53.2 KiB |  00m00s
+[541/598] 正在安裝 perl-WWW-RobotRu 100% |   8.4 MiB/s |  25.8 KiB |  00m00s
+[542/598] 正在安裝 perl-libwww-perl 100% |  20.7 MiB/s | 530.3 KiB |  00m00s
+[543/598] 正在安裝 perl-LDAP-1:0.68 100% |  58.7 MiB/s | 962.3 KiB |  00m00s
+[544/598] 正在安裝 perl-XML-Parser- 100% |  71.6 MiB/s | 659.6 KiB |  00m00s
+[545/598] 正在安裝 perl-XML-SAX-0:1 100% |   1.1 MiB/s | 126.0 KiB |  00m00s
+[546/598] 正在安裝 perl-XML-Simple- 100% |  43.8 MiB/s | 179.3 KiB |  00m00s
+[547/598] 正在安裝 perl-XML-LibXML- 100% |   6.5 MiB/s | 927.4 KiB |  00m00s
+[548/598] 正在安裝 perl-Image-Info- 100% |  19.6 MiB/s | 180.2 KiB |  00m00s
+[549/598] 正在安裝 perl-Template-To 100% |  71.9 MiB/s |   6.3 MiB |  00m00s
+[550/598] 正在安裝 perl-Locale-Make 100% |   7.2 MiB/s | 308.1 KiB |  00m00s
+[551/598] 正在安裝 perl-XML-RSS-0:1 100% |  26.2 MiB/s | 215.0 KiB |  00m00s
+[552/598] 正在安裝 perl-Net-LDAP-Se 100% |   6.0 MiB/s |  18.5 KiB |  00m00s
+[553/598] 正在安裝 rt-mailgate-0:5. 100% |   1.9 MiB/s |  34.2 KiB |  00m00s
+[554/598] 正在安裝 perl-WWW-Mechani 100% |  14.2 MiB/s | 305.9 KiB |  00m00s
+[555/598] 正在安裝 perl-Test-WWW-Me 100% |  28.0 MiB/s |  86.1 KiB |  00m00s
+[556/598] 正在安裝 perl-Sub-Uplevel 100% |  17.9 MiB/s |  55.1 KiB |  00m00s
+[557/598] 正在安裝 perl-Test-Warn-0 100% |   9.2 MiB/s |  28.2 KiB |  00m00s
+[558/598] 正在安裝 perl-Module-Refr 100% |   5.2 MiB/s |  10.7 KiB |  00m00s
+[559/598] 正在安裝 perl-Cookie-Bake 100% |  10.5 MiB/s |  32.4 KiB |  00m00s
+[560/598] 正在安裝 perl-Plack-0:1.0 100% |  13.4 MiB/s | 412.4 KiB |  00m00s
+[561/598] 正在安裝 perl-Plack-Handl 100% |   5.2 MiB/s |  16.1 KiB |  00m00s
+[562/598] 正在安裝 perl-Test-WWW-Me 100% |  12.9 MiB/s |  39.5 KiB |  00m00s
+[563/598] 正在安裝 perl-Plack-Handl 100% |   8.8 MiB/s |  18.1 KiB |  00m00s
+[564/598] 正在安裝 perl-Plack-Middl 100% |   3.6 MiB/s |  11.1 KiB |  00m00s
+[565/598] 正在安裝 perl-Starlet-0:0 100% |  11.8 MiB/s |  36.3 KiB |  00m00s
+[566/598] 正在安裝 perl-Web-Machine 100% |  12.0 MiB/s | 135.6 KiB |  00m00s
+[567/598] 正在安裝 rt-0:5.0.7-3.fc4 100% | 134.7 MiB/s |  40.0 MiB |  00m00s
+[568/598] 正在安裝 perl-RT-Test-0:5 100% |  38.0 MiB/s | 155.8 KiB |  00m00s
+[569/598] 正在安裝 perl-Net-LDAP-SI 100% |   5.8 MiB/s |  12.0 KiB |  00m00s
+[570/598] 正在安裝 perl-Net-LDAP-Se 100% |  19.4 MiB/s |  39.7 KiB |  00m00s
+[571/598] 正在安裝 perl-Data-Sectio 100% |   9.3 MiB/s |  28.5 KiB |  00m00s
+[572/598] 正在安裝 perl-GraphViz2-0 100% |  51.8 MiB/s | 212.0 KiB |  00m00s
+[573/598] 正在安裝 hwloc-libs-0:2.1 100% | 240.2 MiB/s |   2.9 MiB |  00m00s
+[574/598] 正在安裝 perl-Set-Tiny-0: 100% |   9.8 MiB/s |  20.0 KiB |  00m00s
+[575/598] 正在安裝 perl-DBD-SQLite- 100% |  62.3 MiB/s | 574.1 KiB |  00m00s
+[576/598] 正在安裝 rt-tests-0:5.0.7 100% |  59.6 MiB/s |   3.0 MiB |  00m00s
+[577/598] 正在安裝 hwloc-0:2.12.0-1 100% |   9.9 MiB/s | 595.7 KiB |  00m00s
+[578/598] 正在安裝 qemu-kvm-2:9.2.4 100% |  60.5 KiB/s | 124.0   B |  00m00s
+[579/598] 正在安裝 qemu-kvm-core-2: 100% | 121.1 KiB/s | 124.0   B |  00m00s
+[580/598] 正在安裝 libvirt-0:11.0.0 100% |  60.5 KiB/s | 124.0   B |  00m00s
+[581/598] 正在安裝 virt-install-0:5 100% |   1.7 MiB/s |  36.1 KiB |  00m00s
+[582/598] 正在安裝 stress-ng-0:0.20 100% | 280.2 MiB/s |  19.1 MiB |  00m00s
+[583/598] 正在安裝 perl-devel-4:5.4 100% | 191.7 MiB/s |   8.1 MiB |  00m00s
+[584/598] 正在安裝 perl-Unicode-Lin 100% |  37.2 MiB/s | 266.4 KiB |  00m00s
+[585/598] 正在安裝 perl-Lexical-Var 100% |  13.6 MiB/s |  55.8 KiB |  00m00s
+[586/598] 正在安裝 perl-IO-Compress 100% |   1.8 MiB/s |  38.8 KiB |  00m00s
+[587/598] 正在安裝 perl-Term-Size-A 100% |   3.0 MiB/s |   9.3 KiB |  00m00s
+[588/598] 正在安裝 nbdkit-0:1.42.11 100% |  60.5 KiB/s | 124.0   B |  00m00s
+[589/598] 正在安裝 perl-CPAN-Meta-0 100% |  42.8 MiB/s | 613.8 KiB |  00m00s
+[590/598] 正在安裝 qatlib-service-0 100% |   1.4 MiB/s |  69.9 KiB |  00m00s
+[591/598] 正在安裝 apr-util-openssl 100% |   6.6 MiB/s |  20.3 KiB |  00m00s
+[592/598] 正在安裝 nbdkit-curl-plug 100% |  14.5 MiB/s |  59.5 KiB |  00m00s
+[593/598] 正在安裝 nbdkit-ssh-plugi 100% |  10.5 MiB/s |  43.0 KiB |  00m00s
+[594/598] 正在安裝 perl-doc-0:5.40. 100% | 171.0 MiB/s |  11.1 MiB |  00m00s
+[595/598] 正在安裝 perl-Type-Tiny-X 100% |  22.3 MiB/s |  91.2 KiB |  00m00s
+[596/598] 正在安裝 edk2-shell-x64-0 100% | 185.5 MiB/s | 949.6 KiB |  00m00s
+[597/598] 正在安裝 perl-HTTP-Parser 100% |  15.7 MiB/s |  48.2 KiB |  00m00s
+[598/598] 正在安裝 numactl-0:2.0.19 100% |  42.7 KiB/s | 161.3 KiB |  00m04s
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-log-0:11.0.0-5.fc42.x86_64     
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-log-0:11.0.0-5.fc42.x86_64         
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlogd.socket' →
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlogd-admin.soc
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-lock-0:11.0.0-5.fc42.x86_64    
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-lock-0:11.0.0-5.fc42.x86_64        
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlockd.socket' 
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlockd-admin.so
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-proxy-0:11.0.0-5.fc42.x86_64   
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-proxy-0:11.0.0-5.fc42.x86_64       
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtproxyd.socket'
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtproxyd-ro.sock
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtproxyd-admin.s
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-storage-core-0:11.0.0-5.
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-storage-core-0:11.0.0-5.fc42
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtstoraged.socke
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtstoraged-ro.so
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtstoraged-admin
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-network-0:11.0.0-5.fc42.
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-network-0:11.0.0-5.fc42.x86_
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnetworkd.socke
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnetworkd-ro.so
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnetworkd-admin
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-nwfilter-0:11.0.0-5.fc42
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-nwfilter-0:11.0.0-5.fc42.x86
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnwfilterd.sock
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnwfilterd-ro.s
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnwfilterd-admi
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-lxc-0:11.0.0-5.fc42.x86_
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-lxc-0:11.0.0-5.fc42.x86_64  
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlxcd.socket' →
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlxcd-ro.socket
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtlxcd-admin.soc
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/virtlxcd.servic
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-interface-0:11.0.0-5.fc4
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-interface-0:11.0.0-5.fc42.x8
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtinterfaced.soc
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtinterfaced-ro.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtinterfaced-adm
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-libxl-0:11.0.0-5.fc42.x8
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-libxl-0:11.0.0-5.fc42.x86_64
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtxend.socket' →
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtxend-ro.socket
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtxend-admin.soc
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/virtxend.servic
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-secret-0:11.0.0-5.fc42.x
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-secret-0:11.0.0-5.fc42.x86_6
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtsecretd.socket
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtsecretd-ro.soc
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtsecretd-admin.
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-vbox-0:11.0.0-5.fc42.x86
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-vbox-0:11.0.0-5.fc42.x86_64 
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtvboxd.socket' 
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtvboxd-ro.socke
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtvboxd-admin.so
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/virtvboxd.servi
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-qemu-0:11.0.0-5.fc42.x86
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-qemu-0:11.0.0-5.fc42.x86_64 
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtqemud.socket' 
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtqemud-ro.socke
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtqemud-admin.so
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/virtqemud.servi
+>>>                                                                             
+>>> 正在執行 %posttrans 命令小稿：libvirt-daemon-driver-nodedev-0:11.0.0-5.fc42.
+>>> 完成 %posttrans 命令小稿：libvirt-daemon-driver-nodedev-0:11.0.0-5.fc42.x86_
+>>> 命令小稿輸出：                                                              
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnodedevd.socke
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnodedevd-ro.so
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/virtnodedevd-admin
+>>>                                                                             
+完成！
+
+Network default marked as autostarted
+
+ID Command line                          Date and time       Action(s) Altered
+24 dnf install -y qemu-kvm libvirt virt- 2026-12-07 08:53:51               596
+23 dnf upgrade --refresh -y              2026-11-17 06:13:55              2339
+22 dnf install ncurses-compat-libs zlib- 2026-02-23 04:29:05                90
+21 dnf upgrade google-chrome-stable      2025-09-18 01:41:24                 2

@@ -1,0 +1,49 @@
+[21:19:01] step=step6 label=step6_cstate_freq stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[21:19:07] start temperature 52C (limit 52C, waited 5s)
+[21:19:07] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[21:19:09] guest monitor pid 1179 on guest CPU0
+[21:19:09] warmup 30s
+[21:19:39] run 1/5 -> step6_cstate_freq_r01
+[21:20:40] run 2/5 -> step6_cstate_freq_r02
+[21:21:41] run 3/5 -> step6_cstate_freq_r03
+[21:22:41] run 4/5 -> step6_cstate_freq_r04
+[21:23:42] run 5/5 -> step6_cstate_freq_r05
+[21:24:45] stress stopped; analysing
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 12 events in 12 guest seconds; 291 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.58      4.50   1.02   1.00 / 1.00
+  g0  ktimers/0                               0.06      0.06   0.98   1.00 / 1.00
+  g0  ksoftirqd/0                             0.03      0.06   0.57   1.00 / 1.00
+  g0  kcompactd0                              0.03      0.03   1.28   1.00 / 1.00
+  g0  gmain                                   0.03      0.01   2.27   0.50 / 0.24
+  g0  rcuc/0                                  0.02      0.03   0.65   0.50 / 0.31
+  g0  kworker/u9:1-events_unbound             0.01      0.01   2.96   0.58 / 0.22
+  g0  irq/44-virtio0-input.0                  0.01      0.02   0.44   0.42 / 0.52
+  g1  sampler                                 5.37      4.97   1.08   1.00 / 0.98
+  g1  ksoftirqd/1                             0.32      0.30   1.04   1.00 / 1.00
+  g1  ktimers/1                               0.09      0.08   1.08   1.00 / 1.00
+  g1  kworker/1:1-events                      0.04      0.02   1.57   0.58 / 0.49
+  g1  irq/49-ahci[0000:00:1f.2]               0.02      0.02   1.43   0.67 / 0.49
+  g1  irq/42-virtio2-req.1                    0.02      0.01   2.81   0.25 / 0.29
+  g1  kworker/u10:1-writeback                 0.02      0.01   2.16   0.17 / 0.15
+  g1  kworker/1:1-events_freezable_pwr_e      0.02      0.01   3.11   0.17 / 0.07
+step6_cstate_freq: 12 overrun events in 12 distinct seconds; 292 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu3_TLB                                  0.00        0.08  24.33    0.08
+irq_cpu6_LOC                                580.82      608.17   1.05    0.08
+irq_cpu6_TLB                                  0.00        0.08  24.33    0.08
+vcpu1_run_ms                                 17.23       15.67   0.91    0.08
+vcpu1_slices                               1238.27     1250.42   1.01    0.08
+irq_cpu3_CAL                                  0.69        0.50   0.73    0.00
+irq_cpu3_LOC                                  8.13        3.50   0.43    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.27        0.17   0.62    0.00
+irq_cpu6_CAL                                  5.10        3.00   0.59    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.11        0.08   0.76    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+soft_cpu3_TIMER                               0.00        0.00    0.0    0.00
+[21:24:56] done: results/step6/step6_cstate_freq

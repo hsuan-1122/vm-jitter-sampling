@@ -1,0 +1,68 @@
+[17:46:18] signal check: DC code 512 (expect ~512), amplitude 297 codes (expect ~300), DC drift 1 codes
+[17:46:18] tone check: 400.00 Hz (TONE=400)
+[17:46:18] start ONLY=2,4,1 TONE=400; 6.19.14-108.fc42.x86_64;        *: 1-2
+Device attached successfully
+
+host:  Bus 003 Device 011: ID 0403:6014 Future Technology Devices International, Ltd FT232H Single HS USB-UART/FIFO IC
+domain hostdev: attached
+guest: Bus 001 Device 004: ID 0403:6014 Future Technology Devices International, Ltd FT232H Single HS USB-UART/FIFO IC
+[17:46:26] 2/5 hw_best_400hz
+vcpu0_slices                                111.45      151.12   1.36    0.38
+irq_cpu3_LOC                                 21.38       30.38   1.42    0.33
+irq_cpu3_CAL                                  0.45        3.21   7.07    0.21
+irq_cpu6_PIN                                  0.05        0.33   7.18    0.21
+vcpu1_run_ms                                261.37      266.14   1.02    0.21
+irq_cpu3_PIN                                  0.02        0.29  13.61    0.17
+irq_cpu6_CAL                                519.15      484.04   0.93    0.04
+irq_cpu6_LOC                                520.77      484.12   0.93    0.04
+irq_cpu6_RES                                  0.00        0.04   None    0.04
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.01        0.00    0.0    0.00
+[17:52:26] done: results/hw/hw_best_400hz
+[17:52:26] Step 0 state: vCPU FIFO off, vcpupin 0-17, emulatorpin 0-17
+CPU 0/KVM        tid=4622    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=4623    SCHED_OTHER prio=0 psr=6
+[17:52:27] 4/5 hw_step0_400hz
+vcpu0_run_ms                                 10.59       16.30   1.54    0.12
+irq_cpu3_CAL                                  0.14        1.29   9.34    0.11
+vcpu0_slices                                 90.68      119.33   1.32    0.07
+irq_cpu3_PIN                                  0.01        0.23  18.01    0.05
+irq_cpu3_LOC                                 23.69       27.89   1.18    0.03
+irq_cpu6_LOC                                658.81      442.29   0.67    0.01
+irq_cpu6_PIN                                  0.10        0.20   2.07    0.01
+irq_cpu6_RES                                  0.00        0.01   None    0.01
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TLB                                  0.02        0.00    0.0    0.00
+irq_cpu6_CAL                                261.34       76.08   0.29    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+[17:58:58] done: results/hw/hw_step0_400hz
+[17:59:02] 1/5 native_hw_400hz
+[17:59:32] start temperature 52C; cpu=7 runs=5 x 60s
+[17:59:32] warmup 30s
+[18:00:02] run 1/5 -> native_hw_400hz_r01
+[18:01:03] run 2/5 -> native_hw_400hz_r02
+[18:02:03] run 3/5 -> native_hw_400hz_r03
+[18:03:04] run 4/5 -> native_hw_400hz_r04
+[18:04:04] run 5/5 -> native_hw_400hz_r05
+[18:05:04] analysing
+run=native_hw_400hz_r01 | mean_us=8.25 | jitter_rms_us=188.88 | p99_us=7.91 | max_us=15595.96 | snr_db=6.01 | sndr_db=6.01 | pred_snr_db=6.47 | overrun_events=5 | overrun_samples=29 | missed_max=15 | floor_db=-74.69 | spur213_db=-68.37 | spur287_db=-68.87 | spur463_db=-67.47 | other_spurs=
+run=native_hw_400hz_r02 | mean_us=7.77 | jitter_rms_us=178.20 | p99_us=7.68 | max_us=15154.48 | snr_db=-6.66 | sndr_db=-6.66 | pred_snr_db=6.98 | overrun_events=2 | overrun_samples=20 | missed_max=15 | floor_db=-82.78 | spur213_db=-71.44 | spur287_db=-70.69 | spur463_db=-70.21 | other_spurs=99Hz:-64.9 99Hz:-62.4 100Hz:-64.5 100Hz:-62.5 150Hz:-63.9 150Hz:-63.4 242Hz:-64.1 350Hz:-61.5 350Hz:-64.3 350Hz:-64.6
+run=native_hw_400hz_r03 | mean_us=8.00 | jitter_rms_us=183.90 | p99_us=7.69 | max_us=15516.18 | snr_db=-7.84 | sndr_db=-7.84 | pred_snr_db=6.70 | overrun_events=1 | overrun_samples=19 | missed_max=15 | floor_db=-81.15 | spur213_db=-67.95 | spur287_db=-68.63 | spur463_db=-70.25 | other_spurs=42Hz:-65.4 242Hz:-65.2 362Hz:-65.8 398Hz:-64.6 420Hz:-65.9 475Hz:-65.3
+run=native_hw_400hz_r04 | mean_us=8.22 | jitter_rms_us=197.39 | p99_us=7.81 | max_us=16158.12 | snr_db=-6.56 | sndr_db=-6.56 | pred_snr_db=6.09 | overrun_events=1 | overrun_samples=20 | missed_max=16 | floor_db=-83.36 | spur213_db=-71.05 | spur287_db=-69.11 | spur463_db=-71.35 | other_spurs=42Hz:-65.4 100Hz:-65.2 150Hz:-67.0 242Hz:-64.8 350Hz:-66.6 380Hz:-68.2 397Hz:-66.4 402Hz:-68.1 403Hz:-66.4 412Hz:-67.1
+run=native_hw_400hz_r05 | mean_us=8.00 | jitter_rms_us=182.25 | p99_us=12.78 | max_us=15219.61 | snr_db=7.26 | sndr_db=7.26 | pred_snr_db=6.78 | overrun_events=1 | overrun_samples=19 | missed_max=15 | floor_db=-80.13 | spur213_db=-71.19 | spur287_db=-71.28 | spur463_db=-69.61 | other_spurs=394Hz:-51.4 395Hz:-46.8 395Hz:-45.6 395Hz:-45.2 395Hz:-45.7 395Hz:-46.0 396Hz:-29.2 396Hz:-29.2 398Hz:-38.2 398Hz:-38.4
+native_hw_400hz r01:6.0->6.0 r02:-6.7->-6.7 r03:-7.8->-7.8 r04:-6.6->-6.5 r05:7.3->7.3
+run=native_hw_400hz_r01 f_set_hz=400.00 f_est_hz=400.00 snr_b_db=6.01 snr_fest_db=12.51 snr_fest_mid_db=12.60 snr_excl_db=12.61 excluded_pct=0.11 overrun_events=5 late_p50_us=4.72 late_p99_us=7.91 late_p999_us=13.87 late_max_us=15595.96 jitter_rms_us=188.88 read_p50_us=120.78 read_p99_us=140.79 read_p999_us=163.82 read_max_us=16439.96 read_std_us=67.63 ap_jit_rms_us=193.22 ap_p99_us=76.68 rail_fraction=0.00 code_min=212 code_max=813 snr_blk_db=35.36 snr_blk_mid_db=39.22 ap_sigma_us=6.69 pred_ap_snr_db=35.49 stall16_count=1 late_sigma_us=3.64 pred_late_snr_db=40.78 snr_s02_db=43.14 late_sigma_s02_us=3.61 ap_sigma_s02_us=5.87 pred_late_s02_db=40.84 pred_ap_s02_db=36.63
+run=native_hw_400hz_r02 f_set_hz=400.00 f_est_hz=400.02 snr_b_db=-6.66 snr_fest_db=2.47 snr_fest_mid_db=2.47 snr_excl_db=2.48 excluded_pct=0.06 overrun_events=2 late_p50_us=4.72 late_p99_us=7.68 late_p999_us=13.04 late_max_us=15154.48 jitter_rms_us=178.20 read_p50_us=123.23 read_p99_us=144.25 read_p999_us=156.40 read_max_us=16019.91 read_std_us=66.00 ap_jit_rms_us=182.48 ap_p99_us=78.09 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=35.35 snr_blk_mid_db=38.47 ap_sigma_us=6.96 pred_ap_snr_db=35.14 stall16_count=1 late_sigma_us=3.74 pred_late_snr_db=40.55 snr_s02_db=39.19 late_sigma_s02_us=3.72 ap_sigma_s02_us=6.18 pred_late_s02_db=40.58 pred_ap_s02_db=36.18
+run=native_hw_400hz_r03 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-7.84 snr_fest_db=-2.49 snr_fest_mid_db=-2.47 snr_excl_db=-2.48 excluded_pct=0.04 overrun_events=1 late_p50_us=4.91 late_p99_us=7.69 late_p999_us=13.26 late_max_us=15516.18 jitter_rms_us=183.90 read_p50_us=122.57 read_p99_us=142.44 read_p999_us=156.96 read_max_us=16356.09 read_std_us=67.29 ap_jit_rms_us=188.20 ap_p99_us=77.25 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=36.64 snr_blk_mid_db=40.79 ap_sigma_us=6.80 pred_ap_snr_db=35.35 stall16_count=1 late_sigma_us=3.73 pred_late_snr_db=40.55 snr_s02_db=38.00 late_sigma_s02_us=3.72 ap_sigma_s02_us=5.94 pred_late_s02_db=40.59 pred_ap_s02_db=36.51
+run=native_hw_400hz_r04 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-6.56 snr_fest_db=12.33 snr_fest_mid_db=12.40 snr_excl_db=12.40 excluded_pct=0.04 overrun_events=1 late_p50_us=4.79 late_p99_us=7.81 late_p999_us=13.24 late_max_us=16158.12 jitter_rms_us=197.39 read_p50_us=121.47 read_p99_us=142.54 read_p999_us=157.31 read_max_us=17014.89 read_std_us=70.01 ap_jit_rms_us=201.85 ap_p99_us=77.31 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=36.35 snr_blk_mid_db=41.23 ap_sigma_us=6.99 pred_ap_snr_db=35.11 stall16_count=1 late_sigma_us=3.87 pred_late_snr_db=40.25 snr_s02_db=42.11 late_sigma_s02_us=3.85 ap_sigma_s02_us=6.06 pred_late_s02_db=40.29 pred_ap_s02_db=36.34
+run=native_hw_400hz_r05 f_set_hz=400.00 f_est_hz=400.00 snr_b_db=7.26 snr_fest_db=7.72 snr_fest_mid_db=7.76 snr_excl_db=7.73 excluded_pct=0.04 overrun_events=1 late_p50_us=4.75 late_p99_us=12.78 late_p999_us=14.22 late_max_us=15219.61 jitter_rms_us=182.25 read_p50_us=123.17 read_p99_us=145.07 read_p999_us=158.75 read_max_us=16131.55 read_std_us=66.52 ap_jit_rms_us=186.64 ap_p99_us=79.50 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=35.48 snr_blk_mid_db=37.73 ap_sigma_us=7.63 pred_ap_snr_db=34.35 stall16_count=1 late_sigma_us=4.69 pred_late_snr_db=38.57 snr_s02_db=42.57 late_sigma_s02_us=4.55 ap_sigma_s02_us=6.61 pred_late_s02_db=38.83 pred_ap_s02_db=35.59
+[18:05:15] done: results/hw/native_hw_400hz
+[18:05:15] all done
+[18:05:15] restore: vcpupin 0->3 1->6, emulatorpin 1,2, vCPU FIFO, FT232H back to host
+CPU 0/KVM        tid=4622    SCHED_FIFO prio=50 psr=3
+CPU 1/KVM        tid=4623    SCHED_FIFO prio=50 psr=6

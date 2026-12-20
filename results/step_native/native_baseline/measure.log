@@ -1,0 +1,9 @@
+[21:30:13] start temperature 52C; cpu=7 runs=5 x 60s
+[21:30:13] warmup 30s
+[21:30:43] run 1/5 -> native_baseline_r01
+[21:31:43] run 2/5 -> native_baseline_r02
+[21:32:44] run 3/5 -> native_baseline_r03
+[21:33:44] run 4/5 -> native_baseline_r04
+[21:34:44] run 5/5 -> native_baseline_r05
+[21:35:44] analysing
+[21:35:52] done: results/step_native/native_baseline

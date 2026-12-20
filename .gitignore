@@ -1,0 +1,25 @@
+# Python virtual environment / cache
+.venv/
+__pycache__/
+*.pyc
+
+# VM disk images (too large for GitHub)
+images/
+*.qcow2
+*.img
+*.iso
+
+# Very large raw diagnostic dumps
+results/diag_kvm/perf.data*
+results/diag_kvm/exits_script.txt
+
+# Raw per-sample data (~3.4 MB each, ~400 MB total); summaries and figures are kept
+samples.csv
+
+# Duplicate archives of part B (extracted copy is kept)
+partB/*.zip
+
+# Editor / OS files
+.vscode/
+Thumbs.db
+.DS_Store

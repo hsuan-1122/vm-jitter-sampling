@@ -1,0 +1,8 @@
+run,start_index,max_lateness_us,guest_cpu0_top,guest_cpu1_top
+diag_kvmexit_r01,27499,1683.7,python3=4.5ms kcompactd0=0.0ms rcu_preempt=0.0ms kworker/0:0-events=0.0ms,jbd2/vda1-8=0.1ms gmain=0.1ms kworker/1:2H-kblockd=0.0ms kworker/1:1-events=0.0ms
+diag_kvmexit_r01,29527,2133.1,python3=4.5ms khugepaged=0.1ms kcompactd0=0.0ms kworker/0:0-mm_percpu_wq=0.0ms,kworker/u10:3-writeback=0.1ms kworker/1:1-mm_percpu_wq=0.0ms
+diag_kvmexit_r01,33585,1004.6,python3=4.5ms kcompactd0=0.0ms kworker/u9:1-events_unbound=0.0ms kworker/0:0-events=0.0ms,kworker/1:1-events_power_efficient=0.2ms
+diag_kvmexit_r01,40685,1918.5,python3=4.5ms kcompactd0=0.0ms kworker/u9:1-events_unbound=0.0ms kworker/0:0-mm_percpu_wq=0.0ms,kworker/u10:3-writeback=0.1ms kworker/1:1-events=0.0ms
+diag_kvmexit_r02,9544,1831.9,python3=4.8ms khugepaged=2.4ms kcompactd0=0.0ms kworker/0:0-mm_percpu_wq=0.0ms,kworker/1:1-mm_percpu_wq=0.2ms
+diag_kvmexit_r02,20705,1871.4,python3=4.5ms khugepaged=0.1ms kworker/0:0-events_power_efficient=0.0ms kcompactd0=0.0ms,kworker/1:1-events=0.1ms jbd2/vda1-8=0.1ms kworker/1:2H-kblockd=0.0ms kworker/u10:1-events_unbound=0.0ms
+diag_kvmexit_r02,53178,2090.7,python3=4.5ms kworker/u9:1-events_unbound=0.0ms kcompactd0=0.0ms kworker/0:0-mm_percpu_wq=0.0ms,kworker/1:1-events=0.0ms

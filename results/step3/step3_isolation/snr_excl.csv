@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step3_isolation_r01,41.981,51.952,57,0.095,6
+step3_isolation_r02,53.052,58.993,29,0.0483,3
+step3_isolation_r03,47.752,65.007,29,0.0483,3
+step3_isolation_r04,48.618,62.038,20,0.0333,2
+step3_isolation_r05,44.642,60.373,36,0.06,4

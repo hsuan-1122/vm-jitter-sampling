@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-07T10:42:02.976328+00:00",
+  "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "status": "complete",
+  "mode": "software",
+  "label": "step2_emulatorpin",
+  "repeat": 5,
+  "requested_rate_hz": 1000.0,
+  "rate_hz": 1000.0,
+  "period_ns": 1000000,
+  "seconds": 60.0,
+  "tone_hz": 37.0,
+  "notes": "step=step2 stress_cpus=8-15 stress_args=--cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep guest_wrap=; host config in A results/step2/step2_emulatorpin/env",
+  "overrun_policy": "catch_up_keep_all_targets",
+  "timestamp_semantics": "software_wakeup_virtual_sine",
+  "kernel": "6.12.118+deb13-amd64",
+  "affinity": [
+    0,
+    1
+  ],
+  "scheduler": 0,
+  "priority": 0,
+  "clock": "CLOCK_MONOTONIC",
+  "simulated": false,
+  "sampler_sha256": "ebd14cc9b6bf2a695ef42c3e590a51c7d055fce93448ddc1f24b2baf178eb4d4",
+  "sampler_source_sha256": "c8600059fd771c1935eb11e74cc7810cd239133ce7eb1255a7f5cf22a52c7875",
+  "command": [
+    "/home/rt/partB/B_measurement_toolkit/sampler",
+    "/home/rt/partB/B_measurement_toolkit/runs/step2/step2_emulatorpin_r05/samples.csv",
+    "1000.0",
+    "60.0",
+    "37.0"
+  ]
+}

@@ -1,0 +1,3 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+diag_kvmexit_r01,47.097,62.326,35,0.0583,4
+diag_kvmexit_r02,49.714,59.543,27,0.045,3

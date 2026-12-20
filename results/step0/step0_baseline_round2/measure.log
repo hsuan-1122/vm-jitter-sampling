@@ -1,0 +1,32 @@
+[18:11:19] step=step0 label=step0_baseline_round2 stress_cpus=none runs=5 x 60s warmup=30s guest_wrap='' guest=192.168.122.178
+[18:11:20] stress: stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[18:11:22] warmup 30s
+[18:11:53] run 1/5 -> step0_baseline_round2_r01
+[18:12:54] run 2/5 -> step0_baseline_round2_r02
+[18:13:55] run 3/5 -> step0_baseline_round2_r03
+[18:14:56] run 4/5 -> step0_baseline_round2_r04
+[18:15:57] run 5/5 -> step0_baseline_round2_r05
+[18:16:58] stress stopped; analysing
+run=step0_baseline_round2_r01 | mean_us=72.32 | jitter_rms_us=31.02 | p99_us=99.39 | max_us=3358.92 | snr_db=43.93 | sndr_db=43.93 | pred_snr_db=42.84 | overrun_events=9 | overrun_samples=14 | missed_max=3 | floor_db=-93.13 | spur213_db=-73.50 | spur287_db=-74.50 | spur463_db=-70.83 | other_spurs=213Hz:-73.5 287Hz:-74.5 463Hz:-70.8
+run=step0_baseline_round2_r02 | mean_us=73.98 | jitter_rms_us=34.23 | p99_us=111.68 | max_us=2806.20 | snr_db=42.08 | sndr_db=42.08 | pred_snr_db=41.98 | overrun_events=11 | overrun_samples=18 | missed_max=2 | floor_db=-86.97 | spur213_db=-78.56 | spur287_db=-78.23 | spur463_db=-75.57 | other_spurs=
+run=step0_baseline_round2_r03 | mean_us=70.45 | jitter_rms_us=16.15 | p99_us=98.03 | max_us=2218.91 | snr_db=50.49 | sndr_db=50.49 | pred_snr_db=48.51 | overrun_events=2 | overrun_samples=3 | missed_max=2 | floor_db=-96.60 | spur213_db=-77.45 | spur287_db=-77.70 | spur463_db=-73.32 | other_spurs=213Hz:-77.5 287Hz:-77.7 463Hz:-73.3
+run=step0_baseline_round2_r04 | mean_us=70.34 | jitter_rms_us=16.91 | p99_us=95.80 | max_us=2835.89 | snr_db=52.56 | sndr_db=52.56 | pred_snr_db=48.11 | overrun_events=1 | overrun_samples=2 | missed_max=2 | floor_db=-100.72 | spur213_db=-74.78 | spur287_db=-75.57 | spur463_db=-76.69 | other_spurs=28Hz:-84.6 33Hz:-84.3 34Hz:-85.1 35Hz:-85.4 40Hz:-83.5 40Hz:-84.7 100Hz:-84.8 213Hz:-74.8 287Hz:-75.6 463Hz:-76.7
+run=step0_baseline_round2_r05 | mean_us=75.32 | jitter_rms_us=23.71 | p99_us=97.12 | max_us=1648.48 | snr_db=44.61 | sndr_db=44.61 | pred_snr_db=45.17 | overrun_events=9 | overrun_samples=9 | missed_max=1 | floor_db=-91.42 | spur213_db=-73.65 | spur287_db=-71.97 | spur463_db=-72.89 | other_spurs=27Hz:-75.6 28Hz:-75.3 213Hz:-73.6 287Hz:-72.0 463Hz:-72.9
+step0_baseline_round2: 32 overrun events in 26 distinct seconds; 225 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu0_wait_ms                                 0.08        1.30  16.04    0.35
+soft_cpu3_RCU                                38.70       74.69   1.93    0.31
+vcpu1_wait_ms                                 0.03        0.26   8.92    0.27
+soft_cpu6_TIMER                               0.88        3.35   3.82    0.23
+irq_cpu3_CAL                                  1.43       20.96  14.69    0.19
+irq_cpu3_TLB                                  0.25        6.50  25.66    0.19
+irq_cpu6_CAL                                  1.27       21.23   16.7    0.19
+irq_cpu6_TLB                                  0.62        8.69  13.97    0.19
+vcpu0_run_ms                                 26.46       29.83   1.13    0.19
+irq_cpu6_RES                                  0.05        3.69  75.52    0.15
+soft_cpu3_SCHED                              20.68       39.08   1.89    0.15
+irq_cpu3_RES                                  0.10        4.96  50.74    0.12
+irq_cpu6_IWI                                  0.00        0.12   None    0.12
+soft_cpu6_RCU                                19.25       47.85   2.49    0.12
+soft_cpu6_SCHED                              11.48       27.89   2.43    0.12
+[18:17:08] done: results/step0/step0_baseline_round2

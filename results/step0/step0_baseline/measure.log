@@ -1,0 +1,15 @@
+[17:42:04] step=step0 label=step0_baseline stress_cpus=none runs=5 x 60s warmup=30s guest_wrap='' guest=192.168.122.178
+[17:42:05] stress: stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[17:42:07] warmup 30s
+[17:42:37] run 1/5 -> step0_baseline_r01
+[17:43:38] run 2/5 -> step0_baseline_r02
+[17:44:38] run 3/5 -> step0_baseline_r03
+[17:45:39] run 4/5 -> step0_baseline_r04
+[17:46:39] run 5/5 -> step0_baseline_r05
+[17:47:40] stress stopped; analysing
+run=step0_baseline_r01 | mean_us=73.62 | jitter_rms_us=30.88 | p99_us=100.54 | max_us=3320.76 | snr_db=43.00 | sndr_db=43.00 | pred_snr_db=42.88 | overrun_events=5 | overrun_samples=11 | missed_max=3 | floor_db=-98.17 | spur213_db=-70.78 | spur287_db=-71.19 | spur463_db=-70.84 | other_spurs=1Hz:-81.8 17Hz:-82.5 26Hz:-80.2 34Hz:-82.7 40Hz:-82.4 97Hz:-82.6 100Hz:-80.2 213Hz:-70.8 287Hz:-71.2 463Hz:-70.8
+run=step0_baseline_r02 | mean_us=74.11 | jitter_rms_us=11.99 | p99_us=98.09 | max_us=1544.76 | snr_db=51.55 | sndr_db=51.55 | pred_snr_db=51.10 | overrun_events=1 | overrun_samples=1 | missed_max=1 | floor_db=-95.07 | spur213_db=-75.32 | spur287_db=-74.86 | spur463_db=-73.09 | other_spurs=213Hz:-75.3 287Hz:-74.9 463Hz:-73.1
+run=step0_baseline_r03 | mean_us=70.79 | jitter_rms_us=25.85 | p99_us=92.82 | max_us=3418.50 | snr_db=44.58 | sndr_db=44.58 | pred_snr_db=44.42 | overrun_events=3 | overrun_samples=7 | missed_max=3 | floor_db=-87.68 | spur213_db=-78.66 | spur287_db=-79.30 | spur463_db=-73.39 | other_spurs=
+run=step0_baseline_r04 | mean_us=73.91 | jitter_rms_us=20.25 | p99_us=101.81 | max_us=2866.83 | snr_db=48.04 | sndr_db=48.04 | pred_snr_db=46.55 | overrun_events=4 | overrun_samples=6 | missed_max=2 | floor_db=-93.90 | spur213_db=-70.09 | spur287_db=-71.19 | spur463_db=-70.66 | other_spurs=34Hz:-77.8 40Hz:-78.3 213Hz:-70.1 287Hz:-71.2 463Hz:-70.7
+run=step0_baseline_r05 | mean_us=70.00 | jitter_rms_us=20.90 | p99_us=100.91 | max_us=3236.60 | snr_db=47.32 | sndr_db=47.32 | pred_snr_db=46.27 | overrun_events=4 | overrun_samples=6 | missed_max=3 | floor_db=-91.54 | spur213_db=-72.44 | spur287_db=-73.50 | spur463_db=-75.34 | other_spurs=213Hz:-72.4 287Hz:-73.5 463Hz:-75.3
+[17:47:50] done: results/step0/step0_baseline

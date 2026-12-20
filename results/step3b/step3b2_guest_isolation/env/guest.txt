@@ -1,0 +1,7 @@
+Linux rt-guest 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=PARTUUID=9c59b48e-60ed-4f25-b1db-4229190b622f ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0 nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1
+timerslack_ns=50000
+1
+kvm-clock
+ebd14cc9b6bf2a695ef42c3e590a51c7d055fce93448ddc1f24b2baf178eb4d4  /home/rt/partB/B_measurement_toolkit/sampler
+c8600059fd771c1935eb11e74cc7810cd239133ce7eb1255a7f5cf22a52c7875  /home/rt/partB/B_measurement_toolkit/sampler.c

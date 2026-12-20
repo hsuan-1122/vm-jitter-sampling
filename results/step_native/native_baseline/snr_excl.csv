@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+native_baseline_r01,41.912,72.375,59,0.0983,6
+native_baseline_r02,50.251,72.286,19,0.0317,2
+native_baseline_r03,47.757,72.671,27,0.045,3
+native_baseline_r04,44.882,72.291,29,0.0483,3
+native_baseline_r05,72.259,72.259,0,0.0,0

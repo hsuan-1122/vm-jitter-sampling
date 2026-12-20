@@ -1,0 +1,13 @@
+run,start_index,max_lateness_us,guest_cpu0_top,guest_cpu1_top
+step6_cstate_freq_r01,2519,1131.9,python3=4.3ms ktimers/0=0.1ms gmain=0.1ms ksoftirqd/0=0.0ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events=0.0ms rcu_preempt=0.0ms
+step6_cstate_freq_r01,4546,3119.9,python3=4.6ms ktimers/0=0.1ms kcompactd0=0.0ms ksoftirqd/0=0.0ms,ksoftirqd/1=0.3ms kworker/u10:0-writeback=0.2ms ktimers/1=0.1ms kworker/u10:1-flush-254:0=0.1ms
+step6_cstate_freq_r01,8603,2397.2,python3=4.2ms ktimers/0=0.1ms ksoftirqd/0=0.0ms irq/44-virtio0-input.0=0.0ms,ksoftirqd/1=0.3ms kworker/1:1-events_freezable_pwr_efficient=0.1ms ktimers/1=0.1ms irq/49-ahci[0000:00:1f.2]=0.0ms
+step6_cstate_freq_r01,14689,2252.5,python3=8.7ms ktimers/0=0.1ms ksoftirqd/0=0.0ms kcompactd0=0.0ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events_power_efficient=0.0ms kworker/u10:1-flush-254:0=0.0ms
+step6_cstate_freq_r01,21790,1841.1,python3=0.9ms ktimers/0=0.1ms kcompactd0=0.1ms gmain=0.1ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events=0.1ms jbd2/vda1-8=0.1ms
+step6_cstate_freq_r01,29906,2197.4,python3=4.6ms gmain=0.1ms ktimers/0=0.1ms rcuc/0=0.0ms,ksoftirqd/1=0.3ms kworker/1:1-events_power_efficient=0.1ms ktimers/1=0.1ms irq/49-ahci[0000:00:1f.2]=0.0ms
+step6_cstate_freq_r01,49182,3071.8,python3=4.7ms ktimers/0=0.0ms kcompactd0=0.0ms ksoftirqd/0=0.0ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events=0.0ms kworker/u10:1-flush-254:0=0.0ms
+step6_cstate_freq_r02,9883,2873.8,python3=4.6ms gmain=0.1ms ktimers/0=0.1ms kcompactd0=0.0ms,ksoftirqd/1=0.3ms kworker/u10:1-writeback=0.2ms irq/42-virtio2-req.1=0.1ms ktimers/1=0.1ms
+step6_cstate_freq_r02,23076,3012.4,python3=4.6ms ktimers/0=0.0ms ksoftirqd/0=0.0ms kcompactd0=0.0ms,ksoftirqd/1=0.3ms kworker/1:1-events=0.1ms ktimers/1=0.1ms irq/49-ahci[0000:00:1f.2]=0.0ms
+step6_cstate_freq_r03,1043,2204.5,python3=4.8ms ktimers/0=0.1ms rcuc/0=0.1ms gmain=0.1ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events_freezable_pwr_efficient=0.1ms irq/49-ahci[0000:00:1f.2]=0.0ms
+step6_cstate_freq_r03,44687,1827.0,python3=4.3ms gmain=0.1ms ktimers/0=0.1ms ksoftirqd/0=0.0ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events_power_efficient=0.0ms rcu_preempt=0.0ms
+step6_cstate_freq_r03,53823,1161.1,python3=4.6ms ktimers/0=0.1ms kcompactd0=0.0ms ksoftirqd/0=0.0ms,ksoftirqd/1=0.3ms ktimers/1=0.1ms kworker/1:1-events=0.1ms irq/49-ahci[0000:00:1f.2]=0.0ms

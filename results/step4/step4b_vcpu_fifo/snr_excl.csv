@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step4b_vcpu_fifo_r01,45.741,63.623,57,0.095,6
+step4b_vcpu_fifo_r02,57.964,59.887,18,0.03,2
+step4b_vcpu_fifo_r03,53.133,63.186,10,0.0167,1
+step4b_vcpu_fifo_r04,63.093,63.093,0,0.0,0
+step4b_vcpu_fifo_r05,48.241,62.587,19,0.0317,2

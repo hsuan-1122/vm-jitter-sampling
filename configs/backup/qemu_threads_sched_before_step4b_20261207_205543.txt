@@ -1,0 +1,7 @@
+qemu-system-x86  tid=4214    SCHED_OTHER prio=0 psr=2
+qemu-system-x86  tid=4221    SCHED_OTHER prio=0 psr=1
+vhost-4214       tid=4223    SCHED_OTHER prio=0 psr=2
+IO mon_iothread  tid=4224    SCHED_OTHER prio=0 psr=2
+CPU 0/KVM        tid=4225    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=4226    SCHED_OTHER prio=0 psr=6
+kvm-nx-lpage-re  tid=4228    SCHED_OTHER prio=0 psr=3

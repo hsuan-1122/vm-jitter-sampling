@@ -1,0 +1,26 @@
+{
+  "tests": "5 passed: python -m unittest discover -s tests -v",
+  "linux_compile": "Ubuntu WSL GCC 15.2.0, -O2 -std=c11 -Wall -Wextra -Wpedantic; no warnings",
+  "linux_smoke": "2000 software timestamp samples at 1000 Hz; virtual sine 37 Hz; not a KVM or ADC experiment",
+  "hardware_tested": false,
+  "kvm_tested": false,
+  "sha256": {
+    "analyze.py": "b859740fb750ad63b58ffe80d4f67e1502bef490fc6ba3588e48c2c7bbcef0c1",
+    "collect.py": "813916ccf9cda642d8248b7fc4a2d36931c00ea5fda51a9c9c685b97722819c1",
+    "common.py": "f04d704bb0694e778d132c69bb754c4d04ceb1e5f4d71f6e1fdcdb4c1b5c35c8",
+    "compare.py": "b9cb5c00f69fde5e8d15f3bb1d8961d2c6cc8c55073b90bdd076c236ebb64e11",
+    "demo.py": "f4cfcd06e9fb46ec77b982520c10cc90e9e0911df79cc6191d73d636c9ae3518",
+    "simulate.py": "e77899fe36b94ad6ea888e3f6a95d03626af2a6ad7fd4321d71cfe760ffa054b",
+    "theory.py": "d8b18ee4f817406226cff88a0ca0b8ee47ce4d4c9efa0eefd652cebf3721f1f9",
+    "sampler.c": "c8600059fd771c1935eb11e74cc7810cd239133ce7eb1255a7f5cf22a52c7875",
+    "HARDWARE.md": "d56d2d06ac5e59103a9ad3142131ea7fc7d352fb1b22f7ad1259536a9c33215e",
+    "README.md": "d74797406f1c0edfe7fbd12233887624e7960d797cb0cc58a5b96b40188682c2",
+    "TALK.md": "1a9027930fb6aa01c04ad62087fffedeb679478ad59961cdecc90aa1b3ef6ac7",
+    "THEORY.md": "e88b4e0c52c27997c7cb9815f1ef196170e581b9ce6c3dd560dfa9a9446c243f",
+    "requirements-hardware.txt": "5b74e7e58ae881ecebf3cc8d9b6b6df91564b567ef1af30727c01b429e087485",
+    "requirements.txt": "84f5adebc745706c410125781d91db59b59f4322870a2c53685e0aaefb9b8575",
+    "experiment_matrix.csv": "3ee8611c77be826b854836d2151303b96d3916372b6affd9315443ec238e8671",
+    ".gitignore": "a9bcfbc67350c3195aa541310628b86f351356b31e11ba3dd70a9d4683413b0e",
+    "tests\\test_analysis.py": "6f765e5c271bbae6028d2ec360e6731c95091a1dd7fe4a09ebca4db833845482"
+  }
+}

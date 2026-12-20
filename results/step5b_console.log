@@ -1,0 +1,68 @@
+[21:06:17] settling 180s
+CPU 0/KVM        tid=4225    SCHED_FIFO prio=50 psr=3
+CPU 1/KVM        tid=4226    SCHED_FIFO prio=50 psr=6
+kernel: 6.12.118+deb13-rt-amd64 | #1 SMP PREEMPT_RT Debian 6.12.118-1 (2026-11-20)
+realtime=1
+CONFIG_PREEMPT_RT=y CONFIG_HZ=250 
+cmdline: BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-rt-amd64 root=PARTUUID=9c59b48e-60ed-4f25-b1db-4229190b622f ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0
+  linux-image-6.12.118+deb13-amd64 6.12.118-1
+  linux-image-6.12.118+deb13-rt-amd64 6.12.118-1
+  linux-image-amd64 6.12.118-1
+  linux-image-rt-amd64 6.12.118-1
+IRQs with effective affinity on RT cores (3,4,6,7): 0
+[21:09:18] step=step5 label=step5b_guest_rt stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[21:09:24] start temperature 47C (limit 52C, waited 5s)
+[21:09:24] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[21:09:26] guest monitor pid 873 on guest CPU0
+[21:09:26] warmup 30s
+[21:09:57] run 1/5 -> step5b_guest_rt_r01
+[21:10:57] run 2/5 -> step5b_guest_rt_r02
+[21:11:58] run 3/5 -> step5b_guest_rt_r03
+[21:12:58] run 4/5 -> step5b_guest_rt_r04
+[21:13:59] run 5/5 -> step5b_guest_rt_r05
+[21:15:02] stress stopped; analysing
+run=step5b_guest_rt_r01 | mean_us=7.68 | jitter_rms_us=17.20 | p99_us=16.82 | max_us=2253.93 | snr_db=47.98 | sndr_db=47.98 | pred_snr_db=47.96 | overrun_events=3 | overrun_samples=5 | missed_max=2 | floor_db=-89.25 | spur213_db=-81.97 | spur287_db=-83.25 | spur463_db=-85.36 | other_spurs=
+run=step5b_guest_rt_r02 | mean_us=7.91 | jitter_rms_us=25.56 | p99_us=17.62 | max_us=3242.24 | snr_db=41.97 | sndr_db=41.97 | pred_snr_db=44.52 | overrun_events=3 | overrun_samples=8 | missed_max=3 | floor_db=-90.48 | spur213_db=-83.94 | spur287_db=-81.49 | spur463_db=-88.29 | other_spurs=
+run=step5b_guest_rt_r03 | mean_us=7.63 | jitter_rms_us=6.66 | p99_us=18.21 | max_us=1384.25 | snr_db=55.24 | sndr_db=55.24 | pred_snr_db=56.20 | overrun_events=1 | overrun_samples=1 | missed_max=1 | floor_db=-107.99 | spur213_db=-84.38 | spur287_db=-83.85 | spur463_db=-82.68 | other_spurs=26Hz:-80.0 40Hz:-82.1 88Hz:-81.0 100Hz:-80.0 150Hz:-80.0 162Hz:-81.5 224Hz:-79.7 276Hz:-81.3 350Hz:-81.3 412Hz:-82.1
+run=step5b_guest_rt_r04 | mean_us=7.41 | jitter_rms_us=16.62 | p99_us=17.11 | max_us=2619.24 | snr_db=49.82 | sndr_db=49.82 | pred_snr_db=48.26 | overrun_events=2 | overrun_samples=4 | missed_max=2 | floor_db=-90.96 | spur213_db=-82.20 | spur287_db=-84.25 | spur463_db=-80.75 | other_spurs=
+run=step5b_guest_rt_r05 | mean_us=7.45 | jitter_rms_us=3.64 | p99_us=17.54 | max_us=262.66 | snr_db=60.94 | sndr_db=60.94 | pred_snr_db=61.44 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-114.85 | spur213_db=-84.86 | spur287_db=-84.91 | spur463_db=-88.97 | other_spurs=32Hz:-84.6 33Hz:-82.1 34Hz:-84.9 34Hz:-81.6 40Hz:-81.3 40Hz:-84.4 41Hz:-82.4 42Hz:-84.7 213Hz:-84.9 287Hz:-84.9
+step5b_guest_rt r01:48.0->57.0 r02:42.0->62.7 r03:55.2->62.5 r04:49.8->63.3 r05:60.9->60.9
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 9 events in 9 guest seconds; 294 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 5.93      5.91    1.0   1.00 / 1.00
+  g0  ktimers/0                               0.06      0.08   0.78   1.00 / 1.00
+  g0  ksoftirqd/0                             0.03      0.04   0.63   1.00 / 1.00
+  g0  hwrng                                   0.01      0.00  10.45   0.11 / 0.01
+  g0  irq/44-virtio0-input.0                  0.01      0.03   0.41   0.44 / 0.52
+  g0  rcu_preempt                             0.01      0.01   0.97   0.11 / 0.02
+  g0  gmain                                   0.01      0.02   0.44   0.11 / 0.26
+  g0  rcuc/0                                  0.01      0.04   0.17   0.22 / 0.29
+  g1  sampler                                 5.07      4.93   1.03   1.00 / 0.97
+  g1  ksoftirqd/1                             0.53      0.47   1.12   1.00 / 1.00
+  g1  ktimers/1                               0.08      0.08    1.0   1.00 / 1.00
+  g1  kworker/1:1-events                      0.02      0.02   1.25   0.56 / 0.30
+  g1  systemd                                 0.02      0.06   0.31   0.11 / 0.02
+  g1  systemd-network                         0.02      0.00  13.75   0.11 / 0.01
+  g1  kworker/u10:0-writeback                 0.01      0.01   1.96   0.22 / 0.08
+  g1  irq/49-ahci[0000:00:1f.2]               0.01      0.03   0.39   0.22 / 0.51
+step5b_guest_rt: 9 overrun events in 9 distinct seconds; 294 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu3_TLB                                  0.04        0.11   2.97    0.11
+irq_cpu6_TLB                                  0.03        0.11   3.27    0.11
+vcpu1_run_ms                                 18.06       16.12   0.89    0.11
+irq_cpu3_CAL                                  0.15        0.11   0.73    0.00
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_LOC                                  4.06        2.33   0.57    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.03        0.00    0.0    0.00
+irq_cpu3_RES                                  0.00        0.00    0.0    0.00
+irq_cpu6_CAL                                  1.62        0.56   0.34    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_LOC                                573.70      571.78    1.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.02        0.00    0.0    0.00
+irq_cpu6_RES                                  0.01        0.00    0.0    0.00
+[21:15:13] done: results/step5/step5b_guest_rt
+exit=0

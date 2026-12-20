@@ -1,0 +1,84 @@
+{
+  "run": "step1_vcpupin_round2_r02",
+  "label": "step1_vcpupin_round2",
+  "repeat": 2,
+  "overrun_event_count": 8,
+  "overrun_sample_count": 17,
+  "deadlines_missed_total": 17,
+  "deadlines_missed_max": 3,
+  "catchup_burst_len_max": 3,
+  "late_over_half_period_count": 34,
+  "events_first_20": [
+    {
+      "start_index": 594,
+      "burst_len": 3,
+      "max_lateness_us": 3645.018,
+      "deadlines_missed": 3
+    },
+    {
+      "start_index": 3350,
+      "burst_len": 2,
+      "max_lateness_us": 2652.601,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 12213,
+      "burst_len": 1,
+      "max_lateness_us": 1603.543,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 13251,
+      "burst_len": 2,
+      "max_lateness_us": 2620.502,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 14245,
+      "burst_len": 2,
+      "max_lateness_us": 2607.502,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 17000,
+      "burst_len": 1,
+      "max_lateness_us": 1593.051,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 18861,
+      "burst_len": 3,
+      "max_lateness_us": 3602.266,
+      "deadlines_missed": 3
+    },
+    {
+      "start_index": 32053,
+      "burst_len": 3,
+      "max_lateness_us": 3549.13,
+      "deadlines_missed": 3
+    }
+  ],
+  "noise_floor_median_db": -85.46562953104797,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 210.58333333333334,
+      "peak_db": -76.83835481500547,
+      "above_floor_db": 8.627274716042493
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -76.35155559191948,
+      "above_floor_db": 9.114073939128488
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -78.57305592460689,
+      "above_floor_db": 6.892573606441076
+    }
+  ],
+  "other_spurs_top10": [],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

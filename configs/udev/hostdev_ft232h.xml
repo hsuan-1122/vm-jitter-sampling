@@ -1,0 +1,6 @@
+<hostdev mode='subsystem' type='usb' managed='yes'>
+  <source>
+    <vendor id='0x0403'/>
+    <product id='0x6014'/>
+  </source>
+</hostdev>

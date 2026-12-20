@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+native_hw_400hz_r01,6.007,6.03,67,0.1117,5
+native_hw_400hz_r02,-6.662,-6.661,35,0.0583,2
+native_hw_400hz_r03,-7.842,-7.835,26,0.0433,1
+native_hw_400hz_r04,-6.558,-6.55,27,0.045,1
+native_hw_400hz_r05,7.259,7.277,26,0.0433,1

@@ -1,0 +1,15 @@
+[17:52:33] step=step1 label=step1_vcpupin stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='' guest=192.168.122.178
+[17:52:34] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[17:52:36] warmup 30s
+[17:53:06] run 1/5 -> step1_vcpupin_r01
+[17:54:06] run 2/5 -> step1_vcpupin_r02
+[17:55:07] run 3/5 -> step1_vcpupin_r03
+[17:56:07] run 4/5 -> step1_vcpupin_r04
+[17:57:07] run 5/5 -> step1_vcpupin_r05
+[17:58:08] stress stopped; analysing
+run=step1_vcpupin_r01 | mean_us=61.07 | jitter_rms_us=50.12 | p99_us=81.19 | max_us=3059.76 | snr_db=38.29 | sndr_db=38.29 | pred_snr_db=38.67 | overrun_events=45 | overrun_samples=50 | missed_max=3 | floor_db=-82.62 | spur213_db=-74.24 | spur287_db=-74.99 | spur463_db=-77.18 | other_spurs=
+run=step1_vcpupin_r02 | mean_us=58.53 | jitter_rms_us=38.55 | p99_us=70.35 | max_us=3209.61 | snr_db=41.53 | sndr_db=41.53 | pred_snr_db=40.95 | overrun_events=10 | overrun_samples=17 | missed_max=3 | floor_db=-87.37 | spur213_db=-74.06 | spur287_db=-73.61 | spur463_db=-73.43 | other_spurs=
+run=step1_vcpupin_r03 | mean_us=58.16 | jitter_rms_us=27.65 | p99_us=68.50 | max_us=2643.20 | snr_db=42.57 | sndr_db=42.57 | pred_snr_db=43.84 | overrun_events=7 | overrun_samples=10 | missed_max=2 | floor_db=-87.14 | spur213_db=-79.01 | spur287_db=-79.59 | spur463_db=-78.62 | other_spurs=
+run=step1_vcpupin_r04 | mean_us=57.60 | jitter_rms_us=24.25 | p99_us=65.50 | max_us=2902.59 | snr_db=44.37 | sndr_db=44.37 | pred_snr_db=44.98 | overrun_events=8 | overrun_samples=9 | missed_max=2 | floor_db=-92.02 | spur213_db=-74.97 | spur287_db=-75.26 | spur463_db=-78.52 | other_spurs=213Hz:-75.0 287Hz:-75.3
+run=step1_vcpupin_r05 | mean_us=57.75 | jitter_rms_us=28.38 | p99_us=66.00 | max_us=3181.97 | snr_db=44.53 | sndr_db=44.53 | pred_snr_db=43.61 | overrun_events=6 | overrun_samples=12 | missed_max=3 | floor_db=-93.10 | spur213_db=-74.55 | spur287_db=-75.66 | spur463_db=-77.75 | other_spurs=213Hz:-74.6 287Hz:-75.7 463Hz:-77.8
+[17:58:17] done: results/step1/step1_vcpupin

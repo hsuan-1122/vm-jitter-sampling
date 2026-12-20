@@ -1,0 +1,80 @@
+{
+  "run": "hw_best_noemupin_r03",
+  "label": "hw_best_noemupin",
+  "repeat": 3,
+  "overrun_event_count": 3,
+  "overrun_sample_count": 24,
+  "deadlines_missed_total": 18,
+  "deadlines_missed_max": 15,
+  "catchup_burst_len_max": 21,
+  "late_over_half_period_count": 28,
+  "events_first_20": [
+    {
+      "start_index": 1,
+      "burst_len": 21,
+      "max_lateness_us": 15586.863,
+      "deadlines_missed": 15
+    },
+    {
+      "start_index": 15796,
+      "burst_len": 1,
+      "max_lateness_us": 1032.418,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 24875,
+      "burst_len": 2,
+      "max_lateness_us": 2167.26,
+      "deadlines_missed": 2
+    }
+  ],
+  "noise_floor_median_db": -95.46865412612837,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 210.13333333333333,
+      "peak_db": -84.49286074235117,
+      "above_floor_db": 10.975793383777201
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 284.65,
+      "peak_db": -86.89668981584937,
+      "above_floor_db": 8.571964310279
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 461.23333333333335,
+      "peak_db": -87.87134402916286,
+      "above_floor_db": 7.597310096965515
+    }
+  ],
+  "other_spurs_top10": [
+    {
+      "hz": 0.03333333333333333,
+      "db": -79.73624033326452,
+      "above_floor_db": 15.732413792863852
+    },
+    {
+      "hz": 33.3,
+      "db": -80.38680984716486,
+      "above_floor_db": 15.081844278963516
+    },
+    {
+      "hz": 34.21666666666667,
+      "db": -80.03033962210927,
+      "above_floor_db": 15.438314504019104
+    },
+    {
+      "hz": 39.766666666666666,
+      "db": -78.88059944258386,
+      "above_floor_db": 16.588054683544513
+    },
+    {
+      "hz": 40.7,
+      "db": -80.43204890362702,
+      "above_floor_db": 15.03660522250135
+    }
+  ],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

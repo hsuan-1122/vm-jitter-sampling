@@ -1,0 +1,69 @@
+#!/usr/bin/env bash
+# Hardware validation (FT232H + MCP3008, 1 kHz, tone on CH0), all conditions in one go. Run in YOUR terminal
+# (sudo: native SCHED_FIFO and the Step 4b vCPU FIFO revert/re-apply; asked once, kept alive).
+#
+# Before: step3_irq_affinity.sh apply and step4b_vcpu_fifo.sh apply done; FT232H on the host (not attached).
+# Conditions (5 x 60 s each, stress-ng args identical to the software steps), results in results/hw/:
+#   1 native_hw          host CPU 7, FIFO 80, slack 1 ns, stress 8-15            (FT232H on the host)
+#   2 hw_best            VM, Steps 0-5b as applied now (= software step5b_guest_rt) (FT232H passed through)
+#   3 hw_best_noemupin   same, Step 2 off: emulatorpin 0-17 (libvirt default)
+#   4 hw_step0           VM unpinned: vcpupin 0-17, emulatorpin 0-17, no vCPU FIFO, no guest wrap, stress unpinned
+#   5 sw_step0           condition 4 in software mode (same-session software reference)
+# Pinning changes are --live only (the persistent XML is untouched); the EXIT trap restores 0->3, 1->6,
+# emulatorpin 1-2 and the vCPU FIFO, and gives the FT232H back to the host.
+# ONLY=2,3 runs a subset (numbers above).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+. configs/cpu_layout.env
+export LIBVIRT_DEFAULT_URI=qemu:///system
+ONLY=${ONLY:-1,2,3,4,5}; want(){ [[ ",$ONLY," == *",$1,"* ]]; }
+BEST_WRAP='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1'
+LOGF=results/hw/run_hw_all_$(date +%Y%m%d_%H%M%S).log; mkdir -p results/hw
+log(){ echo "[$(date +%T)] $*" | tee -a "$LOGF"; }
+
+sudo -v
+( while sleep 50; do sudo -n -v || exit; done ) & KEEP=$!
+restore(){
+  log "restore: vcpupin 0->$VCPU0_CPU 1->$VCPU1_CPU, emulatorpin $EMU_CPUS, vCPU FIFO, FT232H back to host"
+  virsh vcpupin "$GUEST_NAME" 0 "$VCPU0_CPU" --live >/dev/null; virsh vcpupin "$GUEST_NAME" 1 "$VCPU1_CPU" --live >/dev/null
+  virsh emulatorpin "$GUEST_NAME" "$EMU_CPUS" --live >/dev/null
+  scripts/step4b_vcpu_fifo.sh apply | grep KVM | tee -a "$LOGF" || true
+  scripts/usb_passthrough.sh detach >/dev/null 2>&1 || true
+  kill "$KEEP" 2>/dev/null || true
+}
+trap restore EXIT
+
+# ---------- preflight ----------
+# host clock must not be slewing: a large chrony correction changes the CLOCK_MONOTONIC rate (up to 8.3 %)
+off=$(chronyc tracking | awk '/System time/{print $4}')
+python3 -c "import sys; sys.exit(abs(float('$off')) > 0.5)" || { log "host clock off NTP by ${off}s (chrony slewing) -> sudo chronyc makestep"; exit 1; }
+[ "$(cat /sys/class/power_supply/A*/online | head -1)" = 1 ] || { log "AC adapter not plugged in"; exit 1; }
+n=$(scripts/step3_irq_affinity.sh status 2>&1 | awk -F': ' '/RT cores/{print $2}')
+[ "$n" = 0 ] || { log "IRQs on RT cores: $n -> run scripts/step3_irq_affinity.sh apply first"; exit 1; }
+scripts/step4b_vcpu_fifo.sh status | grep -q 'CPU 1/KVM.*SCHED_FIFO' || { log "vCPU FIFO not set -> scripts/step4b_vcpu_fifo.sh apply first"; exit 1; }
+virsh dumpxml "$GUEST_NAME" | grep -q "<vendor id='0x0403'/>" && scripts/usb_passthrough.sh detach
+[ "$(lsusb -d 0403:6014 | wc -l)" = 1 ] || { log "need exactly one FT232H on the host"; exit 1; }
+log "start ONLY=$ONLY; $(uname -r); $(virsh emulatorpin "$GUEST_NAME" | tail -2 | head -1)"
+
+if want 1; then
+  log "1/5 native_hw"; HW=1 LABEL=native_hw OUT=results/hw/native_hw scripts/measure_native.sh 2>&1 | tee -a "$LOGF"
+fi
+if want 2 || want 3 || want 4 || want 5; then
+  scripts/usb_passthrough.sh attach | tee -a "$LOGF"; sleep 5
+fi
+if want 2; then
+  log "2/5 hw_best"; HW=1 GUEST_WRAP="$BEST_WRAP" scripts/measure_step.sh hw hw_best "$STRESS_CPUS" 2>&1 | tail -15 | tee -a "$LOGF"
+fi
+if want 3; then
+  log "3/5 hw_best_noemupin (emulatorpin 0-17)"; virsh emulatorpin "$GUEST_NAME" 0-17 --live
+  HW=1 GUEST_WRAP="$BEST_WRAP" scripts/measure_step.sh hw hw_best_noemupin "$STRESS_CPUS" 2>&1 | tail -15 | tee -a "$LOGF"
+  virsh emulatorpin "$GUEST_NAME" "$EMU_CPUS" --live
+fi
+if want 4 || want 5; then
+  log "Step 0 state: vCPU FIFO off, vcpupin 0-17, emulatorpin 0-17"
+  scripts/step4b_vcpu_fifo.sh revert | grep KVM | tee -a "$LOGF"
+  virsh vcpupin "$GUEST_NAME" 0 0-17 --live; virsh vcpupin "$GUEST_NAME" 1 0-17 --live; virsh emulatorpin "$GUEST_NAME" 0-17 --live
+  want 4 && { log "4/5 hw_step0"; HW=1 scripts/measure_step.sh hw hw_step0 none 2>&1 | tail -15 | tee -a "$LOGF"; }
+  want 5 && { log "5/5 sw_step0"; scripts/measure_step.sh hw sw_step0 none 2>&1 | tail -15 | tee -a "$LOGF"; }
+fi
+log "all done"

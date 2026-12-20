@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step3b1_guest_taskset_r01,44.994,59.789,55,0.0917,6
+step3b1_guest_taskset_r02,58.439,64.485,18,0.03,2
+step3b1_guest_taskset_r03,54.179,63.349,16,0.0267,2
+step3b1_guest_taskset_r04,53.41,62.683,17,0.0283,2
+step3b1_guest_taskset_r05,64.523,64.523,0,0.0,0

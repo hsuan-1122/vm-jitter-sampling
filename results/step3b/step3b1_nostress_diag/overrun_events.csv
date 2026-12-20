@@ -1,0 +1,5 @@
+run,start_index,host_time,max_lateness_us,burst_len,monitor_second,throttle_core_cpu3,throttle_core_cpu6,throttle_pkg_cpu0,top_irq_softirq_that_second,top_threads_cpu3,top_threads_cpu6,vcpu0_on_cpu,vcpu0_run_ms,vcpu0_slices,vcpu0_wait_ms,vcpu1_on_cpu,vcpu1_run_ms,vcpu1_slices,vcpu1_wait_ms
+step3b1_nostress_diag_r01,946,2026-12-07T19:43:23.257,2124.5,2,33,0,0,0,irq_cpu6_LOC=892 irq_cpu6_CAL=26 irq_cpu3_LOC=4,,,3,6.064,10,0.0,6,12.863,997,0.0
+step3b1_nostress_diag_r01,1960,2026-12-07T19:43:24.271,2030.7,2,34,0,0,0,irq_cpu6_LOC=905 irq_cpu6_CAL=18 irq_cpu3_LOC=10,,,3,5.54,20,0.0,6,13.485,1005,0.0
+step3b1_nostress_diag_r01,10066,2026-12-07T19:43:32.377,2333.1,2,42,0,0,0,irq_cpu6_LOC=882 irq_cpu6_CAL=17 irq_cpu3_LOC=9,,,3,5.514,17,0.0,6,13.674,1000,0.0
+step3b1_nostress_diag_r02,8200,2026-12-07T19:44:31.164,1621.4,1,101,0,0,0,irq_cpu6_LOC=1114 irq_cpu6_CAL=19 irq_cpu3_LOC=8,,,3,5.632,15,0.0,6,16.312,1251,0.0

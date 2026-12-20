@@ -1,0 +1,15 @@
+config_id,platform,stress,change_from_previous,backend,planned_repeats,planned_seconds,rate_hz,tone_hz,status
+native_idle,native_linux,off,reference,software,5,30,1000,37,pending
+native_stress,native_linux,on,reference,software,5,30,1000,37,pending
+vm_idle,KVM,off,untuned_reference,software,5,30,1000,37,pending
+baseline_stress,KVM,on,untuned_baseline,software,5,30,1000,37,pending
+vcpu_pin,KVM,on,add_vcpu_pinning,software,5,30,1000,37,pending
+emulator_pin,KVM,on,add_emulator_thread_pinning,software,5,30,1000,37,pending
+cpu_isolation,KVM,on,add_isolation_boot_options_confirm_actual_config,software,5,30,1000,37,pending
+guest_fifo,KVM,on,add_guest_SCHED_FIFO_record_priority,software,5,30,1000,37,pending
+host_fifo,KVM,on,add_host_SCHED_FIFO_record_threads_priority,software,5,30,1000,37,pending
+rt_kernel,KVM,on,record_host_or_guest_or_both_RT_kernel,software,5,30,1000,37,pending
+power_tuning,KVM,on,record_C_state_and_frequency_settings,software,5,30,1000,37,pending
+hw_idle,KVM,off,hardware_reference,hardware,5,30,100,7,pending
+hw_stress,KVM,on,hardware_untuned,hardware,5,30,100,7,pending
+hw_tuned,KVM,on,hardware_selected_tuning,hardware,5,30,100,7,pending

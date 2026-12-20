@@ -1,0 +1,12 @@
+  Error: unknown switch `i'
+
+ Usage: perf kvm stat report [<options>]
+
+    -f, --force           don't complain, do it
+    -k, --key <sort-key>  key for sorting: sample(sort by samples number) time (sort by avg time)
+    -p, --pid <pid>       analyze events only for given process id(s)
+        --event <report event>
+                          event for reporting: vmexit, mmio (x86 only), ioport (x86 only)
+        --stdio           use the stdio interface
+        --vcpu <n>        vcpu id to report
+

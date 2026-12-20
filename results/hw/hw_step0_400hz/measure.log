@@ -1,0 +1,54 @@
+[17:52:27] step=hw label=hw_step0_400hz stress_cpus=none runs=5 x 60s warmup=30s guest_wrap='' guest=192.168.122.178
+[17:53:04] start temperature 52C (limit 52C, waited 35s)
+[17:53:04] stress: stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[17:53:06] guest monitor pid 3239 on guest CPU0
+[17:53:06] warmup 30s
+[17:53:36] run 1/5 -> hw_step0_400hz_r01
+[17:54:37] run 2/5 -> hw_step0_400hz_r02
+[17:55:38] run 3/5 -> hw_step0_400hz_r03
+[17:56:39] run 4/5 -> hw_step0_400hz_r04
+[17:57:40] run 5/5 -> hw_step0_400hz_r05
+[17:58:43] stress stopped; analysing
+run=hw_step0_400hz_r01 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-3.59 snr_fest_db=24.30 snr_fest_mid_db=23.51 snr_excl_db=30.42 excluded_pct=0.37 overrun_events=21 late_p50_us=71.39 late_p99_us=88.64 late_p999_us=707.52 late_max_us=16027.27 jitter_rms_us=220.94 read_p50_us=290.83 read_p99_us=509.12 read_p999_us=690.30 read_max_us=16805.55 read_std_us=90.39 ap_jit_rms_us=227.25 ap_p99_us=335.36 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=31.57 snr_blk_mid_db=25.60 ap_sigma_us=26.55 pred_ap_snr_db=23.52 stall16_count=1 late_sigma_us=9.58 pred_late_snr_db=32.37 snr_s02_db=36.40 late_sigma_s02_us=9.16 ap_sigma_s02_us=20.03 pred_late_s02_db=32.76 pred_ap_s02_db=25.96
+run=hw_step0_400hz_r02 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-3.15 snr_fest_db=25.02 snr_fest_mid_db=24.78 snr_excl_db=29.61 excluded_pct=0.24 overrun_events=13 late_p50_us=70.69 late_p99_us=81.20 late_p999_us=375.51 late_max_us=16810.56 jitter_rms_us=230.35 read_p50_us=295.58 read_p99_us=481.67 read_p999_us=649.56 read_max_us=17643.46 read_std_us=88.18 ap_jit_rms_us=235.77 ap_p99_us=317.24 rail_fraction=0.00 code_min=212 code_max=813 snr_blk_db=31.42 snr_blk_mid_db=26.40 ap_sigma_us=25.01 pred_ap_snr_db=24.03 stall16_count=1 late_sigma_us=8.21 pred_late_snr_db=33.71 snr_s02_db=36.95 late_sigma_s02_us=7.89 ap_sigma_s02_us=19.45 pred_late_s02_db=34.05 pred_ap_s02_db=26.22
+run=hw_step0_400hz_r03 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-2.63 snr_fest_db=23.34 snr_fest_mid_db=22.72 snr_excl_db=30.12 excluded_pct=0.49 overrun_events=29 late_p50_us=71.88 late_p99_us=83.23 late_p999_us=766.25 late_max_us=16071.18 jitter_rms_us=216.96 read_p50_us=300.20 read_p99_us=502.98 read_p999_us=934.43 read_max_us=16844.07 read_std_us=94.07 ap_jit_rms_us=223.43 ap_p99_us=335.60 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=30.69 snr_blk_mid_db=28.10 ap_sigma_us=28.18 pred_ap_snr_db=23.00 stall16_count=1 late_sigma_us=8.29 pred_late_snr_db=33.62 snr_s02_db=34.96 late_sigma_s02_us=7.77 ap_sigma_s02_us=19.38 pred_late_s02_db=34.19 pred_ap_s02_db=26.25
+run=hw_step0_400hz_r04 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-2.82 snr_fest_db=24.07 snr_fest_mid_db=24.15 snr_excl_db=30.33 excluded_pct=0.36 overrun_events=20 late_p50_us=71.84 late_p99_us=83.00 late_p999_us=764.67 late_max_us=17180.71 jitter_rms_us=260.31 read_p50_us=300.49 read_p99_us=501.82 read_p999_us=813.08 read_max_us=16927.24 read_std_us=87.89 ap_jit_rms_us=266.46 ap_p99_us=330.65 rail_fraction=0.00 code_min=212 code_max=813 snr_blk_db=31.16 snr_blk_mid_db=26.39 ap_sigma_us=23.90 pred_ap_snr_db=24.43 stall16_count=1 late_sigma_us=7.26 pred_late_snr_db=34.77 snr_s02_db=36.60 late_sigma_s02_us=6.84 ap_sigma_s02_us=20.55 pred_late_s02_db=35.30 pred_ap_s02_db=25.74
+run=hw_step0_400hz_r05 f_set_hz=400.00 f_est_hz=399.99 snr_b_db=-2.42 snr_fest_db=27.83 snr_fest_mid_db=26.39 snr_excl_db=32.19 excluded_pct=0.08 overrun_events=3 late_p50_us=69.24 late_p99_us=79.76 late_p999_us=102.10 late_max_us=16180.61 jitter_rms_us=202.75 read_p50_us=277.89 read_p99_us=469.66 read_p999_us=573.45 read_max_us=16966.34 read_std_us=79.94 ap_jit_rms_us=207.34 ap_p99_us=306.42 rail_fraction=0.00 code_min=212 code_max=812 snr_blk_db=33.42 snr_blk_mid_db=27.79 ap_sigma_us=21.33 pred_ap_snr_db=25.41 stall16_count=1 late_sigma_us=7.50 pred_late_snr_db=34.49 snr_s02_db=37.47 late_sigma_s02_us=7.28 ap_sigma_s02_us=17.52 pred_late_s02_db=34.76 pred_ap_s02_db=27.12
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 86 events in 72 guest seconds; 233 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 6.73      6.74    1.0   1.00 / 1.00
+  g0  ksoftirqd/0                             0.74      0.64   1.17   1.00 / 1.00
+  g0  dbus-daemon                             0.31      0.07    4.4   0.08 / 0.02
+  g0  systemd                                 0.24      0.07   3.33   0.04 / 0.03
+  g0  systemd-logind                          0.18      0.04   4.62   0.07 / 0.02
+  g0  (udev-worker)                           0.13      0.00   None   0.06 / 0.00
+  g0  systemd-udevd                           0.11      0.07   1.44   0.10 / 0.06
+  g0  ktimers/0                               0.09      0.08   1.19   1.00 / 1.00
+  g1  python                                155.95    153.10   1.02   0.93 / 0.98
+  g1  irq/47-xhci_hcd                        74.54     71.27   1.05   1.00 / 1.00
+  g1  ktimers/1                               4.23      4.11   1.03   1.00 / 1.00
+  g1  ksoftirqd/1                             0.34      0.37   0.93   1.00 / 1.00
+  g1  pr/ttyS0                                0.18      0.04    4.1   0.07 / 0.02
+  g1  sshd                                    0.17      0.04   3.97   0.07 / 0.02
+  g1  systemd-journal                         0.16      0.05   3.11   0.07 / 0.03
+  g1  systemd                                 0.15      0.14   1.06   0.07 / 0.03
+hw_step0_400hz: 86 overrun events in 73 distinct seconds; 232 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu1_run_ms                                347.01      361.13   1.04    0.15
+vcpu0_run_ms                                 10.59       16.30   1.54    0.12
+irq_cpu3_CAL                                  0.14        1.29   9.34    0.11
+vcpu0_slices                                 90.68      119.33   1.32    0.07
+irq_cpu3_PIN                                  0.01        0.23  18.01    0.05
+irq_cpu3_LOC                                 23.69       27.89   1.18    0.03
+irq_cpu6_LOC                                658.81      442.29   0.67    0.01
+irq_cpu6_PIN                                  0.10        0.20   2.07    0.01
+irq_cpu6_RES                                  0.00        0.01   None    0.01
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TLB                                  0.02        0.00    0.0    0.00
+irq_cpu6_CAL                                261.34       76.08   0.29    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+[17:58:58] done: results/hw/hw_step0_400hz

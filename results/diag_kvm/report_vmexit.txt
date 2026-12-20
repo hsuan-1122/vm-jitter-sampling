@@ -1,0 +1,17 @@
+
+
+Analyze events for all VMs, all VCPUs:
+
+                                 VM-EXIT    Samples  Samples%     Time%    Min Time    Max Time         Avg time 
+
+                               MSR_WRITE     310069    64.94%     0.06%      0.31us     10.49us      0.82us ( +-   0.06% )
+                                     HLT     159455    33.39%    99.93%      0.34us 508178.29us   2637.24us ( +-   1.80% )
+                                   CPUID       4281     0.90%     0.00%      0.33us      7.12us      0.70us ( +-   1.28% )
+                           EPT_MISCONFIG       1600     0.34%     0.00%      0.67us    119.93us      8.49us ( +-   4.78% )
+                        PREEMPTION_TIMER       1304     0.27%     0.00%      0.25us      9.23us      1.64us ( +-   1.53% )
+                                MSR_READ        444     0.09%     0.00%      1.05us      5.77us      3.28us ( +-   1.23% )
+                      EXTERNAL_INTERRUPT        175     0.04%     0.00%      1.81us     40.95us      7.86us ( +-   6.29% )
+                       PAUSE_INSTRUCTION        155     0.03%     0.00%      0.36us      6.93us      1.48us ( +-   7.21% )
+
+Total Samples:477483, Total events handled time:420798558.56us.
+

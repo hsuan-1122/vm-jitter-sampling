@@ -1,0 +1,4 @@
+# FT232H (VID 0403, PID 6014): access without sudo for the user logged in at the local seat (uaccess ACL).
+# Install: sudo cp configs/udev/70-ftdi-ft232h.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules
+# The file number must stay below 73 (uaccess is applied by 73-seat-late.rules).
+SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6014", TAG+="uaccess"

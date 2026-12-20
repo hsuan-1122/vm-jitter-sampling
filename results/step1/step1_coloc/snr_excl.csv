@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step1_coloc_r01,41.696,52.268,174,0.29,19
+step1_coloc_r02,30.261,41.971,1549,2.5817,195
+step1_coloc_r03,44.144,56.688,73,0.1217,8
+step1_coloc_r04,43.848,49.488,88,0.1467,10
+step1_coloc_r05,42.72,45.96,149,0.2483,17

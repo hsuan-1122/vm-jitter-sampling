@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+hw_step0_400hz_r01,-3.593,-3.569,223,0.3717,21
+hw_step0_400hz_r02,-3.149,-3.142,145,0.2417,13
+hw_step0_400hz_r03,-2.631,-2.611,292,0.4867,29
+hw_step0_400hz_r04,-2.816,-2.793,215,0.3583,20
+hw_step0_400hz_r05,-2.421,-2.412,50,0.0833,3

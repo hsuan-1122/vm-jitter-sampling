@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-04T19:30:56.252680+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "status": "complete",
+  "mode": "model",
+  "simulated": true,
+  "label": "model_20us",
+  "repeat": 2,
+  "rate_hz": 1000.0,
+  "period_ns": 1000000,
+  "tone_hz": 37,
+  "model_sigma_us": 20,
+  "seed": 42,
+  "seconds": 20,
+  "timestamp_semantics": "MODEL_ONLY_virtual_sine",
+  "overrun_policy": "not_applicable"
+}

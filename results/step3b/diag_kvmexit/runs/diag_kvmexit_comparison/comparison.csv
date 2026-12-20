@@ -1,0 +1,3 @@
+label,repeat,mode,simulated,sample_count,centered_jitter_rms_us,lateness_p99_us,max_lateness_us,wake_after_next_deadline_fraction,sine_fit_snr_db,sine_fit_sndr_db
+diag_kvmexit,1,software,False,60000,15.424753608013983,75.106,2133.083,8.333333333333333e-05,47.09694415279269,47.09598422628693
+diag_kvmexit,2,software,False,60000,15.490619852568837,75.20301,2090.73,6.666666666666667e-05,49.71398618985708,49.71312131317318

@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+sw_step0_r01,42.496,57.32,737,1.2283,62
+sw_step0_r02,28.339,61.909,662,1.1033,60
+sw_step0_r03,25.741,61.343,660,1.1,60
+sw_step0_r04,35.318,59.126,218,0.3633,20
+sw_step0_r05,52.268,62.433,24,0.04,2

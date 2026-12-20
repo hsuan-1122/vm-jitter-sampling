@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step2_emulatorpin_round2_r01,41.521,55.063,85,0.1417,10
+step2_emulatorpin_round2_r02,39.185,51.819,182,0.3033,20
+step2_emulatorpin_round2_r03,45.062,56.806,55,0.0917,6
+step2_emulatorpin_round2_r04,43.312,49.449,29,0.0483,3
+step2_emulatorpin_round2_r05,42.621,45.883,150,0.25,17

@@ -1,0 +1,33 @@
+run,start_index,host_time,max_lateness_us,burst_len,monitor_second,throttle_core_cpu3,throttle_core_cpu6,throttle_pkg_cpu0,top_irq_softirq_that_second,top_threads_cpu3,top_threads_cpu6,vcpu0_on_cpu,vcpu0_run_ms,vcpu0_slices,vcpu0_wait_ms,vcpu1_on_cpu,vcpu1_run_ms,vcpu1_slices,vcpu1_wait_ms
+hw_best_r01,1,2026-12-09T17:04:41.385,16560.5,22,62,0,0,0,irq_cpu3_LOC=66 irq_cpu6_LOC=50 irq_cpu6_CAL=21 irq_cpu6_PIN=3 irq_cpu3_PIN=3 irq_cpu3_CAL=1,,,3,55.24,320,0.0,6,141.377,248,0.0
+hw_best_r01,34,2026-12-09T17:04:41.418,1358.4,1,62,0,0,0,irq_cpu3_LOC=66 irq_cpu6_LOC=50 irq_cpu6_CAL=21 irq_cpu6_PIN=3 irq_cpu3_PIN=3 irq_cpu3_CAL=1,,,3,55.24,320,0.0,6,141.377,248,0.0
+hw_best_r01,15238,2026-12-09T17:04:56.622,1335.5,1,78,0,0,0,irq_cpu6_LOC=1236 irq_cpu6_CAL=1150 irq_cpu3_LOC=66 irq_cpu6_PIN=1,,,3,15.753,251,0.0,6,244.099,3089,0.0
+hw_best_r01,18302,2026-12-09T17:04:59.686,1844.9,2,81,0,0,0,irq_cpu6_LOC=1233 irq_cpu6_CAL=1117 irq_cpu3_LOC=72,,,3,15.321,253,0.0,6,237.781,3071,0.0
+hw_best_r01,21332,2026-12-09T17:05:02.716,1289.7,1,84,0,0,0,irq_cpu6_LOC=519 irq_cpu6_CAL=488 irq_cpu3_LOC=62 irq_cpu6_PIN=1,,,3,16.28,251,0.0,6,252.711,2490,0.0
+hw_best_r01,23377,2026-12-09T17:05:04.761,2138.5,2,86,0,0,0,irq_cpu6_CAL=549 irq_cpu6_LOC=536 irq_cpu3_LOC=66,,,3,15.899,250,0.0,6,262.026,2485,0.0
+hw_best_r01,26423,2026-12-09T17:05:07.807,1979.5,2,89,0,0,0,irq_cpu6_CAL=590 irq_cpu6_LOC=548 irq_cpu3_LOC=73,,,3,15.53,249,0.0,6,272.406,2469,0.0
+hw_best_r01,32512,2026-12-09T17:05:13.896,2844.9,3,95,0,0,0,irq_cpu6_CAL=597 irq_cpu6_LOC=544 irq_cpu3_LOC=69,,,3,15.772,250,0.0,6,259.839,2479,0.0
+hw_best_r01,40634,2026-12-09T17:05:22.018,2253.9,2,103,0,0,0,irq_cpu6_LOC=546 irq_cpu6_CAL=537 irq_cpu3_LOC=76,,,3,15.825,250,0.0,6,281.372,2448,0.0
+hw_best_r01,54805,2026-12-09T17:05:36.189,1410.6,1,117,0,0,0,irq_cpu6_CAL=592 irq_cpu6_LOC=548 irq_cpu3_LOC=66,,,3,15.987,253,0.0,6,274.298,2458,0.0
+hw_best_r02,1,2026-12-09T17:05:42.162,16524.8,24,123,0,0,0,irq_cpu6_LOC=332 irq_cpu6_CAL=83 irq_cpu3_LOC=37 irq_cpu3_CAL=7 irq_cpu6_PIN=4 irq_cpu3_PIN=4,,,3,74.259,255,0.0,6,258.512,745,0.0
+hw_best_r03,1,2026-12-09T17:06:42.958,16739.4,24,184,0,0,0,irq_cpu6_LOC=291 irq_cpu6_CAL=181 irq_cpu3_LOC=40 irq_cpu6_PIN=3 irq_cpu3_CAL=3 irq_cpu3_PIN=2,,,3,51.586,191,0.0,6,253.667,1056,0.0
+hw_best_r03,52250,2026-12-09T17:07:35.207,1513.9,1,236,0,0,0,irq_cpu6_LOC=539 irq_cpu6_CAL=297 irq_cpu3_LOC=5,,,3,6.952,17,0.0,6,295.423,1993,0.0
+hw_best_r04,1,2026-12-09T17:07:43.763,16518.6,22,245,0,0,0,irq_cpu6_LOC=380 irq_cpu6_CAL=348 irq_cpu3_LOC=22 irq_cpu6_PIN=2,,,3,29.978,122,0.0,6,286.997,1759,0.0
+hw_best_r04,33923,2026-12-09T17:08:17.685,3816.7,4,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34193,2026-12-09T17:08:17.955,4799.1,6,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34210,2026-12-09T17:08:17.972,2834.6,3,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34226,2026-12-09T17:08:17.988,1843.6,2,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34294,2026-12-09T17:08:18.056,1820.4,2,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34309,2026-12-09T17:08:18.071,3792.1,4,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34460,2026-12-09T17:08:18.222,3109.1,3,279,0,0,0,irq_cpu6_CAL=447 irq_cpu6_LOC=405 irq_cpu3_LOC=4 irq_cpu6_RES=1,,,3,8.509,30,0.0,6,290.916,2742,0.0
+hw_best_r04,34893,2026-12-09T17:08:18.655,3674.3,4,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,34910,2026-12-09T17:08:18.672,4788.0,6,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,34927,2026-12-09T17:08:18.689,1630.6,1,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,34993,2026-12-09T17:08:18.755,1797.6,2,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,35077,2026-12-09T17:08:18.839,3386.5,4,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,35126,2026-12-09T17:08:18.888,2035.0,2,280,0,0,0,irq_cpu6_LOC=431 irq_cpu6_CAL=330 irq_cpu6_RES=1 irq_cpu3_LOC=1,,,3,7.83,15,0.0,6,306.194,2694,0.0
+hw_best_r04,37817,2026-12-09T17:08:21.579,2813.9,3,282,0,0,0,irq_cpu6_CAL=570 irq_cpu6_LOC=557 irq_cpu3_LOC=3,,,3,6.99,16,0.0,6,256.996,2503,0.0
+hw_best_r04,37867,2026-12-09T17:08:21.629,5608.9,7,283,0,0,0,irq_cpu6_CAL=542 irq_cpu6_LOC=486 irq_cpu3_LOC=3 irq_cpu6_RES=1,,,3,7.944,18,0.0,6,271.497,2564,0.0
+hw_best_r04,49875,2026-12-09T17:08:33.637,3350.7,4,295,0,0,0,irq_cpu6_LOC=540 irq_cpu6_CAL=522 irq_cpu3_LOC=5,,,3,7.133,18,0.0,6,247.643,2481,0.0
+hw_best_r05,1,2026-12-09T17:08:44.539,16196.5,22,305,0,0,0,irq_cpu6_LOC=219 irq_cpu6_CAL=202 irq_cpu3_LOC=35 irq_cpu3_CAL=3 irq_cpu6_PIN=2 irq_cpu3_PIN=2 soft_cpu3_TIMER=1 soft_cpu3_RCU=1,,,3,87.892,241,0.0,6,294.498,1088,0.0
+hw_best_r05,15796,2026-12-09T17:09:00.334,1061.7,1,321,0,0,0,irq_cpu6_LOC=547 irq_cpu6_CAL=349 irq_cpu3_LOC=1,,,3,7.045,15,0.0,6,265.426,1966,0.0

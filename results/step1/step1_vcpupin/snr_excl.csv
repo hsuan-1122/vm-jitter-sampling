@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step1_vcpupin_r01,38.291,46.166,395,0.6583,45
+step1_vcpupin_r02,41.528,51.185,105,0.175,10
+step1_vcpupin_r03,42.573,50.37,66,0.11,7
+step1_vcpupin_r04,44.366,52.249,70,0.1167,8
+step1_vcpupin_r05,44.529,52.098,56,0.0933,6

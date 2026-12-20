@@ -1,0 +1,2 @@
+[ perf record: Woken up 69 times to write data ]
+[ perf record: Captured and wrote 137.895 MB results/diag_kvm/perf.data (1266439 samples) ]

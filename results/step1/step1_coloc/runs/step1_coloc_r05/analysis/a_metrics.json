@@ -1,0 +1,138 @@
+{
+  "run": "step1_coloc_r05",
+  "label": "step1_coloc",
+  "repeat": 5,
+  "overrun_event_count": 17,
+  "overrun_sample_count": 18,
+  "deadlines_missed_total": 18,
+  "deadlines_missed_max": 2,
+  "catchup_burst_len_max": 2,
+  "late_over_half_period_count": 61,
+  "events_first_20": [
+    {
+      "start_index": 5590,
+      "burst_len": 1,
+      "max_lateness_us": 1422.336,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 20386,
+      "burst_len": 1,
+      "max_lateness_us": 1246.948,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 38548,
+      "burst_len": 1,
+      "max_lateness_us": 1029.175,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 38752,
+      "burst_len": 1,
+      "max_lateness_us": 1029.438,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 38926,
+      "burst_len": 1,
+      "max_lateness_us": 1020.227,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 39268,
+      "burst_len": 2,
+      "max_lateness_us": 2032.423,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 40610,
+      "burst_len": 1,
+      "max_lateness_us": 1001.117,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 43762,
+      "burst_len": 1,
+      "max_lateness_us": 1956.792,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 46972,
+      "burst_len": 1,
+      "max_lateness_us": 1923.105,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 48558,
+      "burst_len": 1,
+      "max_lateness_us": 1895.559,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 50464,
+      "burst_len": 1,
+      "max_lateness_us": 1883.685,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 51124,
+      "burst_len": 1,
+      "max_lateness_us": 1871.364,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 52060,
+      "burst_len": 1,
+      "max_lateness_us": 1859.152,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 54412,
+      "burst_len": 1,
+      "max_lateness_us": 1840.43,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 57328,
+      "burst_len": 1,
+      "max_lateness_us": 1796.306,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 58060,
+      "burst_len": 1,
+      "max_lateness_us": 1786.677,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 59549,
+      "burst_len": 1,
+      "max_lateness_us": 1761.31,
+      "deadlines_missed": 1
+    }
+  ],
+  "noise_floor_median_db": -89.32279570114167,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -74.97685985488098,
+      "above_floor_db": 14.345935846260687
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -76.79815023136594,
+      "above_floor_db": 12.524645469775734
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.26666666666665,
+      "peak_db": -81.112315232426,
+      "above_floor_db": 8.210480468715673
+    }
+  ],
+  "other_spurs_top10": [],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

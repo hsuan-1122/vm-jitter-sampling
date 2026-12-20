@@ -1,0 +1,48 @@
+[20:09:06] step=step3b label=diag_kvmexit stress_cpus=8-15 runs=2 x 60s warmup=30s guest_wrap='taskset -c 1' guest=192.168.122.178
+[20:09:12] start temperature 49C (limit 52C, waited 5s)
+[20:09:12] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 250
+[20:09:14] guest monitor pid 1110 on guest CPU0
+[20:09:14] warmup 30s
+[20:09:44] run 1/2 -> diag_kvmexit_r01
+[20:10:45] run 2/2 -> diag_kvmexit_r02
+[20:11:48] stress stopped; analysing
+run=diag_kvmexit_r01 | mean_us=63.98 | jitter_rms_us=15.42 | p99_us=75.11 | max_us=2133.08 | snr_db=47.10 | sndr_db=47.10 | pred_snr_db=48.91 | overrun_events=4 | overrun_samples=5 | missed_max=2 | floor_db=-88.34 | spur213_db=-70.72 | spur287_db=-71.17 | spur463_db=-71.01 | other_spurs=213Hz:-70.7 287Hz:-71.2 463Hz:-71.0
+run=diag_kvmexit_r02 | mean_us=63.91 | jitter_rms_us=15.49 | p99_us=75.20 | max_us=2090.73 | snr_db=49.71 | sndr_db=49.71 | pred_snr_db=48.87 | overrun_events=3 | overrun_samples=4 | missed_max=2 | floor_db=-95.52 | spur213_db=-72.57 | spur287_db=-72.38 | spur463_db=-71.43 | other_spurs=213Hz:-72.6 287Hz:-72.4 463Hz:-71.4
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 7 events in 7 guest seconds; 115 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.54      4.58   0.99   1.00 / 1.00
+  g0  khugepaged                              0.37      0.03   14.7   0.43 / 0.07
+  g0  kcompactd0                              0.03      0.03   0.96   1.00 / 1.00
+  g0  kworker/0:0-mm_percpu_wq                0.01      0.01   1.73   0.57 / 0.43
+  g0  kworker/u9:1-events_unbound             0.01      0.01   0.83   0.43 / 0.50
+  g0  kworker/0:0-events                      0.01      0.01   0.54   0.29 / 0.36
+  g0  kworker/0:0-events_power_efficient      0.01      0.01   0.91   0.14 / 0.20
+  g0  rcu_preempt                             0.00      0.02   0.27   0.14 / 0.30
+  g1  sampler                                 8.48      8.27   1.03   1.00 / 0.97
+  g1  kworker/u10:3-writeback                 0.03      0.01   4.93   0.29 / 0.10
+  g1  kworker/1:1-events                      0.03      0.04   0.68   0.57 / 0.67
+  g1  kworker/1:1-mm_percpu_wq                0.03      0.00  10.01   0.29 / 0.03
+  g1  jbd2/vda1-8                             0.02      0.01   1.67   0.29 / 0.16
+  g1  kworker/1:1-events_power_efficient      0.02      0.00   5.41   0.14 / 0.07
+  g1  gmain                                   0.01      0.02   0.54   0.14 / 0.25
+  g1  kworker/1:2H-kblockd                    0.01      0.01   1.18   0.29 / 0.36
+diag_kvmexit: 7 overrun events in 7 distinct seconds; 115 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu6_LOC                                575.03      587.71   1.02    0.14
+irq_cpu3_CAL                                  0.11        0.00    0.0    0.00
+irq_cpu3_IWI                                  0.02        0.00    0.0    0.00
+irq_cpu3_LOC                                  3.00        2.29   0.76    0.00
+irq_cpu3_MCP                                  0.01        0.00    0.0    0.00
+irq_cpu6_CAL                                  2.93        3.14   1.07    0.00
+irq_cpu6_IWI                                  0.54        0.57   1.06    0.00
+irq_cpu6_MCP                                  0.01        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.12        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.01        0.00    0.0    0.00
+soft_cpu3_TIMER                               0.01        0.00    0.0    0.00
+soft_cpu6_RCU                                 0.01        0.00    0.0    0.00
+soft_cpu6_TIMER                               0.01        0.00    0.0    0.00
+vcpu0_run_ms                                  6.37        5.34   0.84    0.00
+vcpu0_slices                                 19.06       14.14   0.74    0.00
+[20:11:52] done: results/step3b/diag_kvmexit

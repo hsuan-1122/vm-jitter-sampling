@@ -1,0 +1,72 @@
+{
+  "run": "step4a1_timerslack_r01",
+  "label": "step4a1_timerslack",
+  "repeat": 1,
+  "overrun_event_count": 5,
+  "overrun_sample_count": 8,
+  "deadlines_missed_total": 8,
+  "deadlines_missed_max": 2,
+  "catchup_burst_len_max": 2,
+  "late_over_half_period_count": 9,
+  "events_first_20": [
+    {
+      "start_index": 17951,
+      "burst_len": 2,
+      "max_lateness_us": 2449.56,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 22008,
+      "burst_len": 2,
+      "max_lateness_us": 2324.512,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 26066,
+      "burst_len": 1,
+      "max_lateness_us": 1751.215,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 32153,
+      "burst_len": 1,
+      "max_lateness_us": 1176.269,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 57517,
+      "burst_len": 2,
+      "max_lateness_us": 2023.971,
+      "deadlines_missed": 2
+    }
+  ],
+  "noise_floor_median_db": -91.15077062089583,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -76.45816247114298,
+      "above_floor_db": 14.692608149752843
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -75.83602002057364,
+      "above_floor_db": 15.314750600322185
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -76.7463421157968,
+      "above_floor_db": 14.40442850509902
+    }
+  ],
+  "other_spurs_top10": [
+    {
+      "hz": 287.0,
+      "db": -75.83602002057364,
+      "above_floor_db": 15.314750600322185
+    }
+  ],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

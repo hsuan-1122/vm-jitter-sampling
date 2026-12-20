@@ -1,0 +1,25 @@
+#cloud-config
+# Template: __SSH_PUBKEY__ is replaced by scripts/create_guest.sh
+hostname: rt-guest
+users:
+  - name: rt
+    groups: [sudo]
+    shell: /bin/bash
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    lock_passwd: true
+    ssh_authorized_keys:
+      - __SSH_PUBKEY__
+package_update: true
+packages:
+  - rt-tests
+  - numactl
+  # partB (both toolkits): C sampler needs gcc + libc headers + make, analysis needs Python 3.10+ / numpy / matplotlib
+  - build-essential
+  - python3
+  - python3-numpy
+  - python3-matplotlib
+  - unzip
+runcmd:
+  # Background apt jobs add random load during measurements: turn them off in the guest.
+  - systemctl disable --now apt-daily.timer apt-daily-upgrade.timer || true
+  - systemctl disable --now unattended-upgrades.service || true

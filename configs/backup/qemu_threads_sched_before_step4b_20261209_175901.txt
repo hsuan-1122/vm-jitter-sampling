@@ -1,0 +1,55 @@
+libusb_event     tid=12090   SCHED_OTHER prio=0 psr=1
+qemu-system-x86  tid=4611    SCHED_OTHER prio=0 psr=11
+qemu-system-x86  tid=4618    SCHED_OTHER prio=0 psr=2
+vhost-4611       tid=4620    SCHED_OTHER prio=0 psr=2
+IO mon_iothread  tid=4621    SCHED_OTHER prio=0 psr=2
+CPU 0/KVM        tid=4622    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=4623    SCHED_OTHER prio=0 psr=6
+kvm-nx-lpage-re  tid=4625    SCHED_OTHER prio=0 psr=6
+worker           tid=46490   SCHED_OTHER prio=0 psr=5
+worker           tid=46491   SCHED_OTHER prio=0 psr=5
+worker           tid=47250   SCHED_OTHER prio=0 psr=0
+worker           tid=48347   SCHED_OTHER prio=0 psr=2
+worker           tid=49080   SCHED_OTHER prio=0 psr=5
+worker           tid=49081   SCHED_OTHER prio=0 psr=0
+worker           tid=49082   SCHED_OTHER prio=0 psr=10
+worker           tid=49083   SCHED_OTHER prio=0 psr=5
+worker           tid=49084   SCHED_OTHER prio=0 psr=10
+worker           tid=49085   SCHED_OTHER prio=0 psr=5
+worker           tid=49086   SCHED_OTHER prio=0 psr=8
+worker           tid=49087   SCHED_OTHER prio=0 psr=12
+worker           tid=49088   SCHED_OTHER prio=0 psr=10
+worker           tid=49089   SCHED_OTHER prio=0 psr=13
+worker           tid=49090   SCHED_OTHER prio=0 psr=0
+worker           tid=49091   SCHED_OTHER prio=0 psr=15
+worker           tid=49092   SCHED_OTHER prio=0 psr=10
+worker           tid=49093   SCHED_OTHER prio=0 psr=11
+worker           tid=49094   SCHED_OTHER prio=0 psr=5
+worker           tid=49095   SCHED_OTHER prio=0 psr=12
+worker           tid=49096   SCHED_OTHER prio=0 psr=10
+worker           tid=49097   SCHED_OTHER prio=0 psr=11
+worker           tid=49098   SCHED_OTHER prio=0 psr=15
+worker           tid=49100   SCHED_OTHER prio=0 psr=8
+worker           tid=49101   SCHED_OTHER prio=0 psr=12
+worker           tid=49102   SCHED_OTHER prio=0 psr=8
+worker           tid=49103   SCHED_OTHER prio=0 psr=9
+worker           tid=49104   SCHED_OTHER prio=0 psr=14
+worker           tid=49107   SCHED_OTHER prio=0 psr=12
+                 tid=49108    psr=
+worker           tid=49109   SCHED_OTHER prio=0 psr=14
+worker           tid=49110   SCHED_OTHER prio=0 psr=11
+worker           tid=49111   SCHED_OTHER prio=0 psr=12
+worker           tid=49112   SCHED_OTHER prio=0 psr=11
+worker           tid=49113   SCHED_OTHER prio=0 psr=12
+worker           tid=49114   SCHED_OTHER prio=0 psr=8
+worker           tid=49115   SCHED_OTHER prio=0 psr=12
+worker           tid=49116   SCHED_OTHER prio=0 psr=15
+worker           tid=49117   SCHED_OTHER prio=0 psr=8
+worker           tid=49118   SCHED_OTHER prio=0 psr=12
+worker           tid=49119   SCHED_OTHER prio=0 psr=8
+worker           tid=49123   SCHED_OTHER prio=0 psr=12
+worker           tid=49124   SCHED_OTHER prio=0 psr=11
+worker           tid=49126   SCHED_OTHER prio=0 psr=11
+worker           tid=49130   SCHED_OTHER prio=0 psr=12
+worker           tid=49133   SCHED_OTHER prio=0 psr=8
+worker           tid=49136   SCHED_OTHER prio=0 psr=9

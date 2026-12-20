@@ -1,0 +1,49 @@
+[20:25:53] step=step4 label=step4a2_guest_fifo stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[20:25:59] start temperature 51C (limit 52C, waited 5s)
+[20:25:59] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[20:26:01] guest monitor pid 1800 on guest CPU0
+[20:26:01] warmup 30s
+[20:26:31] run 1/5 -> step4a2_guest_fifo_r01
+[20:27:32] run 2/5 -> step4a2_guest_fifo_r02
+[20:28:33] run 3/5 -> step4a2_guest_fifo_r03
+[20:29:33] run 4/5 -> step4a2_guest_fifo_r04
+[20:30:34] run 5/5 -> step4a2_guest_fifo_r05
+[20:31:37] stress stopped; analysing
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 5 events in 5 guest seconds; 298 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.57      4.54   1.01   1.00 / 1.00
+  g0  kworker/u9:2-events_unbound             0.02      0.01   1.14   0.60 / 0.53
+  g0  kworker/0:2-mm_percpu_wq                0.01      0.01   1.28   0.60 / 0.45
+  g0  kworker/0:2-events                      0.01      0.01   0.87   0.40 / 0.38
+  g0  rcu_preempt                             0.01      0.01   0.43   0.20 / 0.24
+  g0  migration/0                             0.00      0.00   0.81   0.20 / 0.26
+  g0  kworker/0:2-events_power_efficient      0.00      0.01    0.0   0.00 / 0.17
+  g0  systemd-logind                          0.00      0.06    0.0   0.00 / 0.02
+  g1  sampler                                 5.73      5.47   1.05   1.00 / 0.98
+  g1  kworker/1:0-events_freezable_pwr_e      0.04      0.02   2.38   0.40 / 0.15
+  g1  kworker/1:0-events                      0.03      0.03    1.0   0.40 / 0.55
+  g1  kworker/1:0-events_power_efficient      0.02      0.00    6.0   0.20 / 0.06
+  g1  jbd2/vda1-8                             0.02      0.01   2.77   0.20 / 0.08
+  g1  khugepaged                              0.01      0.03   0.57   0.20 / 0.10
+  g1  kworker/u10:0-writeback                 0.01      0.01   0.89   0.20 / 0.11
+  g1  gmain                                   0.01      0.01   1.04   0.20 / 0.25
+step4a2_guest_fifo: 5 overrun events in 5 distinct seconds; 298 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu1_run_ms                                 18.68       17.55   0.94    0.40
+irq_cpu3_CAL                                  0.07        0.00    0.0    0.00
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_LOC                                  3.12        2.00   0.64    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.01        0.00    0.0    0.00
+irq_cpu3_RES                                  0.01        0.00    0.0    0.00
+irq_cpu6_CAL                                  2.11        1.00   0.47    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_LOC                                592.58      571.40   0.96    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.06        0.00    0.0    0.00
+irq_cpu6_RES                                  0.01        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+soft_cpu3_TIMER                               0.00        0.00    0.0    0.00
+[20:31:48] done: results/step4/step4a2_guest_fifo

@@ -1,0 +1,48 @@
+{
+  "run": "step3_isolation_r04",
+  "label": "step3_isolation",
+  "repeat": 4,
+  "overrun_event_count": 2,
+  "overrun_sample_count": 4,
+  "deadlines_missed_total": 4,
+  "deadlines_missed_max": 3,
+  "catchup_burst_len_max": 3,
+  "late_over_half_period_count": 6,
+  "events_first_20": [
+    {
+      "start_index": 6929,
+      "burst_len": 1,
+      "max_lateness_us": 1610.398,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 27070,
+      "burst_len": 3,
+      "max_lateness_us": 3964.203,
+      "deadlines_missed": 3
+    }
+  ],
+  "noise_floor_median_db": -91.54077725197622,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -78.63880341156681,
+      "above_floor_db": 12.901973840409411
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -79.90133354805992,
+      "above_floor_db": 11.6394437039163
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -82.77099818788251,
+      "above_floor_db": 8.769779064093711
+    }
+  ],
+  "other_spurs_top10": [],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

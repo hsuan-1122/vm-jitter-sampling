@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step5b_guest_rt_r01,47.976,57.025,28,0.0467,3
+step5b_guest_rt_r02,41.973,62.741,30,0.05,3
+step5b_guest_rt_r03,55.243,62.519,9,0.015,1
+step5b_guest_rt_r04,49.824,63.332,20,0.0333,2
+step5b_guest_rt_r05,60.939,60.939,0,0.0,0

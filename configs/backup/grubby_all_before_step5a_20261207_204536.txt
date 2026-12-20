@@ -1,0 +1,28 @@
+index=0
+kernel="/boot/vmlinuz-6.19.14-108.fc42.x86_64"
+args="ro text $tuned_params isolcpus=domain,managed_irq,3,4,6,7 nohz_full=3,4,6,7 rcu_nocbs=3,4,6,7 irqaffinity=0,5,16,17"
+root="UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8"
+initrd="/boot/initramfs-6.19.14-108.fc42.x86_64.img $tuned_initrd"
+title="Fedora Linux (6.19.14-108.fc42.x86_64) 42 (KDE Plasma Desktop Edition)"
+id="168c1dae9bff41128a98258c4988d0e5-6.19.14-108.fc42.x86_64"
+index=1
+kernel="/boot/vmlinuz-6.14.9-300.fc42.x86_64"
+args="ro text $tuned_params"
+root="UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8"
+initrd="/boot/initramfs-6.14.9-300.fc42.x86_64.img $tuned_initrd"
+title="Fedora Linux (6.14.9-300.fc42.x86_64) 42 (KDE Plasma Desktop Edition)"
+id="168c1dae9bff41128a98258c4988d0e5-6.14.9-300.fc42.x86_64"
+index=2
+kernel="/boot/vmlinuz-6.14.0-63.fc42.x86_64"
+args="ro text $tuned_params"
+root="UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8"
+initrd="/boot/initramfs-6.14.0-63.fc42.x86_64.img $tuned_initrd"
+title="Fedora Linux (6.14.0-63.fc42.x86_64) 42 (KDE Plasma Desktop Edition)"
+id="168c1dae9bff41128a98258c4988d0e5-6.14.0-63.fc42.x86_64"
+index=3
+kernel="/boot/vmlinuz-0-rescue-168c1dae9bff41128a98258c4988d0e5"
+args="ro text"
+root="UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8"
+initrd="/boot/initramfs-0-rescue-168c1dae9bff41128a98258c4988d0e5.img"
+title="Fedora Linux (0-rescue-168c1dae9bff41128a98258c4988d0e5) 42 (KDE Plasma Desktop Edition)"
+id="168c1dae9bff41128a98258c4988d0e5-0-rescue"

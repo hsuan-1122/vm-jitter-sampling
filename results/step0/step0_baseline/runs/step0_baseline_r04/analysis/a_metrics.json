@@ -1,0 +1,86 @@
+{
+  "run": "step0_baseline_r04",
+  "label": "step0_baseline",
+  "repeat": 4,
+  "overrun_event_count": 4,
+  "overrun_sample_count": 6,
+  "deadlines_missed_total": 6,
+  "deadlines_missed_max": 2,
+  "catchup_burst_len_max": 2,
+  "late_over_half_period_count": 8,
+  "events_first_20": [
+    {
+      "start_index": 10039,
+      "burst_len": 1,
+      "max_lateness_us": 1052.6,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 10041,
+      "burst_len": 1,
+      "max_lateness_us": 1028.683,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 10116,
+      "burst_len": 2,
+      "max_lateness_us": 2052.221,
+      "deadlines_missed": 2
+    },
+    {
+      "start_index": 21449,
+      "burst_len": 2,
+      "max_lateness_us": 2866.828,
+      "deadlines_missed": 2
+    }
+  ],
+  "noise_floor_median_db": -93.90168224443866,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -70.09448038667117,
+      "above_floor_db": 23.807201857767495
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -71.1943584046303,
+      "above_floor_db": 22.707323839808367
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -70.66246013822388,
+      "above_floor_db": 23.239222106214783
+    }
+  ],
+  "other_spurs_top10": [
+    {
+      "hz": 34.25,
+      "db": -77.84386816940238,
+      "above_floor_db": 16.057814075036276
+    },
+    {
+      "hz": 39.766666666666666,
+      "db": -78.2557819626889,
+      "above_floor_db": 15.64590028174976
+    },
+    {
+      "hz": 213.0,
+      "db": -70.09448038667117,
+      "above_floor_db": 23.807201857767495
+    },
+    {
+      "hz": 287.0,
+      "db": -71.1943584046303,
+      "above_floor_db": 22.707323839808367
+    },
+    {
+      "hz": 463.0,
+      "db": -70.66246013822388,
+      "above_floor_db": 23.239222106214783
+    }
+  ],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

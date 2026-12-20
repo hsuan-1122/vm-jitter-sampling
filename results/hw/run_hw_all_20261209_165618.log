@@ -1,0 +1,4 @@
+[16:56:19] vCPU FIFO not set -> scripts/step4b_vcpu_fifo.sh apply first
+[16:56:19] restore: vcpupin 0->3 1->6, emulatorpin 1,2, vCPU FIFO, FT232H back to host
+CPU 0/KVM        tid=4622    SCHED_FIFO prio=50 psr=3
+CPU 1/KVM        tid=4623    SCHED_FIFO prio=50 psr=6

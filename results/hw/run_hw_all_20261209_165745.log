@@ -1,0 +1,98 @@
+[16:57:46] start ONLY=1,2,3,4,5; 6.19.14-108.fc42.x86_64;        *: 1-2
+[16:57:46] 1/5 native_hw
+[16:57:46] start temperature 50C; cpu=7 runs=5 x 60s
+[16:57:46] warmup 30s
+[16:58:16] run 1/5 -> native_hw_r01
+[16:59:17] run 2/5 -> native_hw_r02
+[17:00:17] run 3/5 -> native_hw_r03
+[17:01:18] run 4/5 -> native_hw_r04
+[17:02:18] run 5/5 -> native_hw_r05
+[17:03:18] analysing
+run=native_hw_r01 | mean_us=8.51 | jitter_rms_us=191.20 | p99_us=7.24 | max_us=15626.29 | snr_db=17.69 | sndr_db=17.69 | pred_snr_db=27.04 | overrun_events=5 | overrun_samples=30 | missed_max=15 | floor_db=-88.00 | spur213_db=-75.02 | spur287_db=-73.59 | spur463_db=-74.65 | other_spurs=0Hz:-67.7
+run=native_hw_r02 | mean_us=8.73 | jitter_rms_us=193.51 | p99_us=7.35 | max_us=15515.06 | snr_db=19.73 | sndr_db=19.73 | pred_snr_db=26.94 | overrun_events=5 | overrun_samples=29 | missed_max=15 | floor_db=-89.57 | spur213_db=-74.23 | spur287_db=-75.44 | spur463_db=-71.75 | other_spurs=213Hz:-74.2 463Hz:-71.8
+run=native_hw_r03 | mean_us=8.36 | jitter_rms_us=183.06 | p99_us=7.92 | max_us=15305.37 | snr_db=22.89 | sndr_db=22.89 | pred_snr_db=27.42 | overrun_events=1 | overrun_samples=19 | missed_max=15 | floor_db=-98.86 | spur213_db=-72.95 | spur287_db=-73.40 | spur463_db=-72.29 | other_spurs=0Hz:-68.1 0Hz:-76.5 0Hz:-80.7 1Hz:-83.2 213Hz:-73.0 259Hz:-83.3 287Hz:-73.4 463Hz:-72.3
+run=native_hw_r04 | mean_us=7.61 | jitter_rms_us=169.79 | p99_us=6.94 | max_us=15349.36 | snr_db=32.38 | sndr_db=32.37 | pred_snr_db=28.07 | overrun_events=2 | overrun_samples=20 | missed_max=15 | floor_db=-97.62 | spur213_db=-73.82 | spur287_db=-73.37 | spur463_db=-79.31 | other_spurs=0Hz:-78.9 213Hz:-73.8 259Hz:-81.5 287Hz:-73.4 463Hz:-79.3 463Hz:-79.5
+run=native_hw_r05 | mean_us=8.38 | jitter_rms_us=181.04 | p99_us=7.84 | max_us=15252.44 | snr_db=25.93 | sndr_db=25.92 | pred_snr_db=27.52 | overrun_events=3 | overrun_samples=23 | missed_max=15 | floor_db=-93.60 | spur213_db=-72.88 | spur287_db=-73.06 | spur463_db=-75.08 | other_spurs=0Hz:-77.7 0Hz:-78.6 213Hz:-72.9 287Hz:-73.1 463Hz:-75.1
+native_hw r01:17.7->18.0 r02:19.7->20.3 r03:22.9->24.1 r04:32.4->39.9 r05:25.9->26.9
+run=native_hw_r01 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=17.69 snr_fest_db=29.11 snr_fest_mid_db=42.70 snr_excl_db=42.49 excluded_pct=0.11 overrun_events=5 late_p50_us=4.90 late_p99_us=7.24 late_p999_us=11.38 late_max_us=15626.29 jitter_rms_us=191.20 read_p50_us=121.76 read_p99_us=140.53 read_p999_us=153.44 read_max_us=16489.84 read_std_us=67.98 ap_jit_rms_us=195.57 ap_p99_us=76.11 rail_fraction=0.00 code_min=204 code_max=821
+run=native_hw_r02 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=19.73 snr_fest_db=28.83 snr_fest_mid_db=40.82 snr_excl_db=43.00 excluded_pct=0.11 overrun_events=5 late_p50_us=5.08 late_p99_us=7.35 late_p999_us=14.16 late_max_us=15515.06 jitter_rms_us=193.51 read_p50_us=124.52 read_p99_us=144.27 read_p999_us=157.93 read_max_us=16381.90 read_std_us=67.50 ap_jit_rms_us=198.02 ap_p99_us=78.33 rail_fraction=0.00 code_min=204 code_max=821
+run=native_hw_r03 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.89 snr_fest_db=28.95 snr_fest_mid_db=40.17 snr_excl_db=40.72 excluded_pct=0.04 overrun_events=1 late_p50_us=5.22 late_p99_us=7.92 late_p999_us=12.97 late_max_us=15305.37 jitter_rms_us=183.06 read_p50_us=123.97 read_p99_us=142.41 read_p999_us=157.05 read_max_us=16161.82 read_std_us=66.74 ap_jit_rms_us=187.46 ap_p99_us=77.54 rail_fraction=0.00 code_min=204 code_max=821
+run=native_hw_r04 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=32.38 snr_fest_db=33.15 snr_fest_mid_db=41.80 snr_excl_db=48.45 excluded_pct=0.06 overrun_events=2 late_p50_us=4.81 late_p99_us=6.94 late_p999_us=10.98 late_max_us=15349.36 jitter_rms_us=169.79 read_p50_us=122.70 read_p99_us=142.39 read_p999_us=151.90 read_max_us=16182.73 read_std_us=66.66 ap_jit_rms_us=173.69 ap_p99_us=76.53 rail_fraction=0.00 code_min=204 code_max=821
+run=native_hw_r05 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=25.93 snr_fest_db=32.90 snr_fest_mid_db=40.79 snr_excl_db=51.19 excluded_pct=0.08 overrun_events=3 late_p50_us=5.16 late_p99_us=7.84 late_p999_us=14.60 late_max_us=15252.44 jitter_rms_us=181.04 read_p50_us=124.10 read_p99_us=144.99 read_p999_us=162.50 read_max_us=16111.02 read_std_us=66.46 ap_jit_rms_us=185.32 ap_p99_us=79.14 rail_fraction=0.00 code_min=204 code_max=821
+[17:03:29] done: results/hw/native_hw
+Device attached successfully
+
+host:  Bus 003 Device 011: ID 0403:6014 Future Technology Devices International, Ltd FT232H Single HS USB-UART/FIFO IC
+domain hostdev: attached
+guest: Bus 001 Device 003: ID 0403:6014 Future Technology Devices International, Ltd FT232H Single HS USB-UART/FIFO IC
+[17:03:36] 2/5 hw_best
+irq_cpu6_PIN                                  0.14        0.80   5.68    0.25
+irq_cpu3_PIN                                  0.02        0.55  26.03    0.20
+vcpu0_slices                                 65.46      163.25   2.49    0.20
+vcpu1_slices                               2210.36     2141.40   0.97    0.20
+irq_cpu3_CAL                                  0.10        0.70   6.86    0.15
+irq_cpu6_RES                                  0.00        0.15   None    0.15
+irq_cpu6_CAL                                460.92      475.60   1.03    0.10
+irq_cpu3_IWI                                  0.01        0.05    7.1    0.05
+soft_cpu3_RCU                                 0.00        0.05   14.2    0.05
+soft_cpu3_TIMER                               0.00        0.05   14.2    0.05
+vcpu1_run_ms                                272.12      262.68   0.97    0.05
+irq_cpu3_LOC                                 17.30       38.60   2.23    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TLB                                  0.00        0.00    0.0    0.00
+[17:10:01] done: results/hw/hw_best
+[17:10:01] 3/5 hw_best_noemupin (emulatorpin 0-17)
+irq_cpu6_PIN                                  0.05        0.48   9.39    0.18
+irq_cpu3_CAL                                  0.30        2.00   6.69    0.15
+irq_cpu3_PIN                                  0.01        0.33  30.11    0.15
+vcpu1_run_ms                                272.76      290.79   1.07    0.15
+irq_cpu6_CAL                                488.67      298.36   0.61    0.06
+vcpu0_slices                                 81.10       92.21   1.14    0.06
+vcpu1_slices                               2360.95     2248.88   0.95    0.06
+irq_cpu6_LOC                                685.76      584.33   0.85    0.03
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_LOC                                 19.58       19.76   1.01    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TLB                                  0.02        0.00    0.0    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+[17:16:50] done: results/hw/hw_best_noemupin
+[17:16:50] Step 0 state: vCPU FIFO off, vcpupin 0-17, emulatorpin 0-17
+CPU 0/KVM        tid=4622    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=4623    SCHED_OTHER prio=0 psr=6
+[17:16:51] 4/5 hw_step0
+vcpu0_slices                                179.65      343.38   1.91    0.36
+irq_cpu3_CAL                                  0.34       15.36  45.21    0.24
+vcpu1_run_ms                                341.79      351.33   1.03    0.19
+irq_cpu3_LOC                                 54.22      100.71   1.86    0.14
+irq_cpu6_PIN                                  0.02        0.26  11.44    0.14
+irq_cpu3_PIN                                  0.00        0.19   None    0.12
+irq_cpu6_CAL                                302.83      179.02   0.59    0.05
+irq_cpu6_LOC                                796.52      632.40   0.79    0.02
+irq_cpu6_RES                                  0.00        0.02   None    0.02
+soft_cpu3_RCU                                 0.00        0.02   6.24    0.02
+soft_cpu3_TIMER                               0.00        0.02   6.24    0.02
+vcpu1_slices                               2700.53     2310.62   0.86    0.02
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+[17:23:32] done: results/hw/hw_step0
+[17:23:32] 5/5 sw_step0
+vcpu0_run_ms                                 10.44       28.50   2.73    1.00
+vcpu0_slices                                 34.33     1229.45  35.81    1.00
+irq_cpu3_CAL                                  0.12        4.15  35.65    0.98
+irq_cpu3_IWI                                  0.00        0.02   None    0.02
+soft_cpu3_RCU                                 0.00        0.03   None    0.02
+soft_cpu3_TIMER                               0.00        0.03   None    0.02
+irq_cpu6_PIN                                  0.03        0.01   0.51    0.01
+vcpu1_run_ms                                 25.85        3.56   0.14    0.01
+irq_cpu3_MCP                                  0.00        0.01   None    0.00
+irq_cpu3_PIN                                  0.17        0.01   0.03    0.00
+irq_cpu3_RES                                  0.00        0.01   None    0.00
+irq_cpu6_CAL                                  4.38        0.05   0.01    0.00
+irq_cpu6_IWI                                  0.00        0.01   None    0.00
+irq_cpu6_LOC                                561.82       21.43   0.04    0.00
+[17:30:18] done: results/hw/sw_step0
+[17:30:18] all done
+[17:30:18] restore: vcpupin 0->3 1->6, emulatorpin 1,2, vCPU FIFO, FT232H back to host
+CPU 0/KVM        tid=4622    SCHED_FIFO prio=50 psr=3
+CPU 1/KVM        tid=4623    SCHED_FIFO prio=50 psr=6

@@ -1,0 +1,10 @@
+/sys/devices/system/cpu/cpu3/cpuidle/state2/disable 0
+/sys/devices/system/cpu/cpu3/cpuidle/state3/disable 0
+/sys/devices/system/cpu/cpu4/cpuidle/state2/disable 0
+/sys/devices/system/cpu/cpu4/cpuidle/state3/disable 0
+/sys/devices/system/cpu/cpu6/cpuidle/state2/disable 0
+/sys/devices/system/cpu/cpu6/cpuidle/state3/disable 0
+/sys/devices/system/cpu/cpu7/cpuidle/state2/disable 0
+/sys/devices/system/cpu/cpu7/cpuidle/state3/disable 0
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq 400000
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq 400000

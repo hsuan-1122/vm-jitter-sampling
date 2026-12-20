@@ -1,0 +1,267 @@
+### date: 2026-12-07T16:07:56+08:00
+### kernel
+Linux fedora 6.19.14-108.fc42.x86_64 #1 SMP PREEMPT_DYNAMIC Thu May 21 18:06:59 UTC 2026 x86_64 GNU/Linux
+BOOT_IMAGE=(hd0,gpt7)/boot/vmlinuz-6.19.14-108.fc42.x86_64 root=UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8 ro text
+12月 07 23:50:37 fedora kernel: Dynamic Preempt: lazy
+CONFIG_NO_HZ_FULL=y
+# CONFIG_PREEMPT is not set
+# CONFIG_PREEMPT_RT is not set
+CONFIG_PREEMPT_DYNAMIC=y
+CONFIG_CPU_ISOLATION=y
+CONFIG_RCU_NOCB_CPU=y
+CONFIG_HZ=1000
+CONFIG_ARCH_SUPPORTS_RT=y
+### lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  18
+On-line CPU(s) list:                     0-17
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+CPU family:                              6
+Model:                                   170
+Thread(s) per core:                      2
+Core(s) per socket:                      14
+Socket(s):                               1
+Stepping:                                4
+CPU(s) scaling MHz:                      33%
+CPU max MHz:                             4500.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                5990.40
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid bus_lock_detect movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               448 KiB (12 instances)
+L1i cache:                               768 KiB (12 instances)
+L2 cache:                                14 MiB (7 instances)
+L3 cache:                                18 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-17
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS Not affected; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+### per-CPU topology
+CPU CORE SOCKET NODE L1d:L1i:L2:L3    MAXMHZ   MINMHZ ONLINE
+  0    0      0    0 16:16:4:0     4500.0000 400.0000    yes
+  1    1      0    0 8:8:2:0       4500.0000 400.0000    yes
+  2    1      0    0 8:8:2:0       4500.0000 400.0000    yes
+  3    2      0    0 12:12:3:0     4500.0000 400.0000    yes
+  4    2      0    0 12:12:3:0     4500.0000 400.0000    yes
+  5    0      0    0 16:16:4:0     4500.0000 400.0000    yes
+  6    3      0    0 20:20:5:0     4500.0000 400.0000    yes
+  7    3      0    0 20:20:5:0     4500.0000 400.0000    yes
+  8    4      0    0 0:0:0:0       3600.0000 400.0000    yes
+  9    5      0    0 2:2:0:0       3600.0000 400.0000    yes
+ 10    6      0    0 4:4:0:0       3600.0000 400.0000    yes
+ 11    7      0    0 6:6:0:0       3600.0000 400.0000    yes
+ 12    8      0    0 1:0           3600.0000 400.0000    yes
+ 13    9      0    0 10:10:1:0     3600.0000 400.0000    yes
+ 14   10      0    0 1:0           3600.0000 400.0000    yes
+ 15   11      0    0 14:14:1:0     3600.0000 400.0000    yes
+ 16   12      0    0 64:64:8       2500.0000 400.0000    yes
+ 17   13      0    0 66:66:8       2500.0000 400.0000    yes
+### core types
+/sys/devices/cpu_core/cpus: 0-7
+/sys/devices/cpu_atom/cpus: 8-17
+cpu0 siblings=0,5 cluster=0,5 maxkhz=4500000
+cpu1 siblings=1-2 cluster=1-2 maxkhz=4500000
+cpu2 siblings=1-2 cluster=1-2 maxkhz=4500000
+cpu3 siblings=3-4 cluster=3-4 maxkhz=4500000
+cpu4 siblings=3-4 cluster=3-4 maxkhz=4500000
+cpu5 siblings=0,5 cluster=0,5 maxkhz=4500000
+cpu6 siblings=6-7 cluster=6-7 maxkhz=4500000
+cpu7 siblings=6-7 cluster=6-7 maxkhz=4500000
+cpu8 siblings=8 cluster=8-11 maxkhz=3600000
+cpu9 siblings=9 cluster=8-11 maxkhz=3600000
+cpu10 siblings=10 cluster=8-11 maxkhz=3600000
+cpu11 siblings=11 cluster=8-11 maxkhz=3600000
+cpu12 siblings=12 cluster=12-15 maxkhz=3600000
+cpu13 siblings=13 cluster=12-15 maxkhz=3600000
+cpu14 siblings=14 cluster=12-15 maxkhz=3600000
+cpu15 siblings=15 cluster=12-15 maxkhz=3600000
+cpu16 siblings=16 cluster=16-17 maxkhz=2500000
+cpu17 siblings=17 cluster=16-17 maxkhz=2500000
+### SMT: control=on active=1
+### isolated=[] nohz_full=[]
+### memory
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       4.2Gi       7.9Gi       1.0Gi       4.2Gi        10Gi
+Swap:          8.0Gi          0B       8.0Gi
+AnonHugePages:         0 kB
+ShmemHugePages:   802816 kB
+FileHugePages:      2048 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+### KVM
+crw-rw-rw-. 1 root kvm 10, 232 12月  7 15:50 /dev/kvm
+kvm_intel             548864  0
+kvm                  1544192  1 kvm_intel
+kvm_intel.nested=Y
+kvm_intel.ept=Y
+kvm_intel.enable_apicv=Y
+### IOMMU
+dmar0
+dmar1
+### cpufreq
+driver=intel_pstate governor=powersave epp=power
+intel_pstate status=active no_turbo=0
+### cpuidle driver=intel_idle
+POLL latency=0us disable=0
+C1E latency=1us disable=0
+C6 latency=140us disable=0
+C10 latency=310us disable=0
+### power services
+Current active profile: powersave
+tuned: active
+power-profiles-daemon: inactive
+irqbalance: active
+libvirtd: inactive
+virtqemud: inactive
+### AC / battery
+AC0: online=1 status=
+BAT0: online= status=Not charging
+hidpp_battery_0: online=1 status=Discharging
+ucsi-source-psy-USBC000:001: online=1 status=Charging
+ucsi-source-psy-USBC000:002: online=0 status=Discharging
+### thermal
+acpitz: 44C
+INT3400 Thermal: 20C
+iwlwifi_1: 32C
+SEN1: 49C
+SEN2: 35C
+SEN6: 35C
+SEN7: 35C
+SEN8: 35C
+x86_pkg_temp: 45C
+TCPU: 44C
+TCPU_PCI: 44C
+### device IRQs with effective affinity
+irq1 eff=5 i8042 
+irq120 eff=1 dmar0 
+irq121 eff=2 dmar1 
+irq122 eff=2 pciehp PCIe PME 
+irq123 eff=5 pciehp PCIe PME 
+irq124 eff=7 xhci_hcd 
+irq132 eff=3 xhci_hcd 
+irq14 eff=7 INTC1083:00 
+irq140 eff=15 vmd0 
+irq141 eff=17 vmd0 
+irq142 eff=8 vmd0 
+irq143 eff=13 vmd0 
+irq144 eff=0 vmd0 
+irq145 eff=10 vmd0 
+irq146 eff=17 vmd0 
+irq147 eff=17 vmd0 
+irq148 eff=16 vmd0 
+irq149 eff=7 vmd0 
+irq150 eff=15 vmd0 
+irq151 eff=17 vmd0 
+irq152 eff=14 vmd0 
+irq153 eff=12 vmd0 
+irq154 eff=2 vmd0 
+irq155 eff=16 vmd0 
+irq156 eff=17 vmd0 
+irq157 eff=17 vmd0 
+irq158 eff=17 vmd0 
+irq159 eff=3 intel_vpu 
+irq16 eff=16 idma64.2 processor_thermal_device_pci 
+irq160 eff=11 intel_ish_ipc 
+irq161 eff=1 thunderbolt 
+irq162 eff=2 thunderbolt 
+irq177 eff= PCIe bwctrl PCIe PME 
+irq178 eff= nvme0q0 
+irq179 eff= nvme0q1 
+irq18 eff=8 i801_smbus 
+irq180 eff= nvme0q2 
+irq181 eff= nvme0q3 
+irq182 eff= nvme0q4 
+irq183 eff= nvme0q5 
+irq184 eff= nvme0q6 
+irq185 eff= nvme0q7 
+irq186 eff= nvme0q8 
+irq187 eff= nvme0q9 
+irq188 eff= nvme0q10 
+irq189 eff= nvme0q11 
+irq190 eff= nvme0q12 
+irq191 eff= nvme0q13 
+irq192 eff= nvme0q14 
+irq193 eff= nvme0q15 
+irq194 eff= nvme0q16 
+irq195 eff=5 i915 
+irq196 eff= cs35l41 IRQ1 Controller 
+irq197 eff=17 mei_me 
+irq198 eff=16 iwlwifi:default_queue 
+irq199 eff=12 iwlwifi:queue_1 
+irq200 eff=10 iwlwifi:queue_2 
+irq201 eff=1 iwlwifi:queue_3 
+irq202 eff=11 iwlwifi:queue_4 
+irq203 eff=6 iwlwifi:queue_5 
+irq204 eff=5 iwlwifi:queue_6 
+irq205 eff=17 iwlwifi:queue_7 
+irq206 eff=16 iwlwifi:queue_8 
+irq207 eff=4 iwlwifi:queue_9 
+irq208 eff=14 iwlwifi:queue_10 
+irq209 eff=2 iwlwifi:queue_11 
+irq210 eff=7 iwlwifi:queue_12 
+irq211 eff=9 iwlwifi:queue_13 
+irq212 eff=7 iwlwifi:queue_14 
+irq213 eff=0 iwlwifi:exception 
+irq216 eff= Boost Overvoltage Error 
+irq217 eff= Boost Undervoltage Error 
+irq218 eff= Boost Inductor Short Error 
+irq219 eff= Temperature Warning 
+irq220 eff= Temperature Error 
+irq221 eff= Amp Short 
+irq222 eff= Boost Overvoltage Error 
+irq223 eff= Boost Undervoltage Error 
+irq224 eff= Boost Inductor Short Error 
+irq225 eff= Temperature Warning 
+irq226 eff= Temperature Error 
+irq227 eff= Amp Short 
+irq228 eff=14 AudioDSP 
+irq28 eff=16 idma64.3 pxa2xx-spi.3 
+irq32 eff=15 i2c_designware.0 idma64.0 
+irq33 eff=6 i2c_designware.1 idma64.1 
+irq8 eff=6 rtc0 
+irq9 eff=0 acpi 
+irq98 eff=9 ASUP1415:00 
+### IRQ default affinity=3ffff
+### packages
+軟體包 qemu-kvm 尚未安裝
+軟體包 libvirt-daemon-kvm 尚未安裝
+軟體包 virt-install 尚未安裝
+軟體包 rt-tests 尚未安裝
+軟體包 stress-ng 尚未安裝
+tuned-2.25.1-2.fc42.noarch
+軟體包 numactl 尚未安裝
+軟體包 hwloc 尚未安裝
+### Secure Boot
+SecureBoot enabled
+### disk
+檔案系統        容量  已用  可用 已用% 掛載點
+/dev/nvme0n1p7  195G  141G   45G   76% /
+### DMI
+ASUSTeK COMPUTER INC.
+ASUS Zenbook 14 UX3405MA_UX3405MA
+UX3405MA.308

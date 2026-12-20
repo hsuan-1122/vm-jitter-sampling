@@ -1,0 +1,15 @@
+stress-ng: info:  [22855] setting to a 4 mins, 10 secs run per stressor
+stress-ng: info:  [22855] dispatching hogs: 6 cpu, 2 vm
+stress-ng: info:  [22855] note: /proc/sys/kernel/sched_autogroup_enabled is 1 and this can impact scheduling throughput for processes not attached to a tty. Setting this to 0 may improve performance metrics
+stress-ng: info:  [22855] note: 18 cpus have scaling governors set to powersave and this may impact performance; setting /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to 'performance' may improve performance
+stress-ng: info:  [22863] vm: using 256M per stressor instance (total 512M of 7.11G available memory)
+stress-ng: info:  [22855] stopping 8 stressors
+stress-ng: metrc: [22855] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [22855]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [22855] cpu             1294753    155.22    928.07      0.00      8341.27        1395.10
+stress-ng: metrc: [22855] vm              1626345    155.23    309.04      0.25     10476.96        5258.35
+stress-ng: info:  [22855] skipped: 0
+stress-ng: info:  [22855] passed: 8: cpu (6) vm (2)
+stress-ng: info:  [22855] failed: 0
+stress-ng: info:  [22855] metrics untrustworthy: 0
+stress-ng: info:  [22855] successful run completed in 2 mins, 35.23 secs

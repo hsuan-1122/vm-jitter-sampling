@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+hw_best_400hz_r01,-7.01,-7.005,105,0.175,9
+hw_best_400hz_r02,-6.07,-6.064,63,0.105,5
+hw_best_400hz_r03,-5.449,-5.442,29,0.0483,1
+hw_best_400hz_r04,-4.941,-4.935,40,0.0667,2
+hw_best_400hz_r05,-4.55,-4.5,271,0.4517,22

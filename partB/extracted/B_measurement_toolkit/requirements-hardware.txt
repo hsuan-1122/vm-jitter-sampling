@@ -1,0 +1,2 @@
+-r requirements.txt
+pyftdi>=0.55,<1

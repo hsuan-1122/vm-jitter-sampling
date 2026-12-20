@@ -1,0 +1,99 @@
+{
+  "run": "step5a_preempt_full_r03",
+  "label": "step5a_preempt_full",
+  "repeat": 3,
+  "overrun_event_count": 2,
+  "overrun_sample_count": 2,
+  "deadlines_missed_total": 2,
+  "deadlines_missed_max": 1,
+  "catchup_burst_len_max": 1,
+  "late_over_half_period_count": 4,
+  "events_first_20": [
+    {
+      "start_index": 21058,
+      "burst_len": 1,
+      "max_lateness_us": 1522.305,
+      "deadlines_missed": 1
+    },
+    {
+      "start_index": 49477,
+      "burst_len": 1,
+      "max_lateness_us": 1935.499,
+      "deadlines_missed": 1
+    }
+  ],
+  "noise_floor_median_db": -100.98217281353492,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -76.48628606549367,
+      "above_floor_db": 24.495886748041244
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -75.96168067476174,
+      "above_floor_db": 25.02049213877318
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -79.2647078916213,
+      "above_floor_db": 21.717464921913617
+    }
+  ],
+  "other_spurs_top10": [
+    {
+      "hz": 25.5,
+      "db": -80.94642161810185,
+      "above_floor_db": 20.035751195433065
+    },
+    {
+      "hz": 34.18333333333333,
+      "db": -79.87600546049066,
+      "above_floor_db": 21.106167353044256
+    },
+    {
+      "hz": 39.81666666666666,
+      "db": -81.47310531824033,
+      "above_floor_db": 19.509067495294588
+    },
+    {
+      "hz": 88.0,
+      "db": -81.19575176753109,
+      "above_floor_db": 19.786421046003824
+    },
+    {
+      "hz": 99.5,
+      "db": -79.08388089218951,
+      "above_floor_db": 21.898291921345404
+    },
+    {
+      "hz": 150.5,
+      "db": -80.74313821659034,
+      "above_floor_db": 20.239034596944578
+    },
+    {
+      "hz": 213.0,
+      "db": -76.48628606549367,
+      "above_floor_db": 24.495886748041244
+    },
+    {
+      "hz": 224.5,
+      "db": -81.15150781027407,
+      "above_floor_db": 19.830665003260847
+    },
+    {
+      "hz": 287.0,
+      "db": -75.96168067476174,
+      "above_floor_db": 25.02049213877318
+    },
+    {
+      "hz": 463.0,
+      "db": -79.2647078916213,
+      "above_floor_db": 21.717464921913617
+    }
+  ],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}

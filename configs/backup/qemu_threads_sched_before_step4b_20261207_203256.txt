@@ -1,0 +1,8 @@
+worker           tid=27800   SCHED_OTHER prio=0 psr=2
+qemu-system-x86  tid=5904    SCHED_OTHER prio=0 psr=2
+qemu-system-x86  tid=5911    SCHED_OTHER prio=0 psr=1
+vhost-5904       tid=5913    SCHED_OTHER prio=0 psr=2
+IO mon_iothread  tid=5914    SCHED_OTHER prio=0 psr=2
+CPU 0/KVM        tid=5915    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=5916    SCHED_OTHER prio=0 psr=6
+kvm-nx-lpage-re  tid=5918    SCHED_OTHER prio=0 psr=3

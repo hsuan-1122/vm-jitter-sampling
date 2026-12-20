@@ -1,0 +1,131 @@
+[19:17:59] === 3b-1: guest taskset -c 1
+[19:17:59] step=step3b label=step3b1_guest_taskset stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='taskset -c 1' guest=192.168.122.178
+[19:18:30] start temperature 52C (limit 52C, waited 30s)
+[19:18:30] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[19:18:32] guest monitor pid 1308 on guest CPU0
+[19:18:32] warmup 30s
+[19:19:02] run 1/5 -> step3b1_guest_taskset_r01
+[19:20:03] run 2/5 -> step3b1_guest_taskset_r02
+[19:21:03] run 3/5 -> step3b1_guest_taskset_r03
+[19:22:04] run 4/5 -> step3b1_guest_taskset_r04
+[19:23:04] run 5/5 -> step3b1_guest_taskset_r05
+[19:24:07] stress stopped; analysing
+run=step3b1_guest_taskset_r01 | mean_us=61.46 | jitter_rms_us=22.39 | p99_us=70.36 | max_us=2677.27 | snr_db=44.99 | sndr_db=44.99 | pred_snr_db=45.67 | overrun_events=6 | overrun_samples=9 | missed_max=2 | floor_db=-93.47 | spur213_db=-78.10 | spur287_db=-77.61 | spur463_db=-78.30 | other_spurs=213Hz:-78.1 287Hz:-77.6 463Hz:-78.3
+run=step3b1_guest_taskset_r02 | mean_us=60.94 | jitter_rms_us=10.99 | p99_us=69.64 | max_us=2116.23 | snr_db=58.44 | sndr_db=58.44 | pred_snr_db=51.85 | overrun_events=2 | overrun_samples=3 | missed_max=2 | floor_db=-102.74 | spur213_db=-78.76 | spur287_db=-78.83 | spur463_db=-74.87 | other_spurs=33Hz:-85.8 34Hz:-87.0 34Hz:-85.1 40Hz:-85.7 41Hz:-86.8 42Hz:-86.0 43Hz:-87.0 213Hz:-78.8 287Hz:-78.8 463Hz:-74.9
+run=step3b1_guest_taskset_r03 | mean_us=60.97 | jitter_rms_us=7.51 | p99_us=69.24 | max_us=1168.38 | snr_db=54.18 | sndr_db=54.18 | pred_snr_db=55.16 | overrun_events=2 | overrun_samples=2 | missed_max=1 | floor_db=-105.99 | spur213_db=-79.84 | spur287_db=-79.48 | spur463_db=-79.26 | other_spurs=31Hz:-87.0 33Hz:-87.5 34Hz:-84.4 40Hz:-85.4 41Hz:-85.6 43Hz:-87.2 57Hz:-87.2 213Hz:-79.8 287Hz:-79.5 463Hz:-79.3
+run=step3b1_guest_taskset_r04 | mean_us=60.68 | jitter_rms_us=8.92 | p99_us=69.90 | max_us=1657.49 | snr_db=53.41 | sndr_db=53.41 | pred_snr_db=53.67 | overrun_events=2 | overrun_samples=2 | missed_max=1 | floor_db=-96.74 | spur213_db=-74.38 | spur287_db=-75.52 | spur463_db=-77.28 | other_spurs=33Hz:-80.8 40Hz:-81.5 213Hz:-74.4 287Hz:-75.5 463Hz:-77.3
+run=step3b1_guest_taskset_r05 | mean_us=60.58 | jitter_rms_us=2.66 | p99_us=68.58 | max_us=275.57 | snr_db=64.52 | sndr_db=64.52 | pred_snr_db=64.18 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-114.27 | spur213_db=-79.66 | spur287_db=-79.61 | spur463_db=-82.04 | other_spurs=31Hz:-88.1 32Hz:-87.8 33Hz:-85.7 34Hz:-85.0 40Hz:-85.0 41Hz:-85.1 42Hz:-87.7 213Hz:-79.7 287Hz:-79.6 463Hz:-82.0
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 12 events in 11 guest seconds; 292 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.58      4.59    1.0   1.00 / 1.00
+  g0  systemd                                 0.43      0.07   6.37   0.09 / 0.03
+  g0  systemd-journal                         0.09      0.05   1.76   0.09 / 0.03
+  g0  systemd-timesyn                         0.01      0.00   4.15   0.09 / 0.01
+  g0  rcu_preempt                             0.01      0.01   1.01   0.18 / 0.31
+  g0  kworker/0:3-cgroup_free                 0.01      0.00   None   0.09 / 0.00
+  g0  ksoftirqd/0                             0.01      0.01   1.71   0.09 / 0.03
+  g0  kcompactd0                              0.01      0.02   0.46   0.27 / 0.61
+  g1  sampler                                 6.23      6.00   1.04   1.00 / 0.98
+  g1  systemd                                 0.16      0.04   3.98   0.09 / 0.02
+  g1  dbus-daemon                             0.08      0.08   1.03   0.09 / 0.02
+  g1  kworker/1:0-events                      0.04      0.02   1.86   0.73 / 0.32
+  g1  systemd-logind                          0.02      0.02   1.02   0.09 / 0.01
+  g1  jbd2/vda1-8                             0.01      0.01   1.81   0.18 / 0.10
+  g1  kworker/u10:4-writeback                 0.01      0.00   2.59   0.09 / 0.04
+  g1  kworker/u10:1-flush-254:0               0.01      0.00   2.61   0.27 / 0.10
+step3b1_guest_taskset: 12 overrun events in 11 distinct seconds; 293 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu1_run_ms                                 18.76       18.73    1.0    0.27
+irq_cpu3_CAL                                  0.08        0.18   2.22    0.18
+irq_cpu3_LOC                                  3.01        3.18   1.06    0.09
+irq_cpu6_CAL                                  1.94        2.18   1.13    0.09
+irq_cpu6_LOC                                576.55      631.27   1.09    0.09
+vcpu0_run_ms                                  6.05        6.08    1.0    0.09
+vcpu0_slices                                 17.29       16.00   0.93    0.09
+vcpu1_slices                               1238.88     1253.18   1.01    0.09
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.01        0.00    0.0    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.04        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+[19:24:18] done: results/step3b/step3b1_guest_taskset
+[19:24:18] === apply guest isolation (3b-2)
+GRUB_CMDLINE_LINUX_DEFAULT=" nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1"
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Connection to 192.168.122.178 closed by remote host.
+guest cmdline: BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=PARTUUID=9c59b48e-60ed-4f25-b1db-4229190b622f ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0 nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1
+isolated=[1] nohz_full=[1]
+planned guest args: nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1
+[19:24:29] guest is back; settling 180s
+guest cmdline: BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=PARTUUID=9c59b48e-60ed-4f25-b1db-4229190b622f ro console=tty0 console=ttyS0,115200 earlyprintk=ttyS0,115200 consoleblank=0 nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1
+isolated=[1] nohz_full=[1]
+planned guest args: nohz_full=1 isolcpus=domain,managed_irq,1 rcu_nocbs=1
+[19:27:29] === 3b-2: guest nohz_full/isolcpus/rcu_nocbs=1 + taskset -c 1
+[19:27:29] step=step3b label=step3b2_guest_isolation stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='taskset -c 1' guest=192.168.122.178
+[19:27:35] start temperature 47C (limit 52C, waited 5s)
+[19:27:35] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[19:27:37] guest monitor pid 777 on guest CPU0
+[19:27:37] warmup 30s
+[19:28:07] run 1/5 -> step3b2_guest_isolation_r01
+[19:29:08] run 2/5 -> step3b2_guest_isolation_r02
+[19:30:09] run 3/5 -> step3b2_guest_isolation_r03
+[19:31:09] run 4/5 -> step3b2_guest_isolation_r04
+[19:32:10] run 5/5 -> step3b2_guest_isolation_r05
+[19:33:12] stress stopped; analysing
+run=step3b2_guest_isolation_r01 | mean_us=71.18 | jitter_rms_us=35.25 | p99_us=159.56 | max_us=3696.23 | snr_db=42.99 | sndr_db=42.99 | pred_snr_db=41.73 | overrun_events=4 | overrun_samples=7 | missed_max=3 | floor_db=-88.62 | spur213_db=-52.46 | spur287_db=-52.36 | spur463_db=-52.66 | other_spurs=0Hz:-66.9 176Hz:-70.4 213Hz:-52.5 250Hz:-67.6 250Hz:-67.9 287Hz:-52.4 324Hz:-69.0 426Hz:-70.0 463Hz:-52.7 500Hz:-68.2
+run=step3b2_guest_isolation_r02 | mean_us=74.71 | jitter_rms_us=39.47 | p99_us=155.75 | max_us=3476.74 | snr_db=41.27 | sndr_db=41.27 | pred_snr_db=40.75 | overrun_events=4 | overrun_samples=10 | missed_max=3 | floor_db=-88.69 | spur213_db=-50.27 | spur287_db=-50.32 | spur463_db=-50.41 | other_spurs=18Hz:-67.7 56Hz:-65.9 194Hz:-66.8 213Hz:-50.3 232Hz:-66.6 287Hz:-50.3 306Hz:-66.6 444Hz:-66.5 463Hz:-50.4 482Hz:-67.2
+run=step3b2_guest_isolation_r03 | mean_us=76.74 | jitter_rms_us=32.05 | p99_us=166.55 | max_us=1720.20 | snr_db=42.75 | sndr_db=42.75 | pred_snr_db=42.56 | overrun_events=2 | overrun_samples=2 | missed_max=1 | floor_db=-97.63 | spur213_db=-48.49 | spur287_db=-48.50 | spur463_db=-48.41 | other_spurs=176Hz:-66.7 213Hz:-48.5 250Hz:-67.1 250Hz:-66.3 250Hz:-66.9 287Hz:-48.5 324Hz:-66.6 426Hz:-66.6 463Hz:-48.4 500Hz:-67.0
+run=step3b2_guest_isolation_r04 | mean_us=65.87 | jitter_rms_us=15.55 | p99_us=146.97 | max_us=250.88 | snr_db=48.77 | sndr_db=48.77 | pred_snr_db=48.84 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-104.08 | spur213_db=-62.62 | spur287_db=-62.59 | spur463_db=-63.10 | other_spurs=0Hz:-86.2 40Hz:-85.7 176Hz:-82.9 213Hz:-62.6 213Hz:-86.1 287Hz:-62.6 324Hz:-82.3 426Hz:-82.6 463Hz:-86.1 463Hz:-63.1
+run=step3b2_guest_isolation_r05 | mean_us=74.05 | jitter_rms_us=27.60 | p99_us=162.69 | max_us=208.72 | snr_db=43.87 | sndr_db=43.87 | pred_snr_db=43.86 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-97.75 | spur213_db=-49.44 | spur287_db=-49.43 | spur463_db=-49.41 | other_spurs=0Hz:-67.2 176Hz:-67.4 213Hz:-49.4 250Hz:-67.2 250Hz:-67.2 287Hz:-49.4 324Hz:-67.4 426Hz:-67.5 463Hz:-49.4 500Hz:-67.2
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 10 events in 10 guest seconds; 293 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.49      4.38   1.03   1.00 / 1.00
+  g0  kworker/u8:4-writeback                  0.05      0.00  14.12   0.10 / 0.02
+  g0  kworker/0:2-events                      0.04      0.04   1.02   0.90 / 0.91
+  g0  kworker/u8:4-events_power_efficien      0.04      0.01   3.71   0.20 / 0.08
+  g0  systemd                                 0.03      0.10   0.31   0.10 / 0.05
+  g0  kworker/u8:4-flush-254:0                0.03      0.01   4.19   0.20 / 0.05
+  g0  kworker/0:1H-kblockd                    0.02      0.01   2.12   0.30 / 0.31
+  g0  kworker/u8:4-events_unbound             0.02      0.03   0.81   0.30 / 0.30
+  g1  sampler                                 5.99      5.86   1.02   1.00 / 0.98
+  g1  kworker/1:0-mm_percpu_wq                0.00      0.00    0.0   0.00 / 0.02
+  g1  kworker/1:0H-kblockd                    0.00      0.00    0.0   0.00 / 0.01
+  g1  kworker/1:0H-events_highpri             0.00      0.00    0.0   0.00 / 0.00
+step3b2_guest_isolation: 10 overrun events in 10 distinct seconds; 293 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu3_LOC                                198.12      167.10   0.84    0.10
+irq_cpu6_LOC                                248.77      253.90   1.02    0.10
+vcpu0_run_ms                                 18.07       16.58   0.92    0.10
+vcpu0_slices                                451.56      402.30   0.89    0.10
+vcpu1_run_ms                                 15.37       14.48   0.94    0.10
+irq_cpu3_CAL                                  0.05        0.00    0.0    0.00
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.02        0.00    0.0    0.00
+irq_cpu6_CAL                                  6.95        5.40   0.78    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.00        0.00    0.0    0.00
+irq_cpu6_RES                                  0.00        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+[19:33:23] done: results/step3b/step3b2_guest_isolation
+condition                    n          snr_db med [min, max]  jitter_rms_us med [min, max]         p99_us med [min, max] overrun_events med [min, max]     spur213_db med [min, max]
+step0_baseline               5         47.3 [   43.0,   51.5]        20.9 [   12.0,   30.9]       100.5 [   92.8,  101.8]         4.0 [    1.0,    5.0]       -72.4 [  -78.7,  -70.1]
+step0_baseline_round2        5         44.6 [   42.1,   52.6]        23.7 [   16.1,   34.2]        98.0 [   95.8,  111.7]         9.0 [    1.0,   11.0]       -74.8 [  -78.6,  -73.5]
+step1_coloc                  5         42.7 [   30.3,   44.1]        35.7 [   24.9,  130.4]        62.8 [   57.0,  162.2]        17.0 [    8.0,  198.0]       -75.0 [  -87.1,  -70.5]
+step1_vcpupin                5         42.6 [   38.3,   44.5]        28.4 [   24.3,   50.1]        68.5 [   65.5,   81.2]         8.0 [    6.0,   45.0]       -74.6 [  -79.0,  -74.1]
+step1_vcpupin_round2         5         42.6 [   38.5,   45.3]        31.4 [   30.1,   42.8]        72.1 [   65.9,   86.6]        13.0 [    8.0,   24.0]       -74.7 [  -76.8,  -73.6]
+step2_emulatorpin            5         41.4 [   37.8,   58.2]        38.9 [    5.1,   60.2]        66.2 [   64.6,   94.9]         6.0 [    0.0,   44.0]       -73.9 [  -77.4,  -72.9]
+step2_emulatorpin_round2     5         42.6 [   39.2,   45.1]        30.9 [   22.9,   46.2]        66.3 [   65.9,   81.4]        10.0 [    3.0,   20.0]       -73.7 [  -76.0,  -70.2]
+step3_isolation              5         47.8 [   42.0,   53.1]        22.2 [   19.7,   30.5]        68.9 [   67.3,   70.8]         3.0 [    2.0,    6.0]       -78.9 [  -82.0,  -57.4]
+step3b1_guest_taskset        5         54.2 [   45.0,   64.5]         8.9 [    2.7,   22.4]        69.6 [   68.6,   70.4]         2.0 [    0.0,    6.0]       -78.8 [  -79.8,  -74.4]
+step3b2_guest_isolation      5         43.0 [   41.3,   48.8]        32.0 [   15.6,   39.5]       159.6 [  147.0,  166.6]         2.0 [    0.0,    4.0]       -50.3 [  -62.6,  -48.5]
+[19:33:23] step 3b done
+exit=0

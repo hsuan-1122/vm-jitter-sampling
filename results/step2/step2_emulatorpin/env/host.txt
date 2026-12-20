@@ -1,0 +1,50 @@
+## host
+Linux fedora 6.19.14-108.fc42.x86_64 #1 SMP PREEMPT_DYNAMIC Thu May 21 18:06:59 UTC 2026 x86_64 GNU/Linux
+BOOT_IMAGE=(hd0,gpt7)/boot/vmlinuz-6.19.14-108.fc42.x86_64 root=UUID=23b9e70a-8566-4ee8-8c48-8fc03f574cb8 ro text
+tuned=balanced ppd_base=balanced
+irqbalance=active
+tuned=active
+tuned-ppd=active
+isolated=[] nohz_full=[]
+governor=powersave epp=balance_performance no_turbo=0
+cpuidle POLL disable=0
+cpuidle C1E disable=0
+cpuidle C6 disable=0
+cpuidle C10 disable=0
+## vcpupin
+ VCPU   CPU Affinity
+----------------------
+ 0      3
+ 1      6
+
+## emulatorpin
+emulator: CPU Affinity
+----------------------------------
+       *: 1-2
+
+## iothreads
+No IOThreads found for the domain
+## QEMU threads (policy, prio, affinity)
+   SPID CLS RTPRIO PSR COMMAND
+   4315  TS      -   2 qemu-system-x86
+   4322  TS      -   1 qemu-system-x86
+   4324  TS      -   2 vhost-4315
+   4325  TS      -   1 IO mon_iothread
+   4326  TS      -   3 CPU 0/KVM
+   4327  TS      -   6 CPU 1/KVM
+   4329  TS      -   3 kvm-nx-lpage-re
+   4344  TS      -   2 worker
+   5803  TS      -   2 worker
+   5804  TS      -   2 worker
+   5805  TS      -   2 worker
+4315 qemu-system-x86 affinity=1,2
+4322 qemu-system-x86 affinity=1,2
+4324 vhost-4315 affinity=1,2
+4325 IO mon_iothread affinity=1,2
+4326 CPU 0/KVM affinity=3
+4327 CPU 1/KVM affinity=6
+4329 kvm-nx-lpage-re affinity=3
+4344 worker affinity=1,2
+5803 worker affinity=1,2
+5804 worker affinity=1,2
+5805 worker affinity=1,2

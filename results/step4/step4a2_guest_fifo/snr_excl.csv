@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step4a2_guest_fifo_r01,50.739,58.5,18,0.03,2
+step4a2_guest_fifo_r02,52.059,61.34,18,0.03,2
+step4a2_guest_fifo_r03,60.139,61.625,9,0.015,1
+step4a2_guest_fifo_r04,64.869,64.869,0,0.0,0
+step4a2_guest_fifo_r05,61.178,61.178,0,0.0,0

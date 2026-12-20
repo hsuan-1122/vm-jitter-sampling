@@ -1,0 +1,3 @@
+cpu,thread,event_mean_ms,normal_mean_ms,ratio,event_seconds_present,normal_seconds_present
+3,CPU 0/KVM,5.033,6.018,0.84,1.0,1.0
+6,CPU 1/KVM,18.18,19.977,0.91,1.0,1.0

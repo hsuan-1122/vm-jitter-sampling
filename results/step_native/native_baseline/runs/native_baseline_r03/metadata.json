@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-07T13:32:44.119527+00:00",
+  "platform": "Linux-6.19.14-108.fc42.x86_64-x86_64-with-glibc2.41",
+  "python": "3.13.13 (main, Apr  8 2026, 00:00:00) [GCC 15.2.1 20260123 (Red Hat 15.2.1-7)]",
+  "status": "complete",
+  "mode": "software",
+  "label": "native_baseline",
+  "repeat": 3,
+  "requested_rate_hz": 1000.0,
+  "rate_hz": 1000.0,
+  "period_ns": 1000000,
+  "seconds": 60.0,
+  "tone_hz": 37.0,
+  "notes": "native host cpu7 fifo80 slack1ns stress=8-15",
+  "overrun_policy": "catch_up_keep_all_targets",
+  "timestamp_semantics": "software_wakeup_virtual_sine",
+  "kernel": "6.19.14-108.fc42.x86_64",
+  "affinity": [
+    7
+  ],
+  "scheduler": 1,
+  "priority": 80,
+  "clock": "CLOCK_MONOTONIC",
+  "simulated": false,
+  "sampler_sha256": "b9853ff4b34595b68008349ceeec10467ac0a6b15d1c2d4904adee2ba57e6e27",
+  "sampler_source_sha256": "c8600059fd771c1935eb11e74cc7810cd239133ce7eb1255a7f5cf22a52c7875",
+  "command": [
+    "/home/momo/vm-jitter-project/partB/extracted/B_measurement_toolkit/sampler",
+    "/home/momo/vm-jitter-project/results/step_native/native_baseline/runs/native_baseline_r03/samples.csv",
+    "1000.0",
+    "60.0",
+    "37.0"
+  ]
+}

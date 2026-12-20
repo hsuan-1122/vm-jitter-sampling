@@ -1,0 +1,54 @@
+[20:15:46] step=step4 label=step4a1_timerslack stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[20:15:52] start temperature 50C (limit 52C, waited 5s)
+[20:15:52] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[20:15:54] guest monitor pid 1404 on guest CPU0
+[20:15:54] warmup 30s
+[20:16:24] run 1/5 -> step4a1_timerslack_r01
+[20:17:25] run 2/5 -> step4a1_timerslack_r02
+[20:18:26] run 3/5 -> step4a1_timerslack_r03
+[20:19:26] run 4/5 -> step4a1_timerslack_r04
+[20:20:27] run 5/5 -> step4a1_timerslack_r05
+[20:21:29] stress stopped; analysing
+run=step4a1_timerslack_r01 | mean_us=11.52 | jitter_rms_us=20.80 | p99_us=19.58 | max_us=2449.56 | snr_db=48.81 | sndr_db=48.81 | pred_snr_db=46.31 | overrun_events=5 | overrun_samples=8 | missed_max=2 | floor_db=-91.15 | spur213_db=-76.46 | spur287_db=-75.84 | spur463_db=-76.75 | other_spurs=287Hz:-75.8
+run=step4a1_timerslack_r02 | mean_us=10.90 | jitter_rms_us=25.14 | p99_us=21.12 | max_us=2845.86 | snr_db=43.28 | sndr_db=43.28 | pred_snr_db=44.67 | overrun_events=4 | overrun_samples=7 | missed_max=2 | floor_db=-90.28 | spur213_db=-75.15 | spur287_db=-75.71 | spur463_db=-77.32 | other_spurs=213Hz:-75.1
+run=step4a1_timerslack_r03 | mean_us=10.83 | jitter_rms_us=6.82 | p99_us=19.35 | max_us=1447.82 | snr_db=57.03 | sndr_db=57.03 | pred_snr_db=56.00 | overrun_events=1 | overrun_samples=1 | missed_max=1 | floor_db=-113.68 | spur213_db=-75.42 | spur287_db=-75.27 | spur463_db=-75.22 | other_spurs=31Hz:-86.0 32Hz:-84.7 34Hz:-83.7 40Hz:-83.9 41Hz:-86.3 42Hz:-84.3 43Hz:-86.7 213Hz:-75.4 287Hz:-75.3 463Hz:-75.2
+run=step4a1_timerslack_r04 | mean_us=11.08 | jitter_rms_us=3.60 | p99_us=20.82 | max_us=260.18 | snr_db=61.13 | sndr_db=61.13 | pred_snr_db=61.54 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-111.57 | spur213_db=-75.94 | spur287_db=-76.29 | spur463_db=-76.68 | other_spurs=32Hz:-84.8 33Hz:-84.1 34Hz:-83.5 40Hz:-83.5 41Hz:-85.3 42Hz:-84.9 43Hz:-85.9 213Hz:-75.9 287Hz:-76.3 463Hz:-76.7
+run=step4a1_timerslack_r05 | mean_us=10.71 | jitter_rms_us=2.86 | p99_us=19.71 | max_us=115.75 | snr_db=63.11 | sndr_db=63.11 | pred_snr_db=63.54 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-114.34 | spur213_db=-75.58 | spur287_db=-75.40 | spur463_db=-75.29 | other_spurs=32Hz:-84.9 33Hz:-86.2 33Hz:-85.0 34Hz:-83.5 40Hz:-83.4 41Hz:-85.4 42Hz:-85.2 213Hz:-75.6 287Hz:-75.4 463Hz:-75.3
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 10 events in 10 guest seconds; 293 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.60      4.59    1.0   1.00 / 1.00
+  g0  kworker/0:2-events_power_efficient      0.01      0.01   2.46   0.40 / 0.17
+  g0  kworker/u9:1-events_unbound             0.01      0.01   2.05   0.50 / 0.23
+  g0  kworker/0:2-mm_percpu_wq                0.01      0.01   1.14   0.50 / 0.44
+  g0  khugepaged                              0.01      0.03   0.31   0.10 / 0.10
+  g0  ksoftirqd/0                             0.00      0.00   0.48   0.10 / 0.02
+  g0  kworker/0:2-events                      0.00      0.01   0.18   0.10 / 0.39
+  g0  migration/0                             0.00      0.00   0.27   0.10 / 0.26
+  g1  sampler                                 6.28      6.04   1.04   1.00 / 0.98
+  g1  kworker/1:1-events                      0.05      0.03   1.63   0.80 / 0.43
+  g1  kworker/u10:0-kvfree_rcu_reclaim        0.04      0.00 254.73   0.10 / 0.00
+  g1  kworker/u10:1-writeback                 0.03      0.01   2.38   0.10 / 0.12
+  g1  kworker/1:1-events_freezable_pwr_e      0.01      0.01   1.05   0.10 / 0.09
+  g1  kworker/1:1-mm_percpu_wq                0.01      0.00  18.82   0.10 / 0.01
+  g1  kcompactd0                              0.01      0.01   1.02   1.00 / 1.00
+  g1  gmain                                   0.01      0.01   0.57   0.10 / 0.25
+step4a1_timerslack: 10 overrun events in 10 distinct seconds; 293 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu3_TRM                                  0.01        0.20   29.3    0.10
+irq_cpu6_TRM                                  0.01        0.20   29.3    0.10
+throttle_pkg_cpu0                             0.00        0.10   29.3    0.10
+vcpu1_run_ms                                 19.98       18.20   0.91    0.10
+irq_cpu3_CAL                                  0.16        0.00    0.0    0.00
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_LOC                                  2.70        1.70   0.63    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.00        0.00    0.0    0.00
+irq_cpu6_CAL                                  2.65        1.90   0.72    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_LOC                                576.30      565.40   0.98    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.04        0.00    0.0    0.00
+irq_cpu6_RES                                  0.01        0.00    0.0    0.00
+[20:21:40] done: results/step4/step4a1_timerslack

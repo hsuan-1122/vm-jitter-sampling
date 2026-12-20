@@ -1,0 +1,9 @@
+[17:59:32] start temperature 52C; cpu=7 runs=5 x 60s
+[17:59:32] warmup 30s
+[18:00:02] run 1/5 -> native_hw_400hz_r01
+[18:01:03] run 2/5 -> native_hw_400hz_r02
+[18:02:03] run 3/5 -> native_hw_400hz_r03
+[18:03:04] run 4/5 -> native_hw_400hz_r04
+[18:04:04] run 5/5 -> native_hw_400hz_r05
+[18:05:04] analysing
+[18:05:15] done: results/hw/native_hw_400hz

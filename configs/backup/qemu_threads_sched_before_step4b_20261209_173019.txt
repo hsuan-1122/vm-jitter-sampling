@@ -1,0 +1,13 @@
+libusb_event     tid=12090   SCHED_OTHER prio=0 psr=1
+worker           tid=32892   SCHED_OTHER prio=0 psr=17
+worker           tid=33506   SCHED_OTHER prio=0 psr=13
+worker           tid=33507   SCHED_OTHER prio=0 psr=9
+worker           tid=33508   SCHED_OTHER prio=0 psr=5
+worker           tid=35176   SCHED_OTHER prio=0 psr=5
+qemu-system-x86  tid=4611    SCHED_OTHER prio=0 psr=12
+qemu-system-x86  tid=4618    SCHED_OTHER prio=0 psr=2
+vhost-4611       tid=4620    SCHED_OTHER prio=0 psr=2
+IO mon_iothread  tid=4621    SCHED_OTHER prio=0 psr=1
+CPU 0/KVM        tid=4622    SCHED_OTHER prio=0 psr=3
+CPU 1/KVM        tid=4623    SCHED_OTHER prio=0 psr=6
+kvm-nx-lpage-re  tid=4625    SCHED_OTHER prio=0 psr=6

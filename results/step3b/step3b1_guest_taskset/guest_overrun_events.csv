@@ -1,0 +1,13 @@
+run,start_index,max_lateness_us,guest_cpu0_top,guest_cpu1_top
+step3b1_guest_taskset_r01,1765,1748.7,python3=4.7ms kworker/0:3-mm_percpu_wq=0.0ms,kworker/1:0-events=0.0ms kcompactd0=0.0ms
+step3b1_guest_taskset_r01,5822,1912.0,python3=4.7ms kworker/0:3-mm_percpu_wq=0.0ms,kworker/1:0-events=0.0ms kcompactd0=0.0ms
+step3b1_guest_taskset_r01,15966,1196.7,python3=4.6ms rcu_preempt=0.0ms kworker/0:3-events=0.0ms migration/0=0.0ms,kworker/u10:4-writeback=0.1ms jbd2/vda1-8=0.1ms gmain=0.0ms kworker/1:2H-kblockd=0.0ms
+step3b1_guest_taskset_r01,41326,2677.3,python3=4.6ms kworker/0:3-events_power_efficient=0.0ms,kworker/1:0-events=0.1ms kworker/u10:1-flush-254:0=0.1ms kcompactd0=0.0ms
+step3b1_guest_taskset_r01,49444,2154.8,python3=4.5ms kworker/0:3-mm_percpu_wq=0.0ms,kworker/1:0-events=0.1ms kcompactd0=0.0ms
+step3b1_guest_taskset_r01,58576,2009.0,python3=4.4ms kworker/0:3-events=0.0ms,kworker/1:0-events=0.1ms jbd2/vda1-8=0.1ms kworker/1:2H-kblockd=0.0ms kcompactd0=0.0ms
+step3b1_guest_taskset_r02,9195,2116.2,python3=4.6ms kworker/0:3-events=0.0ms,kworker/u10:4-flush-254:0=0.0ms kworker/1:0-events=0.0ms kcompactd0=0.0ms
+step3b1_guest_taskset_r02,17314,1255.7,python3=4.6ms kworker/0:3-mm_percpu_wq=0.0ms,kworker/u10:4-events_unbound=0.1ms kworker/1:0-events=0.0ms kcompactd0=0.0ms kworker/1:2H-kblockd=0.0ms
+step3b1_guest_taskset_r03,50241,1168.4,systemd=4.8ms python3=4.5ms systemd-journal=1.0ms systemd-timesyn=0.2ms,systemd=1.8ms dbus-daemon=0.9ms systemd-logind=0.3ms ksoftirqd/1=0.1ms
+step3b1_guest_taskset_r03,50266,1146.7,systemd=4.8ms python3=4.5ms systemd-journal=1.0ms systemd-timesyn=0.2ms,systemd=1.8ms dbus-daemon=0.9ms systemd-logind=0.3ms ksoftirqd/1=0.1ms
+step3b1_guest_taskset_r04,5808,1178.5,python3=4.6ms kcompactd0=0.0ms kworker/0:1-mm_percpu_wq=0.0ms,kworker/u10:1-flush-254:0=0.1ms kworker/u10:5-writeback=0.0ms kworker/1:2-events=0.0ms
+step3b1_guest_taskset_r04,23063,1657.5,python3=4.6ms kcompactd0=0.0ms kworker/0:1-mm_percpu_wq=0.0ms,kworker/u10:5-events_unbound=0.0ms kworker/1:2-mm_percpu_wq=0.0ms

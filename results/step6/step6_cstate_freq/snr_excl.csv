@@ -1,0 +1,6 @@
+run,snr_all_db,snr_excl_overrun_db,excluded_samples,excluded_pct,events
+step6_cstate_freq_r01,45.168,58.647,67,0.1117,7
+step6_cstate_freq_r02,48.769,63.456,20,0.0333,2
+step6_cstate_freq_r03,48.498,63.632,27,0.045,3
+step6_cstate_freq_r04,60.638,60.638,0,0.0,0
+step6_cstate_freq_r05,62.699,62.699,0,0.0,0

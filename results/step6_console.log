@@ -1,0 +1,56 @@
+[21:19:01] step=step6 label=step6_cstate_freq stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[21:19:07] start temperature 52C (limit 52C, waited 5s)
+[21:19:07] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[21:19:09] guest monitor pid 1179 on guest CPU0
+[21:19:09] warmup 30s
+[21:19:39] run 1/5 -> step6_cstate_freq_r01
+[21:20:40] run 2/5 -> step6_cstate_freq_r02
+[21:21:41] run 3/5 -> step6_cstate_freq_r03
+[21:22:41] run 4/5 -> step6_cstate_freq_r04
+[21:23:42] run 5/5 -> step6_cstate_freq_r05
+[21:24:45] stress stopped; analysing
+run=step6_cstate_freq_r01 | mean_us=8.80 | jitter_rms_us=31.00 | p99_us=18.63 | max_us=3119.95 | snr_db=45.17 | sndr_db=45.17 | pred_snr_db=42.85 | overrun_events=7 | overrun_samples=14 | missed_max=3 | floor_db=-89.61 | spur213_db=-79.05 | spur287_db=-79.12 | spur463_db=-79.84 | other_spurs=
+run=step6_cstate_freq_r02 | mean_us=7.51 | jitter_rms_us=21.35 | p99_us=16.08 | max_us=3012.40 | snr_db=48.77 | sndr_db=48.77 | pred_snr_db=46.08 | overrun_events=2 | overrun_samples=5 | missed_max=3 | floor_db=-91.76 | spur213_db=-79.80 | spur287_db=-83.06 | spur463_db=-80.85 | other_spurs=
+run=step6_cstate_freq_r03 | mean_us=7.48 | jitter_rms_us=14.22 | p99_us=16.12 | max_us=2204.47 | snr_db=48.50 | sndr_db=48.50 | pred_snr_db=49.61 | overrun_events=3 | overrun_samples=4 | missed_max=2 | floor_db=-96.50 | spur213_db=-83.49 | spur287_db=-85.65 | spur463_db=-85.26 | other_spurs=34Hz:-80.2
+run=step6_cstate_freq_r04 | mean_us=6.28 | jitter_rms_us=3.75 | p99_us=15.42 | max_us=496.15 | snr_db=60.64 | sndr_db=60.64 | pred_snr_db=61.20 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-113.19 | spur213_db=-77.58 | spur287_db=-77.52 | spur463_db=-83.96 | other_spurs=31Hz:-85.9 32Hz:-86.3 33Hz:-85.3 34Hz:-82.4 40Hz:-82.6 41Hz:-85.5 41Hz:-86.0 213Hz:-77.6 287Hz:-77.5 463Hz:-84.0
+run=step6_cstate_freq_r05 | mean_us=6.13 | jitter_rms_us=2.86 | p99_us=14.88 | max_us=356.32 | snr_db=62.70 | sndr_db=62.70 | pred_snr_db=63.55 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-113.49 | spur213_db=-80.90 | spur287_db=-81.06 | spur463_db=-80.93 | other_spurs=31Hz:-87.0 32Hz:-87.0 33Hz:-84.7 34Hz:-82.3 40Hz:-82.3 41Hz:-84.9 41Hz:-86.4 213Hz:-80.9 287Hz:-81.1 463Hz:-80.9
+step6_cstate_freq r01:45.2->58.6 r02:48.8->63.5 r03:48.5->63.6 r04:60.6->60.6 r05:62.7->62.7
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 12 events in 12 guest seconds; 291 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.58      4.50   1.02   1.00 / 1.00
+  g0  ktimers/0                               0.06      0.06   0.98   1.00 / 1.00
+  g0  ksoftirqd/0                             0.03      0.06   0.57   1.00 / 1.00
+  g0  kcompactd0                              0.03      0.03   1.28   1.00 / 1.00
+  g0  gmain                                   0.03      0.01   2.27   0.50 / 0.24
+  g0  rcuc/0                                  0.02      0.03   0.65   0.50 / 0.31
+  g0  kworker/u9:1-events_unbound             0.01      0.01   2.96   0.58 / 0.22
+  g0  irq/44-virtio0-input.0                  0.01      0.02   0.44   0.42 / 0.52
+  g1  sampler                                 5.37      4.97   1.08   1.00 / 0.98
+  g1  ksoftirqd/1                             0.32      0.30   1.04   1.00 / 1.00
+  g1  ktimers/1                               0.09      0.08   1.08   1.00 / 1.00
+  g1  kworker/1:1-events                      0.04      0.02   1.57   0.58 / 0.49
+  g1  irq/49-ahci[0000:00:1f.2]               0.02      0.02   1.43   0.67 / 0.49
+  g1  irq/42-virtio2-req.1                    0.02      0.01   2.81   0.25 / 0.29
+  g1  kworker/u10:1-writeback                 0.02      0.01   2.16   0.17 / 0.15
+  g1  kworker/1:1-events_freezable_pwr_e      0.02      0.01   3.11   0.17 / 0.07
+step6_cstate_freq: 12 overrun events in 12 distinct seconds; 292 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu3_TLB                                  0.00        0.08  24.33    0.08
+irq_cpu6_LOC                                580.82      608.17   1.05    0.08
+irq_cpu6_TLB                                  0.00        0.08  24.33    0.08
+vcpu1_run_ms                                 17.23       15.67   0.91    0.08
+vcpu1_slices                               1238.27     1250.42   1.01    0.08
+irq_cpu3_CAL                                  0.69        0.50   0.73    0.00
+irq_cpu3_LOC                                  8.13        3.50   0.43    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_PIN                                  0.27        0.17   0.62    0.00
+irq_cpu6_CAL                                  5.10        3.00   0.59    0.00
+irq_cpu6_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.11        0.08   0.76    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+soft_cpu3_TIMER                               0.00        0.00    0.0    0.00
+[21:24:56] done: results/step6/step6_cstate_freq
+exit=0

@@ -1,0 +1,54 @@
+[17:03:37] step=hw label=hw_best stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[17:04:08] start temperature 51C (limit 52C, waited 30s)
+[17:04:08] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[17:04:10] guest monitor pid 1597 on guest CPU0
+[17:04:10] warmup 30s
+[17:04:41] run 1/5 -> hw_best_r01
+[17:05:41] run 2/5 -> hw_best_r02
+[17:06:42] run 3/5 -> hw_best_r03
+[17:07:43] run 4/5 -> hw_best_r04
+[17:08:44] run 5/5 -> hw_best_r05
+[17:09:47] stress stopped; analysing
+run=hw_best_r01 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.00 snr_fest_db=29.21 snr_fest_mid_db=47.00 snr_excl_db=50.96 excluded_pct=0.19 overrun_events=10 late_p50_us=13.80 late_p99_us=21.89 late_p999_us=35.42 late_max_us=16560.49 jitter_rms_us=215.05 read_p50_us=222.44 read_p99_us=276.87 read_p999_us=438.96 read_max_us=17398.74 read_std_us=75.49 ap_jit_rms_us=219.32 ap_p99_us=161.85 rail_fraction=0.00 code_min=204 code_max=821
+run=hw_best_r02 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.25 snr_fest_db=29.57 snr_fest_mid_db=46.99 snr_excl_db=48.80 excluded_pct=0.05 overrun_events=1 late_p50_us=14.19 late_p99_us=21.54 late_p999_us=32.37 late_max_us=16524.78 jitter_rms_us=229.02 read_p50_us=224.93 read_p99_us=283.31 read_p999_us=425.50 read_max_us=17319.96 read_std_us=73.48 ap_jit_rms_us=233.79 ap_p99_us=163.05 rail_fraction=0.00 code_min=204 code_max=821
+run=hw_best_r03 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.34 snr_fest_db=29.15 snr_fest_mid_db=42.20 snr_excl_db=49.69 excluded_pct=0.07 overrun_events=2 late_p50_us=14.64 late_p99_us=22.96 late_p999_us=32.42 late_max_us=16739.42 jitter_rms_us=234.62 read_p50_us=222.77 read_p99_us=273.53 read_p999_us=423.31 read_max_us=17490.17 read_std_us=74.91 ap_jit_rms_us=239.41 ap_p99_us=159.67 rail_fraction=0.00 code_min=204 code_max=821
+run=hw_best_r04 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.32 snr_fest_db=28.45 snr_fest_mid_db=37.39 snr_excl_db=47.61 excluded_pct=0.36 overrun_events=17 late_p50_us=13.09 late_p99_us=21.45 late_p999_us=1820.46 late_max_us=16518.56 jitter_rms_us=228.64 read_p50_us=222.88 read_p99_us=331.53 read_p999_us=692.94 read_max_us=17416.47 read_std_us=103.39 ap_jit_rms_us=235.59 ap_p99_us=186.50 rail_fraction=0.00 code_min=204 code_max=821
+run=hw_best_r05 f_set_hz=37.00 f_est_hz=37.00 snr_b_db=22.60 snr_fest_db=29.08 snr_fest_mid_db=41.99 snr_excl_db=48.46 excluded_pct=0.06 overrun_events=2 late_p50_us=13.54 late_p99_us=21.42 late_p999_us=30.78 late_max_us=16196.49 jitter_rms_us=205.83 read_p50_us=219.53 read_p99_us=273.24 read_p999_us=423.77 read_max_us=17122.75 read_std_us=72.62 ap_jit_rms_us=210.16 ap_p99_us=157.38 rail_fraction=0.00 code_min=204 code_max=821
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 32 events in 19 guest seconds; 285 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 6.06      6.32   0.96   1.00 / 1.00
+  g0  systemd                                 1.54      0.12  13.06   0.26 / 0.03
+  g0  ksoftirqd/0                             1.00      0.43   2.33   1.00 / 1.00
+  g0  dbus-daemon                             0.91      0.05  18.51   0.16 / 0.01
+  g0  systemd-udevd                           0.53      0.05  10.02   0.26 / 0.05
+  g0  systemd-journal                         0.51      0.04  14.37   0.21 / 0.02
+  g0  rcuc/0                                  0.29      0.03  10.01   0.47 / 0.32
+  g0  (udev-worker)                           0.25      0.00   None   0.16 / 0.00
+  g1  python                                107.34    132.37   0.81   0.79 / 0.99
+  g1  irq/47-xhci_hcd                        47.61     52.92    0.9   1.00 / 1.00
+  g1  systemd-logind                          0.90      0.04  23.79   0.21 / 0.01
+  g1  pr/ttyS0                                0.81      0.03  31.66   0.26 / 0.01
+  g1  sshd                                    0.64      0.03  18.83   0.21 / 0.01
+  g1  ksoftirqd/1                             0.57      0.60   0.94   1.00 / 1.00
+  g1  rcuc/1                                  0.41      0.02  24.26   0.47 / 0.32
+  g1  sshd-session                            0.38      0.00   None   0.05 / 0.00
+hw_best: 32 overrun events in 20 distinct seconds; 284 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu0_run_ms                                  9.23       23.89   2.59    0.30
+irq_cpu6_PIN                                  0.14        0.80   5.68    0.25
+irq_cpu3_PIN                                  0.02        0.55  26.03    0.20
+vcpu0_slices                                 65.46      163.25   2.49    0.20
+vcpu1_slices                               2210.36     2141.40   0.97    0.20
+irq_cpu3_CAL                                  0.10        0.70   6.86    0.15
+irq_cpu6_RES                                  0.00        0.15   None    0.15
+irq_cpu6_CAL                                460.92      475.60   1.03    0.10
+irq_cpu3_IWI                                  0.01        0.05    7.1    0.05
+soft_cpu3_RCU                                 0.00        0.05   14.2    0.05
+soft_cpu3_TIMER                               0.00        0.05   14.2    0.05
+vcpu1_run_ms                                272.12      262.68   0.97    0.05
+irq_cpu3_LOC                                 17.30       38.60   2.23    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TLB                                  0.00        0.00    0.0    0.00
+[17:10:01] done: results/hw/hw_best

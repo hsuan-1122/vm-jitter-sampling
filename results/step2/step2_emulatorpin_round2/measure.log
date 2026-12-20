@@ -1,0 +1,51 @@
+[18:48:09] step=step2 label=step2_emulatorpin_round2 stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='' guest=192.168.122.178
+[18:48:14] start temperature 47C (limit 52C, waited 5s)
+[18:48:14] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[18:48:16] warmup 30s
+[18:48:47] run 1/5 -> step2_emulatorpin_round2_r01
+[18:49:47] run 2/5 -> step2_emulatorpin_round2_r02
+[18:50:48] run 3/5 -> step2_emulatorpin_round2_r03
+[18:51:48] run 4/5 -> step2_emulatorpin_round2_r04
+[18:52:49] run 5/5 -> step2_emulatorpin_round2_r05
+[18:53:51] stress stopped; analysing
+run=step2_emulatorpin_round2_r01 | mean_us=57.93 | jitter_rms_us=30.92 | p99_us=66.34 | max_us=3185.53 | snr_db=41.52 | sndr_db=41.52 | pred_snr_db=42.87 | overrun_events=10 | overrun_samples=16 | missed_max=3 | floor_db=-85.74 | spur213_db=-72.96 | spur287_db=-74.00 | spur463_db=-74.50 | other_spurs=
+run=step2_emulatorpin_round2_r02 | mean_us=58.63 | jitter_rms_us=46.23 | p99_us=66.26 | max_us=3480.94 | snr_db=39.18 | sndr_db=39.18 | pred_snr_db=39.37 | overrun_events=20 | overrun_samples=31 | missed_max=3 | floor_db=-85.04 | spur213_db=-75.97 | spur287_db=-77.12 | spur463_db=-79.08 | other_spurs=11Hz:-69.8
+run=step2_emulatorpin_round2_r03 | mean_us=55.95 | jitter_rms_us=22.89 | p99_us=65.93 | max_us=2804.79 | snr_db=45.06 | sndr_db=45.06 | pred_snr_db=45.48 | overrun_events=6 | overrun_samples=8 | missed_max=2 | floor_db=-92.41 | spur213_db=-70.25 | spur287_db=-70.86 | spur463_db=-70.57 | other_spurs=213Hz:-70.2 287Hz:-70.9 463Hz:-70.6
+run=step2_emulatorpin_round2_r04 | mean_us=57.86 | jitter_rms_us=26.55 | p99_us=66.46 | max_us=3095.44 | snr_db=43.31 | sndr_db=43.31 | pred_snr_db=44.19 | overrun_events=3 | overrun_samples=6 | missed_max=3 | floor_db=-94.32 | spur213_db=-73.74 | spur287_db=-74.83 | spur463_db=-76.93 | other_spurs=29Hz:-79.3 46Hz:-79.3 49Hz:-79.1 213Hz:-73.7 287Hz:-74.8 463Hz:-76.9
+run=step2_emulatorpin_round2_r05 | mean_us=59.13 | jitter_rms_us=31.11 | p99_us=81.37 | max_us=1548.49 | snr_db=42.62 | sndr_db=42.62 | pred_snr_db=42.81 | overrun_events=17 | overrun_samples=17 | missed_max=1 | floor_db=-90.33 | spur213_db=-73.75 | spur287_db=-76.35 | spur463_db=-75.77 | other_spurs=213Hz:-73.7
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+  3   mi-scavenger                      1.84      0.24   7.67     0.26 / 0.25
+  3   systemd-homed                     1.63      0.00   None     0.03 / 0.00
+  3   Chrome_ChildIOT                   0.82      0.01   53.9     0.17 / 0.14
+  3   systemd-machine                   0.77      0.00 1971.94     0.03 / 0.00
+  3   gdbus                             0.71      0.03  23.48     0.17 / 0.09
+  3   WaylandEventThr                   0.49      0.00 1757.47     0.06 / 0.00
+  3   systemd-udevd                     0.26      0.01  17.54     0.17 / 0.03
+  3   systemd-oomd                      0.18      0.11   1.61     0.20 / 0.13
+  6   gdbus                             1.41      0.02   63.0     0.11 / 0.04
+  6   chrome                            1.20      0.23   5.32     0.40 / 0.21
+  6   Compositor                        0.84      0.04  22.93     0.03 / 0.04
+  6   Chrome_ChildIOT                   0.78      0.00 224.78     0.06 / 0.01
+  6   chrome:gdrv0                      0.78      0.00   None     0.03 / 0.00
+  6   claude                            0.73      0.04  19.81     0.06 / 0.02
+  6   kworker/6:0-events                0.34      0.02  21.49     0.23 / 0.13
+  6   kworker/u72:0-i915                0.29      0.00   91.2     0.03 / 0.01
+step2_emulatorpin_round2: 56 overrun events in 35 distinct seconds; 268 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+vcpu1_wait_ms                                 0.16        1.35   8.29    0.54
+irq_cpu3_CAL                                  3.31       36.17  10.94    0.14
+soft_cpu3_RCU                                15.54       34.63   2.23    0.14
+soft_cpu3_SCHED                              88.80       87.34   0.98    0.14
+vcpu0_wait_ms                                 0.10        1.72  17.03    0.14
+irq_cpu6_CAL                                  3.26       26.00   7.97    0.11
+irq_cpu6_TLB                                  1.11        7.49   6.73    0.11
+soft_cpu6_TIMER                               4.94        9.09   1.84    0.11
+irq_cpu3_LOC                                712.69      646.89   0.91    0.09
+irq_cpu3_TLB                                  1.26        7.49   5.95    0.09
+soft_cpu3_TIMER                               3.19        5.94   1.86    0.09
+soft_cpu6_RCU                                26.62       51.69   1.94    0.09
+vcpu1_run_ms                                 12.54       12.59    1.0    0.09
+irq_cpu3_RES                                  0.09        0.46   5.33    0.06
+irq_cpu6_RES                                  0.29        0.69   2.39    0.06
+[18:54:01] done: results/step2/step2_emulatorpin_round2

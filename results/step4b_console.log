@@ -1,0 +1,56 @@
+[20:33:18] step=step4 label=step4b_vcpu_fifo stress_cpus=8-15 runs=5 x 60s warmup=30s guest_wrap='sudo chrt -f 80 setpriv --reuid=rt --regid=rt --init-groups taskset -c 1 python3 /home/rt/a_tools/guest_timerslack_exec.py 1' guest=192.168.122.178
+[20:33:44] start temperature 51C (limit 52C, waited 25s)
+[20:33:44] stress: taskset -c 8-15 stress-ng --cpu 6 --cpu-method matrixprod --vm 2 --vm-bytes 512M --vm-method write64 --vm-keep --metrics-brief --timeout 490
+[20:33:46] guest monitor pid 2101 on guest CPU0
+[20:33:46] warmup 30s
+[20:34:16] run 1/5 -> step4b_vcpu_fifo_r01
+[20:35:17] run 2/5 -> step4b_vcpu_fifo_r02
+[20:36:18] run 3/5 -> step4b_vcpu_fifo_r03
+[20:37:18] run 4/5 -> step4b_vcpu_fifo_r04
+[20:38:19] run 5/5 -> step4b_vcpu_fifo_r05
+[20:39:21] stress stopped; analysing
+run=step4b_vcpu_fifo_r01 | mean_us=7.33 | jitter_rms_us=25.05 | p99_us=15.00 | max_us=2490.82 | snr_db=45.74 | sndr_db=45.74 | pred_snr_db=44.70 | overrun_events=6 | overrun_samples=11 | missed_max=2 | floor_db=-94.89 | spur213_db=-80.47 | spur287_db=-78.78 | spur463_db=-76.58 | other_spurs=30Hz:-79.8 43Hz:-78.8 287Hz:-78.8 463Hz:-76.6
+run=step4b_vcpu_fifo_r02 | mean_us=7.47 | jitter_rms_us=11.64 | p99_us=16.75 | max_us=2065.70 | snr_db=57.96 | sndr_db=57.96 | pred_snr_db=51.35 | overrun_events=2 | overrun_samples=3 | missed_max=2 | floor_db=-102.15 | spur213_db=-77.04 | spur287_db=-78.23 | spur463_db=-78.70 | other_spurs=33Hz:-82.3 33Hz:-81.5 34Hz:-83.3 40Hz:-81.2 40Hz:-83.1 41Hz:-83.2 42Hz:-82.0 213Hz:-77.0 287Hz:-78.2 463Hz:-78.7
+run=step4b_vcpu_fifo_r03 | mean_us=7.21 | jitter_rms_us=10.99 | p99_us=15.99 | max_us=2256.52 | snr_db=53.13 | sndr_db=53.13 | pred_snr_db=51.85 | overrun_events=1 | overrun_samples=2 | missed_max=2 | floor_db=-94.57 | spur213_db=-76.90 | spur287_db=-75.19 | spur463_db=-76.01 | other_spurs=213Hz:-76.9 287Hz:-75.2 463Hz:-76.0
+run=step4b_vcpu_fifo_r04 | mean_us=6.74 | jitter_rms_us=3.12 | p99_us=15.87 | max_us=258.51 | snr_db=63.09 | sndr_db=63.09 | pred_snr_db=62.78 | overrun_events=0 | overrun_samples=0 | missed_max=0 | floor_db=-112.82 | spur213_db=-84.09 | spur287_db=-83.59 | spur463_db=-81.73 | other_spurs=32Hz:-84.1 34Hz:-83.5 34Hz:-81.1 40Hz:-81.2 40Hz:-83.1 42Hz:-83.6 42Hz:-83.8 213Hz:-84.1 287Hz:-83.6 463Hz:-81.7
+run=step4b_vcpu_fifo_r05 | mean_us=7.22 | jitter_rms_us=16.85 | p99_us=16.73 | max_us=2698.10 | snr_db=48.24 | sndr_db=48.24 | pred_snr_db=48.14 | overrun_events=2 | overrun_samples=4 | missed_max=2 | floor_db=-95.83 | spur213_db=-74.10 | spur287_db=-74.33 | spur463_db=-75.87 | other_spurs=34Hz:-78.7 40Hz:-78.4 213Hz:-74.1 287Hz:-74.3 463Hz:-75.9
+step4b_vcpu_fifo r01:45.7->63.6 r02:58.0->59.9 r03:53.1->63.2 r04:63.1->63.1 r05:48.2->62.6
+top threads on CPU 3/6 in overrun seconds (vCPU threads excluded), ms per second:
+  cpu thread                       overrun_s  normal_s  ratio  present ev/normal
+guest: 11 events in 11 guest seconds; 292 normal guest seconds
+top GUEST threads per guest CPU in overrun seconds, ms per second (sampler included as reference):
+  g0  python3                                 4.92      4.55   1.08   1.00 / 1.00
+  g0  kcompactd0                              0.03      0.03   1.02   1.00 / 1.00
+  g0  kworker/u9:2-events_unbound             0.01      0.01   0.84   0.45 / 0.53
+  g0  kworker/0:2-events                      0.01      0.01   1.32   0.55 / 0.37
+  g0  jbd2/vda1-8                             0.01      0.02   0.43   0.09 / 0.17
+  g0  khugepaged                              0.01      0.03   0.24   0.09 / 0.10
+  g0  rcu_preempt                             0.01      0.01   0.46   0.27 / 0.30
+  g0  kworker/0:2-events_power_efficient      0.01      0.00   1.23   0.18 / 0.17
+  g1  sampler                                 5.59      5.25   1.07   1.00 / 0.98
+  g1  kworker/1:3-events                      0.05      0.05   0.91   0.82 / 0.63
+  g1  gmain                                   0.01      0.01   1.06   0.27 / 0.25
+  g1  kworker/u10:0-writeback                 0.01      0.01   0.92   0.18 / 0.13
+  g1  kworker/u10:5-flush-254:0               0.01      0.00   None   0.09 / 0.00
+  g1  kworker/u10:0-flush-254:0               0.01      0.01   1.09   0.18 / 0.18
+  g1  kworker/u10:0-events_unbound            0.01      0.00   5.83   0.09 / 0.05
+  g1  kworker/u10:2-flush-254:0               0.00      0.00   0.78   0.09 / 0.02
+step4b_vcpu_fifo: 11 overrun events in 11 distinct seconds; 293 normal seconds
+counter                                normal_mean  event_mean  ratio  hit>p95   (hit>p95 = share of event seconds above the normal 95th pct; 0.05 = chance)
+irq_cpu6_LOC                                518.00      571.73    1.1    0.09
+vcpu1_run_ms                                 17.75       17.14   0.97    0.09
+irq_cpu3_CAL                                  0.10        0.00    0.0    0.00
+irq_cpu3_IWI                                  0.00        0.00    0.0    0.00
+irq_cpu3_LOC                                  3.08        2.27   0.74    0.00
+irq_cpu3_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu3_TRM                                  0.01        0.00    0.0    0.00
+irq_cpu6_CAL                                  1.95        2.64   1.35    0.00
+irq_cpu6_IWI                                  0.01        0.00    0.0    0.00
+irq_cpu6_MCP                                  0.00        0.00    0.0    0.00
+irq_cpu6_PIN                                  0.03        0.00    0.0    0.00
+irq_cpu6_TRM                                  0.01        0.00    0.0    0.00
+soft_cpu3_RCU                                 0.00        0.00    0.0    0.00
+soft_cpu3_TIMER                               0.00        0.00    0.0    0.00
+soft_cpu6_RCU                                 0.00        0.00    0.0    0.00
+[20:39:33] done: results/step4/step4b_vcpu_fifo
+exit=0

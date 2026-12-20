@@ -1,0 +1,73 @@
+{
+  "run": "hw_best_r02",
+  "label": "hw_best",
+  "repeat": 2,
+  "overrun_event_count": 1,
+  "overrun_sample_count": 24,
+  "deadlines_missed_total": 16,
+  "deadlines_missed_max": 16,
+  "catchup_burst_len_max": 24,
+  "late_over_half_period_count": 26,
+  "events_first_20": [
+    {
+      "start_index": 1,
+      "burst_len": 24,
+      "max_lateness_us": 16524.775,
+      "deadlines_missed": 16
+    }
+  ],
+  "noise_floor_median_db": -98.18931145499357,
+  "tracked_spurs": [
+    {
+      "nominal_hz": 213.0,
+      "peak_hz": 213.0,
+      "peak_db": -56.63622116992621,
+      "above_floor_db": 41.55309028506736
+    },
+    {
+      "nominal_hz": 287.0,
+      "peak_hz": 287.0,
+      "peak_db": -56.62659221559569,
+      "above_floor_db": 41.56271923939788
+    },
+    {
+      "nominal_hz": 463.0,
+      "peak_hz": 463.0,
+      "peak_db": -56.12451294090982,
+      "above_floor_db": 42.064798514083755
+    }
+  ],
+  "other_spurs_top10": [
+    {
+      "hz": 0.11666666666666667,
+      "db": -83.12948749312378,
+      "above_floor_db": 15.059823961869796
+    },
+    {
+      "hz": 0.16666666666666666,
+      "db": -82.98048080367408,
+      "above_floor_db": 15.208830651319488
+    },
+    {
+      "hz": 213.0,
+      "db": -56.63622116992621,
+      "above_floor_db": 41.55309028506736
+    },
+    {
+      "hz": 259.0,
+      "db": -81.76661251255769,
+      "above_floor_db": 16.422698942435886
+    },
+    {
+      "hz": 287.0,
+      "db": -56.62659221559569,
+      "above_floor_db": 41.56271923939788
+    },
+    {
+      "hz": 463.0,
+      "db": -56.12451294090982,
+      "above_floor_db": 42.064798514083755
+    }
+  ],
+  "method": "Hann one-sided amplitude, dB re largest bin (same as analyze.py); tracked = max bin within +-3.0 Hz; others = local maxima > floor+15.0 dB, excluding +-2.0 Hz around tone harmonics 1..5"
+}
